@@ -1,0 +1,83 @@
+[
+  {
+    "id": "A_seed0",
+    "arm": "A",
+    "fit_seed": 0,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/A_seed0/step_060000.pt",
+    "sha256": "36e308ae2f894bee7046ac4aac20591b155911798b02e42955853296ca030f73"
+  },
+  {
+    "id": "A_seed1",
+    "arm": "A",
+    "fit_seed": 1,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/A_seed1/step_060000.pt",
+    "sha256": "ed7f6c841b396a56fa41872f1076d3d35b907aad33c74a1df3aa5358fe6e65cf"
+  },
+  {
+    "id": "A_seed2",
+    "arm": "A",
+    "fit_seed": 2,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/A_seed2/step_060000.pt",
+    "sha256": "3b496eb90156e3f8b1a5485ea6ddc5ead04b634765b32a40779a1080d1d3579d"
+  },
+  {
+    "id": "B_seed0",
+    "arm": "B",
+    "fit_seed": 0,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/B_seed0/step_060000.pt",
+    "sha256": "5f8b5a543fb38e18d7eb4fd1459fae6f4ab28eb38e439433e74952811ab7f0a3"
+  },
+  {
+    "id": "B_seed1",
+    "arm": "B",
+    "fit_seed": 1,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/B_seed1/step_060000.pt",
+    "sha256": "b6beaef469c2665c017b179154c2f60bf1f7080a3904a25d1fa57ddb3e2293f6"
+  },
+  {
+    "id": "B_seed2",
+    "arm": "B",
+    "fit_seed": 2,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/B_seed2/step_060000.pt",
+    "sha256": "b15644fe27d9fdfbba605b8b22173629d65ec645d5cedaea1d67ed5ddf393d1b"
+  },
+  {
+    "id": "C_seed0",
+    "arm": "C",
+    "fit_seed": 0,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/C_seed0/step_060000.pt",
+    "sha256": "5f0763c04b0c61f35413541cab2eeadb5425cb95a559322c643154cbd9e81b7e"
+  },
+  {
+    "id": "C_seed1",
+    "arm": "C",
+    "fit_seed": 1,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/C_seed1/step_060000.pt",
+    "sha256": "a21d845cd9d8398291c9d51e2881b9b65840f980265ac1ea3f6af4b0ff6da5c3"
+  },
+  {
+    "id": "C_seed2",
+    "arm": "C",
+    "fit_seed": 2,
+    "parameters": 329101,
+    "updates": 60000,
+    "checkpoint": "runs/C_seed2/step_060000.pt",
+    "sha256": "58d3aee4efeae9311b19c88ce461e5e8fcde908ddfc826c9c26fa9c97a5a2adc"
+  }
+]

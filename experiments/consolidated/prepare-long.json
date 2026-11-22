@@ -1,0 +1,194 @@
+{
+  "seconds": 374.4786434000125,
+  "files": [
+    {
+      "file": "data/long/N256_checker3d_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 6.260835000080988,
+      "sha256": "7438aaa6141fc808d559ad0f23b9b138824479de31c33b69a9bc930968e93cd0",
+      "events": 163859
+    },
+    {
+      "file": "data/long/N256_checker3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 115.61356329999398,
+      "sha256": "03e10500ae2321428f752102a3cb388fad24476db0aa13ebd72b2522bbee959a",
+      "events": 3277141
+    },
+    {
+      "file": "data/long/N256_checker3d_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 30.490744899958372,
+      "sha256": "94c55de6d68963d05c59f6874ff011af0edaebf43e3edb4d96b6006783e04e7b",
+      "events": 817727
+    },
+    {
+      "file": "data/long/N256_checker3d_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 6.494145100004971,
+      "sha256": "0e346d729df7d0e43fa4acfec46ed5e98e0bed4e917d6ef71be7d00134bb7d9a",
+      "events": 164071
+    },
+    {
+      "file": "data/long/N256_checker3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 112.3878336000489,
+      "sha256": "1e668860c8a58cbb5c18675a6497027e11e76dde9689e36a66a452888a59c36a",
+      "events": 3277778
+    },
+    {
+      "file": "data/long/N256_checker3d_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 32.14889339997899,
+      "sha256": "a6d37346cbee38f1eebdee29b8cb63abb0f4b8ff545025e27ebbdeaa964ddee2",
+      "events": 820353
+    },
+    {
+      "file": "data/long/N256_checker3d_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 5.83403420005925,
+      "sha256": "1170256d13df782387a0fc23308898bf18e40c0a9c47631945fe75cdff2d81b4",
+      "events": 164388
+    },
+    {
+      "file": "data/long/N256_checker3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 109.69335560000036,
+      "sha256": "8abf6d80eaab07aec5ba41c0edaedc5fd7358ff9a7460100d0b3cb23b0a8059d",
+      "events": 3276039
+    },
+    {
+      "file": "data/long/N256_checker3d_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 29.55416439997498,
+      "sha256": "54435c80356f7387581994a2f82beced5d7429596cf2c2cc4672a4082cfe5989",
+      "events": 819589
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 6.8082159999758005,
+      "sha256": "ef52d73b0cbe5390b121569efcdbc74e0efaeb87af378179913a603844fbe0ea",
+      "events": 163447
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 130.02865310001653,
+      "sha256": "801570edeca620ec08ef3eb5c40de1dddfbdef3f7b42de6fcf01900ff094da35",
+      "events": 3276313
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 31.42040469998028,
+      "sha256": "f077b0270d0f0780c256a08361da4470724ab0971f68055c30a16e7eb55cb005",
+      "events": 820647
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 6.914401600020938,
+      "sha256": "22de7abd43e907b37154830f9dea88b17219e6f7fb82b769a71f02df114bfc26",
+      "events": 164011
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 121.92243730009068,
+      "sha256": "8cd95633d275c3ba11b153052044d93477a9c90652a16b77ecfe97d674143de5",
+      "events": 3276919
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 30.553169399965554,
+      "sha256": "47ce537b5e036b6f47b2d332e40395ce7055a9d29b1a3a177a800ea37a1e0e53",
+      "events": 817880
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 6.244637500029057,
+      "sha256": "85f762261a36706c026d18ec2b47ac4fa8922dee4beac88aeaa82da58194dc6d",
+      "events": 164022
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 121.9548101000255,
+      "sha256": "860abf1b84366fc74edb3095d16f8df411a0f5e90a2455af5f5e47abe2c386ae",
+      "events": 3274620
+    },
+    {
+      "file": "data/long/N256_fourier3d_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 30.660734099918045,
+      "sha256": "75e65f9375d38638a3560ec2180646ca14c8f8078a2de77ea4e5e299b56d90f4",
+      "events": 819353
+    },
+    {
+      "file": "data/long/N256_slabsT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 6.311733499984257,
+      "sha256": "21bcaf68b0b0139d0b85ba2dce8fae44ceae25d204321cc04e7a79314c7ef955",
+      "events": 164295
+    },
+    {
+      "file": "data/long/N256_slabsT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 107.26430409995373,
+      "sha256": "9c5fc55d65c78b1eb426e70ce95608c23ee2c2412fb41c8405839a6cbce30703",
+      "events": 3277710
+    },
+    {
+      "file": "data/long/N256_slabsT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 29.154119699960575,
+      "sha256": "f9628adc4032f7f44fd9accc4d79c7a27d3b6050426fd7da1f7e83380948361d",
+      "events": 818048
+    },
+    {
+      "file": "data/long/N256_slabsT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 6.103840800002217,
+      "sha256": "579d6575ce43fb60f5a23c36283812d57f58912c397c6406c92bb2be9974ce91",
+      "events": 163926
+    },
+    {
+      "file": "data/long/N256_slabsT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 104.16624149994459,
+      "sha256": "3ece90cd0dd91ec51a1d1b324243d62d9c8e74ec1034387075e810c895d5de53",
+      "events": 3275097
+    },
+    {
+      "file": "data/long/N256_slabsT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 29.62272630003281,
+      "sha256": "2aef95ffd076736149c929c5fd37a2754c691189e1eba8ef2d928b4558ea1afa",
+      "events": 818355
+    },
+    {
+      "file": "data/long/N256_slabsT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 6.0515995000023395,
+      "sha256": "da5b4571ffa778c8094e0a76392524f14055082e7bd30e589eda05fdfbfc2130",
+      "events": 163685
+    },
+    {
+      "file": "data/long/N256_slabsT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 98.42578030005097,
+      "sha256": "55d8c3a9724aa13e64fefce834ce7ca5cf312c5121ec0fcabb4ff4f957f42d65",
+      "events": 3275619
+    },
+    {
+      "file": "data/long/N256_slabsT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 29.29501329991035,
+      "sha256": "f38e2abdae85eb9e1382cea2e25e43fea296471f64e08bd539385b061c34f547",
+      "events": 821342
+    }
+  ]
+}

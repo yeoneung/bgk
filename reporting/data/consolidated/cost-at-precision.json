@@ -1,0 +1,473 @@
+{
+  "scope": "Prespecified single input zero in six workloads; seed-zero model fixed before tests. Target MSE is the reference variance/16 for both density and energy. B^2+V/R uses signed U estimates; exploratory conditional upper diagnostics required as well as the feature-law upper diagnostic. A raw timing ratio alone is not a precision-qualified speedup; admissible GC costs must also be compared. Neither simultaneous nor population guarantees.",
+  "rows": [
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.017372659011240035,
+      "law_MC_upper95": 0.5158524966070989,
+      "density_MSE_over_reference16": 0.027280785826358733,
+      "density_MSE_MC_upper95": 0.8893468221981486,
+      "energy_MSE_over_reference16": 0.13722648361522674,
+      "energy_MSE_MC_upper95": 1.057283172001178,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 0.8476000000955537,
+          "reference16_seconds": 0.3934103000210598,
+          "raw_reference16_cost_ratio": 0.46414617741471087
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.022341900039464235,
+          "reference16_seconds": 0.3934103000210598,
+          "raw_reference16_cost_ratio": 17.60863218106556
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 0.4658140622582209,
+      "law_MC_upper95": 0.8942000292088371,
+      "density_MSE_over_reference16": 0.8917546809700296,
+      "density_MSE_MC_upper95": 1.8855874521377747,
+      "energy_MSE_over_reference16": 0.6629442671914743,
+      "energy_MSE_MC_upper95": 1.5624975792463653,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.007456399966031313,
+          "reference16_seconds": 0.3934103000210598,
+          "raw_reference16_cost_ratio": 52.761426668807495
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.4658140622582209,
+      "law_MC_upper95": 0.9094146285879312,
+      "density_MSE_over_reference16": 0.20919654382325567,
+      "density_MSE_MC_upper95": 1.1827328347864026,
+      "energy_MSE_over_reference16": 0.18560374541864538,
+      "energy_MSE_MC_upper95": 1.0571428644140692,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.029683600063435733,
+          "reference16_seconds": 0.3934103000210598,
+          "raw_reference16_cost_ratio": 13.253456426454914
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.15290421897777076,
+      "law_MC_upper95": 0.6172600297910019,
+      "density_MSE_over_reference16": 0.20492300626964866,
+      "density_MSE_MC_upper95": 1.1204809044147392,
+      "energy_MSE_over_reference16": 0.18365597407227827,
+      "energy_MSE_MC_upper95": 0.9339746569849345,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 0.8764419000362977,
+          "reference16_seconds": 0.38548529997933656,
+          "raw_reference16_cost_ratio": 0.43982983922079916
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.02263279992621392,
+          "reference16_seconds": 0.38548529997933656,
+          "raw_reference16_cost_ratio": 17.032152505923808
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 0.9391113712116429,
+      "law_MC_upper95": 1.3942320824589356,
+      "density_MSE_over_reference16": 3.6580649744695206,
+      "density_MSE_MC_upper95": 5.139954509602104,
+      "energy_MSE_over_reference16": 1.1721090253109754,
+      "energy_MSE_MC_upper95": 2.116730726585649,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.007043900084681809,
+          "reference16_seconds": 0.38548529997933656,
+          "raw_reference16_cost_ratio": 54.72611697284601
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.9391113712116429,
+      "law_MC_upper95": 1.3795057046770394,
+      "density_MSE_over_reference16": 3.186615728663829,
+      "density_MSE_MC_upper95": 4.727913311501551,
+      "energy_MSE_over_reference16": 0.9423849247590612,
+      "energy_MSE_MC_upper95": 1.7967100474981372,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.028973300009965897,
+          "reference16_seconds": 0.38548529997933656,
+          "raw_reference16_cost_ratio": 13.304846180681588
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.22224318220942116,
+      "law_MC_upper95": 1.0292466873807564,
+      "density_MSE_over_reference16": 0.03790250863855463,
+      "density_MSE_MC_upper95": 0.9021086076731879,
+      "energy_MSE_over_reference16": 0.13110241382859883,
+      "energy_MSE_MC_upper95": 0.9998948719338476,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 3.6185245999367908,
+          "reference16_seconds": 6.16230570001062,
+          "raw_reference16_cost_ratio": 1.7029884777122324
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.07254580000881106,
+          "reference16_seconds": 6.16230570001062,
+          "raw_reference16_cost_ratio": 84.94365903004966
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 0.49690408145377296,
+      "law_MC_upper95": 1.0012108397081734,
+      "density_MSE_over_reference16": 0.9718309307671409,
+      "density_MSE_MC_upper95": 2.0660761272323356,
+      "energy_MSE_over_reference16": 0.76545420049553,
+      "energy_MSE_MC_upper95": 1.6502874000198084,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.02213219995610416,
+          "reference16_seconds": 6.16230570001062,
+          "raw_reference16_cost_ratio": 278.43168380154765
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1.0,
+      "time": 4.0,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.49690408145377296,
+      "law_MC_upper95": 1.0115930484252367,
+      "density_MSE_over_reference16": 0.26356265687732966,
+      "density_MSE_MC_upper95": 1.2976623900674142,
+      "energy_MSE_over_reference16": 0.2423696729437736,
+      "energy_MSE_MC_upper95": 1.1451277075356792,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.0915785999968648,
+          "reference16_seconds": 6.16230570001062,
+          "raw_reference16_cost_ratio": 67.28980023959295
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.19186230777270008,
+      "law_MC_upper95": 0.6767075735708148,
+      "density_MSE_over_reference16": 0.8567242664284077,
+      "density_MSE_MC_upper95": 1.9395948644904666,
+      "energy_MSE_over_reference16": 1.0029602425983806,
+      "energy_MSE_MC_upper95": 2.0158755761004414,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 3.7036847000708804,
+          "reference16_seconds": 6.14608610002324,
+          "raw_reference16_cost_ratio": 1.6594517616215056
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.07799830008298159,
+          "reference16_seconds": 6.14608610002324,
+          "raw_reference16_cost_ratio": 78.79769294310879
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 1.7140634261901373,
+      "law_MC_upper95": 2.211303145930267,
+      "density_MSE_over_reference16": 9.615653281332712,
+      "density_MSE_MC_upper95": 11.662306298961783,
+      "energy_MSE_over_reference16": 4.079588124269537,
+      "energy_MSE_MC_upper95": 5.529574694705227,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.02090270002372563,
+          "reference16_seconds": 6.14608610002324,
+          "raw_reference16_cost_ratio": 294.0331197906069
+        }
+      ]
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20.0,
+      "time": 0.2,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 1.7140634261901373,
+      "law_MC_upper95": 2.233778999906848,
+      "density_MSE_over_reference16": 9.29296661663791,
+      "density_MSE_MC_upper95": 11.539720655105718,
+      "energy_MSE_over_reference16": 3.8637435882193447,
+      "energy_MSE_MC_upper95": 5.271927078994909,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.08776709996163845,
+          "reference16_seconds": 6.14608610002324,
+          "raw_reference16_cost_ratio": 70.02722093711189
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1.0,
+      "time": 10.0,
+      "track": "composed_A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": -0.04209685327481066,
+      "law_MC_upper95": 0.557499832665148,
+      "density_MSE_over_reference16": 0.43714407304785485,
+      "density_MSE_MC_upper95": 1.551892452731267,
+      "energy_MSE_over_reference16": 0.034736133071750164,
+      "energy_MSE_MC_upper95": 1.2015028562896741,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 11.631023699999787,
+          "reference16_seconds": 0.977566699963063,
+          "raw_reference16_cost_ratio": 0.0840482080664216
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.1693440000526607,
+          "reference16_seconds": 0.977566699963063,
+          "raw_reference16_cost_ratio": 5.772668058266429
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1.0,
+      "time": 10.0,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 0.8496613936434207,
+      "law_MC_upper95": 1.27946386099933,
+      "density_MSE_over_reference16": 1.0178215912257464,
+      "density_MSE_MC_upper95": 2.0303885334444858,
+      "energy_MSE_over_reference16": 0.5971511400371882,
+      "energy_MSE_MC_upper95": 1.456023042870627,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.012708599912002683,
+          "reference16_seconds": 0.977566699963063,
+          "raw_reference16_cost_ratio": 76.92166774719193
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1.0,
+      "time": 10.0,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 0.8496613936434207,
+      "law_MC_upper95": 1.2906591513841392,
+      "density_MSE_over_reference16": 0.3473091248679099,
+      "density_MSE_MC_upper95": 1.3387448678920733,
+      "energy_MSE_over_reference16": 0.22171900729727145,
+      "energy_MSE_MC_upper95": 1.1534964393848144,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.05841430008877069,
+          "reference16_seconds": 0.977566699963063,
+          "raw_reference16_cost_ratio": 16.735057999111184
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20.0,
+      "time": 10.0,
+      "track": "composed_A_seed0",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 3.259516276566805,
+      "law_MC_upper95": 5.336225153331898,
+      "density_MSE_over_reference16": 0.20604066697851922,
+      "density_MSE_MC_upper95": 0.9934675662497799,
+      "energy_MSE_over_reference16": 51.119763241903286,
+      "energy_MSE_MC_upper95": 249.06571391703244,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "cpu",
+          "median_seconds": 54.60066859994549,
+          "reference16_seconds": 19.27929590002168,
+          "raw_reference16_cost_ratio": 0.35309633369656074
+        },
+        {
+          "device": "cuda",
+          "median_seconds": 0.7395535999676213,
+          "reference16_seconds": 19.27929590002168,
+          "raw_reference16_cost_ratio": 26.06882841333712
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20.0,
+      "time": 10.0,
+      "track": "GC",
+      "draws": 16,
+      "finite": true,
+      "law_ratio": 4.002692258753681,
+      "law_MC_upper95": 4.6771154179516055,
+      "density_MSE_over_reference16": 0.6063221859715064,
+      "density_MSE_MC_upper95": 1.4330240329150863,
+      "energy_MSE_over_reference16": 0.04174991312023041,
+      "energy_MSE_MC_upper95": 1.5415238104200637,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.15562740003224462,
+          "reference16_seconds": 19.27929590002168,
+          "raw_reference16_cost_ratio": 123.88111538217036
+        }
+      ]
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20.0,
+      "time": 10.0,
+      "track": "GC",
+      "draws": 64,
+      "finite": true,
+      "law_ratio": 4.002692258753681,
+      "law_MC_upper95": 4.685707286560278,
+      "density_MSE_over_reference16": 0.23221910141987584,
+      "density_MSE_MC_upper95": 1.0933115281570909,
+      "energy_MSE_over_reference16": -0.05096102490882813,
+      "energy_MSE_MC_upper95": 1.438070578735111,
+      "precision_diagnostic": false,
+      "timings": [
+        {
+          "device": "CPU single core",
+          "median_seconds": 0.6196299999719486,
+          "reference16_seconds": 19.27929590002168,
+          "raw_reference16_cost_ratio": 31.114206705444342
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.5.2",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91900,
+  "GPU": "NVIDIA GeForce RTX 5070",
+  "CPU": "Intel Core i9-14900KF",
+  "training_torch_threads": 2,
+  "timing_CPU_threads": 1,
+  "float32_matmul_precision": "high",
+  "trajectory_storage": "float32",
+  "reference_event_arithmetic": "float64",
+  "score_arithmetic": "CUDA float64 / NumPy float64 replay",
+  "final_reference_workers": {
+    "test": 12,
+    "large": 8,
+    "long": 4
+  },
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-19T03:32:18.222527+00:00",
+  "protocol_sha256": "5216f4f59416320dc484f17d66b4ac7a6d28c305eaf56c3b48b1bee1e675c284",
+  "scientific_sources": {
+    "common.py": "2e4ee27271517e9f46dd1340d239a13b7e9fa15f315246a74bdc3ae99c3eec71",
+    "legacy_model.py": "53a1bae60b449f55131d09e91174739123951d5169dda380a8200aea725592c4",
+    "model.py": "462d0a3e1e36aeec0916666d76e832ebaa9bbd8a90dc63005e3140f7346729ba",
+    "reference.py": "21c18dc83b94eee6b1c6bc9128aea914c8d8a7c54f6cb705b4ff80ac209579d7",
+    "metrics.py": "692b34bade4b5444a845291fdaa0b17d904b6eaf8c4d3e2b486a5949d966008b",
+    "sampling.py": "1470eaad2713829e38ae39dec726a751157db2fda9ec1f9a4d8a6a2755dfa928",
+    "prepare.py": "df5ceeb752db2dea8009b553e55dd39a6220c99be9b4149bc6099cbf649ee8ae",
+    "train.py": "42515bd8d9f319ffc5e9876b79d583a4e1a2bb6a74d2a9922f5adc52bcbd5a3e",
+    "freeze.py": "3bdb41fd47bdb978dc5bf7de718c0d83e6d1bf9269b137a6ff7ca35f883c194e",
+    "checks.py": "1f51595262aa4558a2e8dc423ece0a25b6280af6793223dbff0be3c9fca1add0",
+    "resource_probe.py": "2393d82ba89ca286d5d7f27538233fe94e50889114a0c79d5464b49be506cd56"
+  }
+}

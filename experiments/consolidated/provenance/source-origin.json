@@ -1,0 +1,10 @@
+{
+  "model.py": {
+    "source": "operator_project_absolute_20261117/model.py",
+    "sha256": "53a1bae60b449f55131d09e91174739123951d5169dda380a8200aea725592c4"
+  },
+  "reference.py": {
+    "source": "operator_project_absolute_20261117/reference.py",
+    "sha256": "81067791a9a51ebd67ce4d5eb100a745d125e2b4e81b20470dd875bb0b55e742"
+  }
+}

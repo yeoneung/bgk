@@ -1,0 +1,114 @@
+{
+  "rows.json": {
+    "source": "operator_consolidated_20261119/test/rows.json",
+    "sha256": "f19dbc22584608f7be81822e8a9360aa011ff2f9f4801bcf74d642faa4797a06"
+  },
+  "all-cells.json": {
+    "source": "operator_consolidated_20261119/analysis/all-cells.json",
+    "sha256": "95ac4e720d136954ec50886564ec2fc29c853963a046744323195100057d49ed"
+  },
+  "uncertainty.json": {
+    "source": "operator_consolidated_20261119/analysis/uncertainty.json",
+    "sha256": "8c9c8e791ad63cd199a3837109593855b42b19fce63cbc9f3829ed238e87552c"
+  },
+  "expanded-fields.json": {
+    "source": "operator_consolidated_20261119/analysis/expanded-fields.json",
+    "sha256": "b99e783547845ff3d08e7168bba6763bbfa9b52cc88364d9c2236b5e53a4ab30"
+  },
+  "integrator-check.json": {
+    "source": "operator_consolidated_20261119/analysis/integrator-check.json",
+    "sha256": "4a019ebf039cf9a04ab0eb311cd6defa230ff998f5717fe1fda6f2ffb23b4840"
+  },
+  "moment-floor.json": {
+    "source": "operator_consolidated_20261119/analysis/moment-floor.json",
+    "sha256": "bfe89bd4fc5cfff0654edc1aff141d3f40a3d33992a07d9dbf2be2266ca2361e"
+  },
+  "cost-at-precision.json": {
+    "source": "operator_consolidated_20261119/analysis/cost-at-precision.json",
+    "sha256": "6075d128c4ef6abf3b2db228b569562aa9f185e601b6d4cf870d8d2ec1e28b7a"
+  },
+  "matched-cost.json": {
+    "source": "operator_consolidated_20261119/analysis/matched-cost.json",
+    "sha256": "5ac5e58d5e6d85bf539bd117ebee6f0fd4240da73a919a85031dd8ff750413f0"
+  },
+  "paired-rng-check.json": {
+    "source": "operator_consolidated_20261119/analysis/paired-rng-check.json",
+    "sha256": "e75688f46dc5699a21e6f9b203d09e91d24b75bd62c53b04f3eabb56e43ff462"
+  },
+  "physical-moment-check.json": {
+    "source": "operator_consolidated_20261119/analysis/physical-moment-check.json",
+    "sha256": "7a1fe208e91c5b9ab2df6154b3a0da5185d370ee4e93b0b0923dbe6009afa0d6"
+  },
+  "audit-replay.json": {
+    "source": "operator_consolidated_20261119/analysis/audit-replay.json",
+    "sha256": "3eb8784c582994eb9e8e21bf53307841710d6e62f4979f1cb80ba997fbb126aa"
+  },
+  "reference-check.json": {
+    "source": "operator_consolidated_20261119/reference-check.json",
+    "sha256": "5fe00bfa5b93d3d221220aee5e64aadca60068217d0fcef14f3a9b09a697a27f"
+  },
+  "model-checks.json": {
+    "source": "operator_consolidated_20261119/model-checks.json",
+    "sha256": "fe1655824617c851fc011c3fb28c073352ba516a84345873727067b7707dbb59"
+  },
+  "resource-probe.json": {
+    "source": "operator_consolidated_20261119/resource-probe.json",
+    "sha256": "9a71bac156c514bf27608d27fe0d3fbbb024aae542a301e05959ea31e68df049"
+  },
+  "protocol_consolidated.json": {
+    "source": "operator_consolidated_20261119/protocol_consolidated.json",
+    "sha256": "5216f4f59416320dc484f17d66b4ac7a6d28c305eaf56c3b48b1bee1e675c284"
+  },
+  "protocol-freeze.json": {
+    "source": "operator_consolidated_20261119/protocol-freeze.json",
+    "sha256": "be1687fec49b09018ea0626d2e04673714eb072f0b39f7137e377145a6237f47"
+  },
+  "pre-training-freeze.json": {
+    "source": "operator_consolidated_20261119/pre-training-freeze.json",
+    "sha256": "9ea4d5f5a292caffc841d79c1b4b0385b17101e39782363c43a968521604c8ea"
+  },
+  "pre-test-freeze.json": {
+    "source": "operator_consolidated_20261119/pre-test-freeze.json",
+    "sha256": "5c8bc95d6431a224a84f463378c6ebb6df0400eb5beade1bf1860bd9ae4f6baa"
+  },
+  "feature-directions-freeze.json": {
+    "source": "operator_consolidated_20261119/feature-directions-freeze.json",
+    "sha256": "1f8cfe79b88edec9a27741f88318e2a6544d67ed7495ea94eac134ed3be45b51"
+  },
+  "environment.json": {
+    "source": "operator_consolidated_20261119/environment.json",
+    "sha256": "e9a63bf5ddeec04bb5c9186c5b8e0671ed0a93781590c3e563c363ea4246b1b8"
+  },
+  "common.py": {
+    "source": "operator_consolidated_20261119/common.py",
+    "sha256": "2e4ee27271517e9f46dd1340d239a13b7e9fa15f315246a74bdc3ae99c3eec71"
+  },
+  "numerical-summary.json": {
+    "source": "operator_consolidated_20261119/analysis/summary.json",
+    "sha256": "e40ba1143afee7a9820596f7ffcfc5495b74d40c25b577e520018af51ce92ebe"
+  },
+  "COMPLETED.json": {
+    "source": "operator_consolidated_20261119/COMPLETED.json",
+    "sha256": "13bf450031bad4ec4e26433b9ccc51c11bfdfd9ecbd64c4c272e3575c22aebba"
+  },
+  "reporting-verification-amendment.json": {
+    "source": "operator_consolidated_20261119/reporting-verification-amendment.json",
+    "sha256": "483cb3a98155730a9115c8e5f03d6fde8adde67f821712c2d01bd040e2689a98"
+  },
+  "pre-test-freeze-initial.json": {
+    "source": "operator_consolidated_20261119/provenance/pre-test-freeze-initial.json",
+    "sha256": "72e8f8b01c7fa641324d4ad6a90b40d7f9bab01a6f6734e4e210ebd162c39d8a"
+  },
+  "replay-roundoff.json": {
+    "source": "operator_consolidated_20261119/analysis/replay-roundoff.json",
+    "sha256": "39fbedaa497b504f5104e0292cdd494672458cf79208873b4f5c87a9c6623a16"
+  },
+  "EVALUATION.json": {
+    "source": "operator_consolidated_20261119/test/EVALUATION.json",
+    "sha256": "217e9f6b8ed616a1f7bfd48e78282880589b8fbc231fc5b138b00a4e1e96d7d3"
+  },
+  "training-ledger.json": {
+    "source": "operator_consolidated_20261119/runs/*/DONE.json (fixed metadata fields)",
+    "sha256": "c721bf33a2095d2b176b05d2447156bbb8ec2657b32abcf6b70474fb7ef1b79c"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "seconds": 296.6337987999432,
+  "files": [
+    {
+      "file": "data/large/N2048_fourier3d_ic0_rate10.npz",
+      "cached": false,
+      "seconds": 155.97318880003877,
+      "sha256": "894263a61394a8050bad5a87b5a66a6e02e03ea0b242d48d9153f83ac3cc2ced",
+      "events": 524673
+    },
+    {
+      "file": "data/large/N2048_fourier3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 155.26553269999567,
+      "sha256": "2672b741cf77271c7ff50da848a5dea79932b223248f66467d00ea06c359399f",
+      "events": 524306
+    },
+    {
+      "file": "data/large/N2048_fourier3d_ic1_rate10.npz",
+      "cached": false,
+      "seconds": 155.85225240001455,
+      "sha256": "bfc6aa2cc9d364dbc82df3ff6f628c817165d71df32b075d73b86fe6a349604d",
+      "events": 524203
+    },
+    {
+      "file": "data/large/N2048_fourier3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 156.30654079990927,
+      "sha256": "63cb73c0249d8b93bcab238b9c8bf2a055cd01a79129bf8a1c9b1dd2080562de",
+      "events": 524179
+    },
+    {
+      "file": "data/large/N2048_fourier3d_ic2_rate10.npz",
+      "cached": false,
+      "seconds": 156.84191229997668,
+      "sha256": "1ee3757a50046998c0084b5c962641f7f0778f3c80a6dfc0b5d55ad5d81aba2c",
+      "events": 524926
+    },
+    {
+      "file": "data/large/N2048_fourier3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 155.97799230006058,
+      "sha256": "f2bf04dce3e204508bcb08d99e99e481fbe882ee837c50d38e1c0b757a0be1b4",
+      "events": 524640
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic0_rate10.npz",
+      "cached": false,
+      "seconds": 155.34456449991558,
+      "sha256": "8ece13ff39ff74539b23c6c22b7b4d9b1b7fc5ba61e3692dcf231f342a085082",
+      "events": 524132
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 155.8181871001143,
+      "sha256": "1f0f1b656c3564dd5a83d9d436c2ed89af10f76de5db4747c9cd6f6911ed8a5a",
+      "events": 524765
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic1_rate10.npz",
+      "cached": false,
+      "seconds": 140.40986920008436,
+      "sha256": "26b0e8b91b98bacac68cd16aa186a2167407a5039661df11c301547c13b6660b",
+      "events": 523282
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 140.22347780002747,
+      "sha256": "acf2eab8e659600ce928252b74aeefaac650577654f3d2d222245f2ec31604db",
+      "events": 524468
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic2_rate10.npz",
+      "cached": false,
+      "seconds": 138.17834380001295,
+      "sha256": "594451e7e3f6973205041f7b225f075b575dbe82c185c68535d28810e59d7902",
+      "events": 523160
+    },
+    {
+      "file": "data/large/N2048_slabsT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 139.33783720002975,
+      "sha256": "51e87c4e2b05752143f29497f25ab89567596a4a4de951643938ca87185848e7",
+      "events": 524225
+    }
+  ]
+}

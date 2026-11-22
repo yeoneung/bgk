@@ -1,0 +1,110 @@
+{
+  "rows": [
+    {
+      "arm": "A",
+      "N": 64,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "A",
+      "N": 128,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "A",
+      "N": 256,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "A",
+      "N": 512,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "A",
+      "N": 1024,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "B",
+      "N": 64,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "B",
+      "N": 128,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "B",
+      "N": 256,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "B",
+      "N": 512,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "B",
+      "N": 1024,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "C",
+      "N": 64,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "C",
+      "N": 128,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "C",
+      "N": 256,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "C",
+      "N": 512,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    },
+    {
+      "arm": "C",
+      "N": 1024,
+      "target_decode": true,
+      "permutation_equivariance": true,
+      "parameters": 329101
+    }
+  ],
+  "identical_initial_states": true
+}

@@ -1,0 +1,906 @@
+{
+  "scope": "Six preselected complete queries, device transfer and physical coefficients included; CPU single thread, GPU distinct hardware; warmed; no data/training amortization asserted.",
+  "checkpoint_sha256": "36e308ae2f894bee7046ac4aac20591b155911798b02e42955853296ca030f73",
+  "rows": [
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        0.3934103000210598
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        1.5779339999426156
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.007456399966031313
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.029683600063435733
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        0.21033369994256645
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        0.8476000000955537
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.0067989000817760825,
+        0.00625229999423027,
+        0.006178999901749194
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.006330500007607043,
+        0.006289800046943128,
+        0.00627589994110167
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.007659299997612834,
+        0.008037100080400705,
+        0.00747319997753948
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.022244299994781613,
+        0.02280220005195588,
+        0.022341900039464235
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        0.38548529997933656
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        1.5522915999172255
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.007043900084681809
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.028973300009965897
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        0.2010836999397725
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        0.8764419000362977
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.006435599992983043,
+        0.006485900026746094,
+        0.0063044000416994095
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.006363800028339028,
+        0.006241200026124716,
+        0.0062497000908479095
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.007446800009347498,
+        0.007877600030042231,
+        0.007388500031083822
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 256,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.022233600029721856,
+        0.02263279992621392,
+        0.0226744000101462
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        6.16230570001062
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        24.65939939999953
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.02213219995610416
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.0915785999968648
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        1.0346878001000732
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        3.6185245999367908
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.00786579994019121,
+        0.008955700090155005,
+        0.00817549997009337
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.00987930002156645,
+        0.012474699993617833,
+        0.012957100057974458
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.019932500086724758,
+        0.019791799946688116,
+        0.020239599980413914
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 1,
+      "time": 4.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.07254580000881106,
+        0.07101349998265505,
+        0.0777902000118047
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        6.14608610002324
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        24.828551300102845
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.02090270002372563
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.08776709996163845
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        1.0296258999733254
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        3.7036847000708804
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.006361200008541346,
+        0.006270000012591481,
+        0.006201399955898523
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.007491099997423589,
+        0.0074628000147640705,
+        0.007835000054910779
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.02113220002502203,
+        0.019456899957731366,
+        0.019729600055143237
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "test",
+      "N": 1024,
+      "rate": 20,
+      "time": 0.2,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.08940189995337278,
+        0.07463909999933094,
+        0.07799830008298159
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        0.977566699963063
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        3.8846834000432864
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.012708599912002683
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.05841430008877069
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        2.7816762999864295
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        11.631023699999787
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.07745899993460625,
+        0.06281459995079786,
+        0.07314610003959388
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.09170850005466491,
+        0.06301749998237938,
+        0.060424699913710356
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.0630266999360174,
+        0.06502029998227954,
+        0.06439620000310242
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 1,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.1693440000526607,
+        0.1740014998940751,
+        0.16688400006387383
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 10
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        19.27929590002168
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "reference",
+      "device": "CPU single core",
+      "seconds": [
+        76.96034769993275
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.15562740003224462
+      ],
+      "draws": 16,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "GC",
+      "device": "CPU single core",
+      "seconds": [
+        0.6196299999719486
+      ],
+      "draws": 64,
+      "repetitions": 1
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        14.11097429995425
+      ],
+      "draws": 16,
+      "repetitions": 1,
+      "finite": true,
+      "calls": 50
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cpu",
+      "seconds": [
+        54.60066859994549
+      ],
+      "draws": 64,
+      "repetitions": 1,
+      "finite": false,
+      "calls": 50
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.2706216999795288,
+        0.27112469996791333,
+        0.2788324999855831
+      ],
+      "draws": 1,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 50
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.3147862999467179,
+        0.2902225001016632,
+        0.2771944999694824
+      ],
+      "draws": 4,
+      "repetitions": 3,
+      "finite": true,
+      "calls": 50
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.2899508000118658,
+        0.2835507000563666,
+        0.28090859996154904
+      ],
+      "draws": 16,
+      "repetitions": 3,
+      "finite": false,
+      "calls": 50
+    },
+    {
+      "role": "long",
+      "N": 256,
+      "rate": 20,
+      "time": 10.0,
+      "method": "A_seed0",
+      "device": "cuda",
+      "seconds": [
+        0.7385909999720752,
+        0.7395535999676213,
+        0.7441195000428706
+      ],
+      "draws": 64,
+      "repetitions": 3,
+      "finite": false,
+      "calls": 50
+    }
+  ]
+}

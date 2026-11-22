@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 0,
+    "identical_initial_state": true,
+    "identical_minibatch_rng_state": true,
+    "identical_latent_generator_state": true
+  },
+  {
+    "seed": 1,
+    "identical_initial_state": true,
+    "identical_minibatch_rng_state": true,
+    "identical_latent_generator_state": true
+  },
+  {
+    "seed": 2,
+    "identical_initial_state": true,
+    "identical_minibatch_rng_state": true,
+    "identical_latent_generator_state": true
+  }
+]

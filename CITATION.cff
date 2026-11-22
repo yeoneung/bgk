@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper when using this experiment code."
+type: software
+title: "Learning stochastic transition operators for a BGK particle system: experiment code"
+authors:
+  - family-names: Kim
+    given-names: Minseok
+  - family-names: Son
+    given-names: Sungjun
+  - family-names: Lee
+    given-names: Donghyun
+  - family-names: Kim
+    given-names: Yeoneung
+repository-code: "https://github.com/yeoneung/bgk"
+date-released: 2026-11-22

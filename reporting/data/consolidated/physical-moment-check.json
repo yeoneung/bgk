@@ -1,0 +1,6 @@
+{
+  "endpoint_C_draws": 311040,
+  "max_mean_component_error": 1.363578121527098e-07,
+  "max_component_scale_error": 2.3965511131152084e-07,
+  "passed": true
+}

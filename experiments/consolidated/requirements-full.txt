@@ -1,0 +1,4 @@
+# Versions used locally; the Torch installation used CUDA 12.8 (+cu128).
+numpy==2.5.2
+numba==0.68.1
+torch==2.11.0

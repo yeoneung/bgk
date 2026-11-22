@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-19T07:09:58.952267+00:00",
+  "scope": "Post-test reporting verification only. No model, data, score, aggregation formula or scientific criterion changes.",
+  "initial_seal": "provenance/pre-test-freeze-initial.json",
+  "initial_seal_sha256": "72e8f8b01c7fa641324d4ad6a90b40d7f9bab01a6f6734e4e210ebd162c39d8a",
+  "old_analyze_sha256": "8aeb4f803399944437e1f38c20e3395cd93966c128c86ef490aa525445ea8a59",
+  "new_analyze_sha256": "77a1d19f755e93b578af56e75ca57d6fc48cf77413dade7d0cafdb43cc7534a7",
+  "original_source": "provenance/analyze-initial.py",
+  "rows_sha256": "f19dbc22584608f7be81822e8a9360aa011ff2f9f4801bcf74d642faa4797a06",
+  "trigger": "One energy U-estimator cancellation at approximately 2.04e15 minus 2.04e15: CPU/GPU residuals differ by 0.25, within one machine epsilon of the sum of terms. Both score classifications and three-significant-digit values agree.",
+  "source_functions_unchanged": [
+    "reduce_arrays",
+    "aggregate"
+  ],
+  "checkpoint_hashes_unchanged": true
+}

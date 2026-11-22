@@ -1,0 +1,4113 @@
+{
+  "protocol_sha256": "5216f4f59416320dc484f17d66b4ac7a6d28c305eaf56c3b48b1bee1e675c284",
+  "primary_steps": 12,
+  "rows": [
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": -1.5890571682952624e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": -0.0206088495794289,
+          "variance_ratio": 0.9035011785751075,
+          "model_variance": 0.0011146396261233933,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 4.924700885738679e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.6120918992952943,
+          "variance_ratio": 0.730052490857741,
+          "model_variance": 0.0009398040137442445,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 6.0239944723931216e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.5035046247405234,
+          "variance_ratio": 0.6593828799763196,
+          "model_variance": 0.0012622307336191806,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0015554689635369906,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.12753215763277778
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013939224733719014,
+          "average_cross_covariance_trace": 0.004383678817144127
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 1.2892820695544887e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.016720997058531355,
+          "variance_ratio": 0.9513479751490215,
+          "model_variance": 0.0011736677012482738,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 5.36603459776517e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.6669453404047065,
+          "variance_ratio": 0.7503930356711955,
+          "model_variance": 0.0009659886044371267,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 6.524197699842287e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.5453132020034999,
+          "variance_ratio": 0.6738974930355561,
+          "model_variance": 0.001290015486979196,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.001436543558548234,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.11778152046089868
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013913151018920648,
+          "average_cross_covariance_trace": 0.004056136516614242
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 1.455046151310606e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.018870829735884855,
+          "variance_ratio": 0.9598126717331584,
+          "model_variance": 0.0011841105058173506,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 5.444996063920246e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.6767594742803221,
+          "variance_ratio": 0.7542411268669489,
+          "model_variance": 0.000970942291461431,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 6.729471472620153e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.5624706370584711,
+          "variance_ratio": 0.6754111645464562,
+          "model_variance": 0.0012929130488657443,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0014157373010796198,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.11607562534538206
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013898208535721756,
+          "average_cross_covariance_trace": 0.003979772366145144
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": -4.9037681253652244e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.06926206415307118,
+          "variance_ratio": 0.6229552519681848,
+          "model_variance": 0.00705685721725922,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 4.495930796543969e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.16245941516602525,
+          "variance_ratio": 0.6848642141624229,
+          "model_variance": 0.003032488682795797,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -5.5505055807642976e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.11222631601381168,
+          "variance_ratio": 0.5904519367040414,
+          "model_variance": 0.004672425343724952,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.001974497075392073,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.08190245867868857
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11162703968124404,
+          "average_cross_covariance_trace": 0.081918165895381
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": -4.4028488705992415e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.062186953611108896,
+          "variance_ratio": 0.6244069202874821,
+          "model_variance": 0.007073301762872623,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 4.6147387521923924e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.16675251305057254,
+          "variance_ratio": 0.6882572373973812,
+          "model_variance": 0.0030475125435081834,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -5.888802556205239e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.11906638179158971,
+          "variance_ratio": 0.5955002900023764,
+          "model_variance": 0.00471237449526282,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.00198342889819772,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.08227295213617805
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11382446138577258,
+          "average_cross_covariance_trace": 0.08405557780823884
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N128_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": -4.2338897859900876e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.059800532667404135,
+          "variance_ratio": 0.6244533675211558,
+          "model_variance": 0.007073827918636037,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 4.620843399587643e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.166973103066413,
+          "variance_ratio": 0.6889632568631736,
+          "model_variance": 0.003050638704863347,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -5.903106583894397e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.11935559658623418,
+          "variance_ratio": 0.5966667717682522,
+          "model_variance": 0.004721605219437078,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.001983427172105201,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.08227288053758063
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11430503905403347,
+          "average_cross_covariance_trace": 0.08452356940226029
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 3.851202178405312e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.05091069262261013,
+          "variance_ratio": 0.8979506305467034,
+          "model_variance": 0.0010868253394536796,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 3.649523568547893e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.45613381080892107,
+          "variance_ratio": 0.7615277329478605,
+          "model_variance": 0.0009748765274180658,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.354507801010958e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.6559967381373035,
+          "variance_ratio": 0.7212008362524732,
+          "model_variance": 0.0014695873103700201,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0015367297073308611,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.1258197357746681
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010427133152049604,
+          "average_cross_covariance_trace": 0.00238113596910586
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 5.7820156005758745e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.07643494299796662,
+          "variance_ratio": 0.9519818060961502,
+          "model_variance": 0.001152221418825946,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 4.0821443155794586e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.5102046905476227,
+          "variance_ratio": 0.7806774466963047,
+          "model_variance": 0.0009993912044710832,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.71795608132998e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.6845347312841936,
+          "variance_ratio": 0.7352771012703995,
+          "model_variance": 0.0014982704446759101,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0016254828714296204,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.1330864005647094
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010398523047122174,
+          "average_cross_covariance_trace": 0.00211572163374797
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 6.31099823433947e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.08342779121072615,
+          "variance_ratio": 0.9588555252461674,
+          "model_variance": 0.0011605409543264426,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 4.196504679480454e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.5244979613299269,
+          "variance_ratio": 0.7838366896585898,
+          "model_variance": 0.0010034355375598079,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.851834891465189e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.6950469080450763,
+          "variance_ratio": 0.7341693085928918,
+          "model_variance": 0.0014960131011183988,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.001667489603367378,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.13652570149574036
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010384791826643983,
+          "average_cross_covariance_trace": 0.002051149666653449
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.00010972827511214638,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.16302736231329368,
+          "variance_ratio": 0.6551132850529879,
+          "model_variance": 0.007054958112739295,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 7.853074932943443e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.26927690128506654,
+          "variance_ratio": 0.6445375390023459,
+          "model_variance": 0.003007522185066727,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -5.8609906365170004e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.11765207697652431,
+          "variance_ratio": 0.7673346435767602,
+          "model_variance": 0.00611612310011442,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.00304099331831173,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.1276252857264167
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09343615570232733,
+          "average_cross_covariance_trace": 0.06934292408164318
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.00013007963125629597,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.19326412588483627,
+          "variance_ratio": 0.6567524065826624,
+          "model_variance": 0.007072609920445512,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 7.98097904183849e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.2736626511217839,
+          "variance_ratio": 0.6471977562193669,
+          "model_variance": 0.0030199352127232254,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -5.91516433092823e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.11873954632432732,
+          "variance_ratio": 0.7741302054803363,
+          "model_variance": 0.006170287855328631,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.003151301418095359,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.1322547279116562
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09515457549582411,
+          "average_cross_covariance_trace": 0.07099570384975232
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N128_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.00013334857429790536,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.19812091563279596,
+          "variance_ratio": 0.6569500573871755,
+          "model_variance": 0.007074738434976668,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 8.006363506993513e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.27453306814646405,
+          "variance_ratio": 0.6480642700032577,
+          "model_variance": 0.0030239785139601887,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -5.901709911767611e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.11846946564054375,
+          "variance_ratio": 0.7752313560721873,
+          "model_variance": 0.006179064694257904,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.0031711905647402727,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.13308944136141182
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09553095732363182,
+          "average_cross_covariance_trace": 0.07135786988239105
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 1.083616027219035e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.09193030713848852,
+          "variance_ratio": 0.8790093865827519,
+          "model_variance": 0.00016577926283955688,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 1.9040894380886667e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.1419609297229547,
+          "variance_ratio": 0.6806331987725964,
+          "model_variance": 0.00018158050087542908,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 2.214000087378868e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.2977828679251775,
+          "variance_ratio": 0.8021770776518742,
+          "model_variance": 0.000218960525851783,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0006433130540332427,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.1225547470371711
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.004013871094270217,
+          "average_cross_covariance_trace": 0.0018790190932083106
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 1.3518148553692866e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.11468338574448776,
+          "variance_ratio": 0.9229223433572191,
+          "model_variance": 0.000174061151195127,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 2.049772899785645e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.2293333073207935,
+          "variance_ratio": 0.6886353249760991,
+          "model_variance": 0.00018371532193135276,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 2.344944125273937e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.374538478733826,
+          "variance_ratio": 0.8202892148443041,
+          "model_variance": 0.00022390437577524735,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0005923224081881492,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.11284074284647659
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.004027604107659776,
+          "average_cross_covariance_trace": 0.001849443320974559
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 1.4050963879437684e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.11920361018870541,
+          "variance_ratio": 0.9291464421459135,
+          "model_variance": 0.00017523500272024171,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 2.0774872272501368e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.2459547319896718,
+          "variance_ratio": 0.6890842064173387,
+          "model_variance": 0.00018383507529789577,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 2.325088648390467e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.3628997719963034,
+          "variance_ratio": 0.8191426842178081,
+          "model_variance": 0.00022359142124703073,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0005730192715874063,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.10916338699570326
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.004028763739131641,
+          "average_cross_covariance_trace": 0.0018434379562608726
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 6.170372639240887e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5974320211901305,
+          "variance_ratio": 0.5431840744223556,
+          "model_variance": 0.0008976145990194093,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.2791703702169045e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.4357367381413087,
+          "variance_ratio": 0.5142610121523021,
+          "model_variance": 0.0004303840769378233,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 4.67063427980216e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.8024182451410833,
+          "variance_ratio": 0.5839332210559653,
+          "model_variance": 0.0005438238297086091,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.00117768256320884,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.11766993162027123
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.029897536818646195,
+          "average_cross_covariance_trace": 0.025731592147914442
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 6.0879517816588576e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5894518127955345,
+          "variance_ratio": 0.543885800737822,
+          "model_variance": 0.0008987742055228741,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.2733143294372564e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.43461716755497143,
+          "variance_ratio": 0.5196286526678747,
+          "model_variance": 0.0004348762452220965,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 4.586168996244892e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.7879070501840169,
+          "variance_ratio": 0.5858293149851863,
+          "model_variance": 0.0005455896841332153,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.001156503160214442,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.11555375958888908
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0306936503568917,
+          "average_cross_covariance_trace": 0.026525675997395963
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N1024_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 6.068625309860604e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5875805719833548,
+          "variance_ratio": 0.5435830712893919,
+          "model_variance": 0.0008982739434841667,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.273635451747122e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.4346785604151427,
+          "variance_ratio": 0.5208193322318996,
+          "model_variance": 0.0004358727227169524,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 4.573129064283544e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.7856667807271611,
+          "variance_ratio": 0.5863162506495515,
+          "model_variance": 0.0005460431730053468,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.0011537457687372799,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.11527825065574845
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.030878976436106383,
+          "average_cross_covariance_trace": 0.026710543299015118
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 3.396398024156301e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.31887389911892444,
+          "variance_ratio": 0.8425241361766121,
+          "model_variance": 0.00014358264225806813,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 2.970234303421945e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.738709902756298,
+          "variance_ratio": 0.6608030511232575,
+          "model_variance": 0.0001806157438584313,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00018659053062238646,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 7.138960160643402,
+          "variance_ratio": 0.6465191654366008,
+          "model_variance": 0.00027036846021672844,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.0040542451794396,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.6984939612939461
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.002424207721325109,
+          "average_cross_covariance_trace": 0.0009143496817397876
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 2.092965944856171e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.19649999994485273,
+          "variance_ratio": 0.891645058168543,
+          "model_variance": 0.00015195381106726107,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 3.1258518602947944e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.8298050015051888,
+          "variance_ratio": 0.6707281880323884,
+          "model_variance": 0.00018332855818743943,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.0001966412728782765,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 7.523501907270954,
+          "variance_ratio": 0.6547343740463252,
+          "model_variance": 0.00027380398606176727,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.004249852187406325,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.732194516589524
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.002433577245283313,
+          "average_cross_covariance_trace": 0.00089415110370904
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 1.8447241770848213e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.17319359714682128,
+          "variance_ratio": 0.8970226952042785,
+          "model_variance": 0.00015287026592183616,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 3.1526171299736626e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.845472802320423,
+          "variance_ratio": 0.6722015604927618,
+          "model_variance": 0.00018373127161689244,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00019878384160390536,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 7.605476660880823,
+          "variance_ratio": 0.6532093491765983,
+          "model_variance": 0.0002731662344716163,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.0043213652035434535,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.7445152835177357
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0024344262665323742,
+          "average_cross_covariance_trace": 0.0008897890167325468
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 7.61641742681353e-05,
+          "allowance": 0.00012285121161401688,
+          "ratio": 0.6199708840270423,
+          "variance_ratio": 0.42483412392213715,
+          "model_variance": 0.0008350621897410232,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 3.8073159963505074e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.6929768530028904,
+          "variance_ratio": 0.4582182288067908,
+          "model_variance": 0.0004028028549111068,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.8011830069047853e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.4171888937237517,
+          "variance_ratio": 0.5775796766177704,
+          "model_variance": 0.0006204983496407581,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.0019301506458307138,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.18482392436434658
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.016742282368524947,
+          "average_cross_covariance_trace": 0.01394948077032254
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 8.881521554889646e-05,
+          "allowance": 0.00012285121161401688,
+          "ratio": 0.7229494474009971,
+          "variance_ratio": 0.4263278719615308,
+          "model_variance": 0.0008379983298447923,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 3.761424870757274e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.6846241216233983,
+          "variance_ratio": 0.4610026252740847,
+          "model_variance": 0.00040525051581964585,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.613495956343784e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.3892360777896232,
+          "variance_ratio": 0.5799914701496015,
+          "model_variance": 0.0006230893582353451,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.002050686792249498,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.1963660097746214
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01720859369083516,
+          "average_cross_covariance_trace": 0.01441484156698173
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "A_seed0_N1024_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 9.073046175968177e-05,
+          "allowance": 0.00012285121161401688,
+          "ratio": 0.738539413390122,
+          "variance_ratio": 0.426399452784207,
+          "model_variance": 0.0008381390304974979,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 3.7541132889990765e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.6832933266691245,
+          "variance_ratio": 0.46169226554183823,
+          "model_variance": 0.0004058567533092284,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.5881641917873808e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.38546333934115107,
+          "variance_ratio": 0.5804608749788294,
+          "model_variance": 0.0006235936435030591,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.0020656885422545845,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.1978025206056605
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.017316158569620772,
+          "average_cross_covariance_trace": 0.014522178059799676
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 7.045688267196425e-05,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.9137715909741136,
+          "variance_ratio": 0.7526796937662243,
+          "model_variance": 0.0009285727925373278,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 9.120642229056583e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 1.1336061528006363,
+          "variance_ratio": 0.8164426878285337,
+          "model_variance": 0.0010510149949791918,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 0.0004009444063045698,
+          "allowance": 0.0001196412937715822,
+          "ratio": 3.3512209176711876,
+          "variance_ratio": 0.7819126807865144,
+          "model_variance": 0.001496784715931276,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.002209556657210246,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.18116049533069928
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013520911561182368,
+          "average_cross_covariance_trace": 0.0029785356016039156
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 7.062535619135138e-05,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.91595656297414,
+          "variance_ratio": 0.7372973194186987,
+          "model_variance": 0.0009095957237761599,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 9.287595943323563e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 1.154356857956357,
+          "variance_ratio": 0.8190225912254213,
+          "model_variance": 0.001054336130921922,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 0.00040887466295551453,
+          "allowance": 0.0001196412937715822,
+          "ratio": 3.417504525955172,
+          "variance_ratio": 0.7736866465226002,
+          "model_variance": 0.001481037941820171,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.002121151617979891,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.17391220837483462
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013506908398156705,
+          "average_cross_covariance_trace": 0.002783881206477568
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 7.0662418072921e-05,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.9164372270796476,
+          "variance_ratio": 0.7337516279291963,
+          "model_variance": 0.0009052214425577993,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 9.328807246896179e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 1.1594790177913321,
+          "variance_ratio": 0.8196299810641687,
+          "model_variance": 0.0010551180300531634,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 0.00040986153903527976,
+          "allowance": 0.0001196412937715822,
+          "ratio": 3.425753150227402,
+          "variance_ratio": 0.7719574267742826,
+          "model_variance": 0.0014777277644137056,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0021069021523873604,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.1727439014945757
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.013493477577085144,
+          "average_cross_covariance_trace": 0.002728825333230762
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.00014867671372997043,
+          "allowance": 0.0007080020189013937,
+          "ratio": 0.20999475956392327,
+          "variance_ratio": 0.6258890611553307,
+          "model_variance": 0.007090091502500352,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 6.943008435430322e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.2508839973203887,
+          "variance_ratio": 0.6798124183492773,
+          "model_variance": 0.0030101199952306352,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": 2.4286383275528927e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": 0.049104919987068146,
+          "variance_ratio": 0.5742385738857659,
+          "model_variance": 0.00454412408391032,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.0025637519141703535,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.10634484488717268
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11559689008918997,
+          "average_cross_covariance_trace": 0.08638641532100806
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.00015016592356978503,
+          "allowance": 0.0007080020189013937,
+          "ratio": 0.2120981572945193,
+          "variance_ratio": 0.6270380139921028,
+          "model_variance": 0.007103106877349266,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 6.978304353170204e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.2521594071105432,
+          "variance_ratio": 0.6828889868202062,
+          "model_variance": 0.003023742635860717,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": 2.5110824202249725e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": 0.05077186665761176,
+          "variance_ratio": 0.5777040101500235,
+          "model_variance": 0.004571547132632229,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.0025121364000553204,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.1042038249967551
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1179904018325302,
+          "average_cross_covariance_trace": 0.08871522032490146
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N128_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.0001509352498535658,
+          "allowance": 0.0007080020189013937,
+          "ratio": 0.21318477324086157,
+          "variance_ratio": 0.6273450203357198,
+          "model_variance": 0.007106584655126808,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 6.98838685507189e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.25252373597512834,
+          "variance_ratio": 0.6836303943619843,
+          "model_variance": 0.003027025490962923,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": 2.5415282323224518e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": 0.051387454063124886,
+          "variance_ratio": 0.5786388283485413,
+          "model_variance": 0.0045789446327012635,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.0025033514922448152,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.10383942559707349
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11851007281397151,
+          "average_cross_covariance_trace": 0.0892203199907391
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 4.1556942311691906e-05,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.549359036050957,
+          "variance_ratio": 0.7384329160354137,
+          "model_variance": 0.0008937547091484755,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 6.685958283629011e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.8356410291753821,
+          "variance_ratio": 0.7861907776785427,
+          "model_variance": 0.0010064491443594506,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.176049161483551e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.6419841489805571,
+          "variance_ratio": 0.7701540389014956,
+          "model_variance": 0.0015693390047646044,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.002978094491302777,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.24383146900864566
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010124971061161,
+          "average_cross_covariance_trace": 0.0014077744725416632
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 4.2285111706677504e-05,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.5589850194524969,
+          "variance_ratio": 0.7179552431700361,
+          "model_variance": 0.0008689697677429714,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 6.802635987094983e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.8502239314415929,
+          "variance_ratio": 0.7911076968578695,
+          "model_variance": 0.001012743582352644,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.6372563136265e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.6781981779356511,
+          "variance_ratio": 0.7623832974056469,
+          "model_variance": 0.0015535046039702226,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0030796628928389663,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.2521473812887141
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010103379606349409,
+          "average_cross_covariance_trace": 0.0012301335103707027
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 4.247009079094769e-05,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.5614303372687615,
+          "variance_ratio": 0.713282187293638,
+          "model_variance": 0.0008633137824734247,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 6.830622551674825e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.8537218177035887,
+          "variance_ratio": 0.7922796266595866,
+          "model_variance": 0.0010142438387530945,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 8.747865797097658e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.686883244978781,
+          "variance_ratio": 0.7608850429574305,
+          "model_variance": 0.0015504516184298212,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0030981001978867134,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.2536569355313621
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.010090246166028409,
+          "average_cross_covariance_trace": 0.001181047874429849
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.00021990120272933296,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.3267153613218112,
+          "variance_ratio": 0.5901067464517125,
+          "model_variance": 0.006354898417187444,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 8.417476647570534e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.2886298739858882,
+          "variance_ratio": 0.6312196450456155,
+          "model_variance": 0.0029453786183859863,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": 0.00013907646717686373,
+          "allowance": 0.0004981629553115728,
+          "ratio": 0.2791786617089568,
+          "variance_ratio": 0.6799235949871701,
+          "model_variance": 0.005419403959438041,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.0026267650742988757,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.11024083516555787
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09301078382777442,
+          "average_cross_covariance_trace": 0.06927710068809871
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.00021581010469362373,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.32063706544916476,
+          "variance_ratio": 0.5920566260013821,
+          "model_variance": 0.006375896798477625,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 8.590855166727338e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.29457491217622656,
+          "variance_ratio": 0.6342870229039674,
+          "model_variance": 0.0029596915271007454,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": 0.00013848679185477663,
+          "allowance": 0.0004981629553115728,
+          "ratio": 0.2779949620464271,
+          "variance_ratio": 0.6837413010203857,
+          "model_variance": 0.005449833394958321,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.0026087929555404787,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.10948657609572113
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.094839478091748,
+          "average_cross_covariance_trace": 0.07104222074029605
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N128_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.00021498036200458555,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.3194042860050845,
+          "variance_ratio": 0.5923618657727601,
+          "model_variance": 0.006379183945678799,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 8.626213449791965e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.295787325018292,
+          "variance_ratio": 0.6349772635989214,
+          "model_variance": 0.002962912308013403,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": 0.00013848364518317447,
+          "allowance": 0.0004981629553115728,
+          "ratio": 0.27798864549565067,
+          "variance_ratio": 0.6847620796241375,
+          "model_variance": 0.005457969620333742,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.0026057141238422232,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.1093573627979387
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09524281154091072,
+          "average_cross_covariance_trace": 0.07143112386835555
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 2.7014973373583188e-05,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 2.29185868166344,
+          "variance_ratio": 0.7742690890663457,
+          "model_variance": 0.00014602547001674155,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 3.399928201027473e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 2.03907709993601,
+          "variance_ratio": 0.6979367063145896,
+          "model_variance": 0.00018619676051724924,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 6.221101419532813e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 3.646629865969421,
+          "variance_ratio": 0.8807524004205523,
+          "model_variance": 0.00024040827656882584,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0017056423947988952,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.32493444819736494
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.003698384110749948,
+          "average_cross_covariance_trace": 0.0015204204338460977
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 2.6876907730470056e-05,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 2.2801456609459105,
+          "variance_ratio": 0.7633256005872603,
+          "model_variance": 0.0001439615518371998,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 3.435877384211706e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 2.0606373070516257,
+          "variance_ratio": 0.7010868638858317,
+          "model_variance": 0.00018703716499745117,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 6.332673061034681e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 3.712029937863201,
+          "variance_ratio": 0.874523507990362,
+          "model_variance": 0.00023870805151878952,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0016509112936616069,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.314507866282241
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.003712264212841991,
+          "average_cross_covariance_trace": 0.0015128527147321305
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 2.683511563750562e-05,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 2.276600161575584,
+          "variance_ratio": 0.7606015679125147,
+          "model_variance": 0.00014344780518595437,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 3.444712491029055e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 2.065936084826198,
+          "variance_ratio": 0.7019753420961298,
+          "model_variance": 0.0001872741947496492,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 6.349409632053938e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 3.7218404321176615,
+          "variance_ratio": 0.87275442112085,
+          "model_variance": 0.00023822516538053222,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.001645712330665905,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.3135174346552139
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0037134670051579203,
+          "average_cross_covariance_trace": 0.001509513127120213
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 8.562735710542337e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.8290670274811105,
+          "variance_ratio": 0.634830679566164,
+          "model_variance": 0.0010490611060163825,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.658774455661023e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.5083102710978613,
+          "variance_ratio": 0.5059922373440467,
+          "model_variance": 0.00042346395480302734,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 6.463594907887663e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 1.110450138585835,
+          "variance_ratio": 0.6647870160163211,
+          "model_variance": 0.0006191239134104767,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.0014704643128442413,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.14692366223965858
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.028680917617712555,
+          "average_cross_covariance_trace": 0.024534255346332485
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 8.542634602759353e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.8271207843361542,
+          "variance_ratio": 0.6364046411369109,
+          "model_variance": 0.0010516620859617174,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.6834639720797813e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.5130304664334879,
+          "variance_ratio": 0.5098454920983236,
+          "model_variance": 0.0004266887364828305,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 6.499411487827597e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 1.1166034521404073,
+          "variance_ratio": 0.6680056876186488,
+          "model_variance": 0.0006221214998711114,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.0014466202453907034,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.14454124623516063
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.029420539514116082,
+          "average_cross_covariance_trace": 0.0252720641525312
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N1024_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 8.55772445107837e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.828581823905037,
+          "variance_ratio": 0.636623388397901,
+          "model_variance": 0.0010520235669848293,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.6882904813822558e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.5139532089575006,
+          "variance_ratio": 0.5107064084986899,
+          "model_variance": 0.00042740923580425775,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 6.507133500133029e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 1.1179300992705152,
+          "variance_ratio": 0.6687296403583184,
+          "model_variance": 0.0006227957255140765,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.0014461634472592438,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.14449560456008423
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.029589207972269493,
+          "average_cross_covariance_trace": 0.0254403297917861
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 5.6774052940699746e-05,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 5.330283288715056,
+          "variance_ratio": 0.7103597968292201,
+          "model_variance": 0.00012105924590540554,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 3.92342217693179e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 2.296685141595007,
+          "variance_ratio": 0.691573770660582,
+          "model_variance": 0.00018902623226166413,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00039880002725324815,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 15.25810284759899,
+          "variance_ratio": 0.7224701241998337,
+          "model_variance": 0.0003021304633724001,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.006282904171995798,
+          "allowance": 0.005804266613743076,
+          "ratio": 1.0824630552151802
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0021377194326625956,
+          "average_cross_covariance_trace": 0.0005899173248023862
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 5.643308059224426e-05,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 5.298270791513482,
+          "variance_ratio": 0.6949445312431454,
+          "model_variance": 0.00011843218221794518,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 4.0595731323574615e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 2.376384919553809,
+          "variance_ratio": 0.6947064458765002,
+          "model_variance": 0.00018988247901087052,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00040978777718015725,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 15.678494540155254,
+          "variance_ratio": 0.7139090738082652,
+          "model_variance": 0.00029855030962607903,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.0065863360346881394,
+          "allowance": 0.005804266613743076,
+          "ratio": 1.1347404371627787
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0021453880270081785,
+          "average_cross_covariance_trace": 0.0005805854060970489
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 5.640844491759729e-05,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 5.29595784892659,
+          "variance_ratio": 0.6913277671085293,
+          "model_variance": 0.0001178158146522289,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 4.087854135375334e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 2.3929399973638,
+          "variance_ratio": 0.6952621738225443,
+          "model_variance": 0.0001900343748233778,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00041169621641530204,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 15.751511491354561,
+          "variance_ratio": 0.7119345745745093,
+          "model_variance": 0.0002977245919272554,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.006652811726238328,
+          "allowance": 0.005804266613743076,
+          "ratio": 1.14619333827397
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.002145924937033582,
+          "average_cross_covariance_trace": 0.00057764432991874
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.0002075599787065683,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.689523253207268,
+          "variance_ratio": 0.5168344202089564,
+          "model_variance": 0.0010158997556239716,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 6.779952603130724e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 1.2340321168324024,
+          "variance_ratio": 0.4579804055564355,
+          "model_variance": 0.0004025937932060393,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 5.684517495262842e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.8466128629783691,
+          "variance_ratio": 0.5729145334634014,
+          "model_variance": 0.000615486549978632,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.0041349240679874055,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.39594468693147206
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01549648071256408,
+          "average_cross_covariance_trace": 0.012720822405324073
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.00021592355368654044,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.7576021501924228,
+          "variance_ratio": 0.5185607588849196,
+          "model_variance": 0.001019293080391943,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 6.810929954497365e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 1.239670363693182,
+          "variance_ratio": 0.4612616552417545,
+          "model_variance": 0.00040547821957284794,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 5.649762673350422e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.8414367193028333,
+          "variance_ratio": 0.5755619968261038,
+          "model_variance": 0.0006183307405099037,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.00417525673996777,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.3998067910276539
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.015915342493663345,
+          "average_cross_covariance_trace": 0.013138697446585476
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "B_seed0_N1024_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.00021736018233077287,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.76929620371748,
+          "variance_ratio": 0.5188401377295021,
+          "model_variance": 0.0010198422328648437,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 6.817418279119435e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 1.2408513160444377,
+          "variance_ratio": 0.4620231876142587,
+          "model_variance": 0.00040614765477744617,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 5.647981034346038e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.8411713742670317,
+          "variance_ratio": 0.5761647529778845,
+          "model_variance": 0.0006189782861430982,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.004182128867199167,
+          "allowance": 0.010443186143076232,
+          "ratio": 0.40046483993507026
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01600948554263136,
+          "average_cross_covariance_trace": 0.013232609473328572
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 3.612170309168561e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.04684707135917333,
+          "variance_ratio": 0.8736282276552888,
+          "model_variance": 0.001077785689865134,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 4.8188016826324026e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.5989296695747259,
+          "variance_ratio": 0.6650780343610875,
+          "model_variance": 0.0008561617335368823,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 4.840835276557197e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.4046124146567041,
+          "variance_ratio": 0.5783247401416884,
+          "model_variance": 0.001107064322090651,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0023955023915831347,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.19640609730867917
+        },
+        "model_moments": {
+          "mean_variance_trace": 6.361776574361463e-16,
+          "average_cross_covariance_trace": -0.009375961801931775
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 5.401594407251143e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.07005452594732499,
+          "variance_ratio": 0.9369288244187587,
+          "model_variance": 0.0011558789510395092,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 5.128113210045623e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.6373740512094672,
+          "variance_ratio": 0.6823124881483956,
+          "model_variance": 0.0008783478215878552,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 4.9859296738056807e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.4167398660302655,
+          "variance_ratio": 0.5957027947571341,
+          "model_variance": 0.001140330449089453,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0022450237285038394,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.1840684235716474
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.713482276366083e-16,
+          "average_cross_covariance_trace": -0.009658176052670478
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 5.730740493786082e-06,
+          "allowance": 7.710557361151342e-05,
+          "ratio": 0.07432329759531633,
+          "variance_ratio": 0.9470686083876051,
+          "model_variance": 0.0011683882927869449,
+          "reference_variance": 0.0012336891777842147
+        },
+        "momentum": {
+          "error": 5.1942977162969536e-05,
+          "allowance": 8.045688713424442e-05,
+          "ratio": 0.6456001345950823,
+          "variance_ratio": 0.6854597134553028,
+          "model_variance": 0.0008823992768087171,
+          "reference_variance": 0.0012873101941479107
+        },
+        "energy": {
+          "error": 5.0895231171957146e-05,
+          "allowance": 0.0001196412937715822,
+          "ratio": 0.42539853563541147,
+          "variance_ratio": 0.5974368914595064,
+          "model_variance": 0.0011436499622574027,
+          "reference_variance": 0.0019142607003453153
+        },
+        "law": {
+          "error": 0.0022161743469923667,
+          "allowance": 0.012196680369949378,
+          "ratio": 0.18170307655619616
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.630178913663606e-16,
+          "average_cross_covariance_trace": -0.009715655167985017
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.012900727805124784,
+          "average_cross_covariance_trace": 0.0012809245007206276
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": -6.339842938539705e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.0895455488725475,
+          "variance_ratio": 0.6230273707895432,
+          "model_variance": 0.00705767418159718,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 5.143629184278789e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.18586384598072167,
+          "variance_ratio": 0.571123064952633,
+          "model_variance": 0.0025288578307024285,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -4.8921280042382555e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.0989145034438575,
+          "variance_ratio": 0.4402963553890446,
+          "model_variance": 0.0034841986650992708,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.012071898151207405,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.5007442917109782
+        },
+        "model_moments": {
+          "mean_variance_trace": 6.665879849341207e-16,
+          "average_cross_covariance_trace": -0.029798119501394323
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": -5.3407333940082427e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.07543387238210783,
+          "variance_ratio": 0.6232769493733011,
+          "model_variance": 0.007060501415855984,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 5.292974655988926e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.19126040991590806,
+          "variance_ratio": 0.5724372281583806,
+          "model_variance": 0.0025346767725691025,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -5.1562071486624554e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.10425395028947734,
+          "variance_ratio": 0.44090150429370945,
+          "model_variance": 0.0034889873920101637,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.012112250219745269,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.5024181020534755
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.633201875936033e-16,
+          "average_cross_covariance_trace": -0.0298295925199896
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N128_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": -5.071566011883403e-05,
+          "allowance": 0.0007080020189013937,
+          "ratio": -0.07163208404056459,
+          "variance_ratio": 0.6234543901167744,
+          "model_variance": 0.007062511470329815,
+          "reference_variance": 0.011328032302422299
+        },
+        "momentum": {
+          "error": 5.316482359112589e-05,
+          "allowance": 0.0002767417814442676,
+          "ratio": 0.19210985530868468,
+          "variance_ratio": 0.5725073934371712,
+          "model_variance": 0.002534987455197071,
+          "reference_variance": 0.004427868503108281
+        },
+        "energy": {
+          "error": -5.178640255074733e-05,
+          "allowance": 0.0004945814651958456,
+          "ratio": -0.10470752786953069,
+          "variance_ratio": 0.4410915431226062,
+          "model_variance": 0.003490491226929201,
+          "reference_variance": 0.00791330344313353
+        },
+        "law": {
+          "error": 0.01211462061434515,
+          "allowance": 0.024107909667745384,
+          "ratio": 0.5025164264056301
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.278401309387611e-16,
+          "average_cross_covariance_trace": -0.029835884268679627
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1050493324416419,
+          "average_cross_covariance_trace": 0.0751871167063882
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 4.819690610978187e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.0637135564077796,
+          "variance_ratio": 0.839952729117421,
+          "model_variance": 0.0010166281740815657,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 2.5572988303465126e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.31962266826167607,
+          "variance_ratio": 0.7327918032366214,
+          "model_variance": 0.0009380899703998719,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 5.04505233007283e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.3961379833602286,
+          "variance_ratio": 0.7040782082979764,
+          "model_variance": 0.0014346966176569205,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0018227659283662767,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.14923894969431678
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.426385664584735e-16,
+          "average_cross_covariance_trace": -0.008186917162628421
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 5.8107704190634486e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.07681506527086324,
+          "variance_ratio": 0.89685770571825,
+          "model_variance": 0.0010855025290927602,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 2.9110599826462646e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.3638373224442891,
+          "variance_ratio": 0.7542896490623533,
+          "model_variance": 0.0009656106296993454,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 5.563841954758349e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.43687339347403503,
+          "variance_ratio": 0.720521598184787,
+          "model_variance": 0.0014682032303817345,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0018663131171387237,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.15280437551965304
+        },
+        "model_moments": {
+          "mean_variance_trace": 4.588791852192195e-16,
+          "average_cross_covariance_trace": -0.008419223760088215
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 6.267717692562816e-06,
+          "allowance": 7.564623421946808e-05,
+          "ratio": 0.08285564717443364,
+          "variance_ratio": 0.9061763892176783,
+          "model_variance": 0.0010967813021265978,
+          "reference_variance": 0.0012103397475114893
+        },
+        "momentum": {
+          "error": 3.0236991899761823e-05,
+          "allowance": 8.000993309563526e-05,
+          "ratio": 0.3779154753650372,
+          "variance_ratio": 0.7583484576436108,
+          "model_variance": 0.0009708065497478958,
+          "reference_variance": 0.0012801589295301642
+        },
+        "energy": {
+          "error": 5.657315029923711e-05,
+          "allowance": 0.00012735593510317602,
+          "ratio": 0.4442129081256008,
+          "variance_ratio": 0.7208553961425028,
+          "model_variance": 0.0014688834087983813,
+          "reference_variance": 0.0020376949616508163
+        },
+        "law": {
+          "error": 0.0019074392950750307,
+          "allowance": 0.012213741332941652,
+          "ratio": 0.15617158109697976
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.298055843113448e-16,
+          "average_cross_covariance_trace": -0.0084683818148574
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.011042595948024645,
+          "average_cross_covariance_trace": 0.001515502057032243
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.00020061667834021728,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.2980636292007082,
+          "variance_ratio": 0.6769230388561108,
+          "model_variance": 0.0072898287878435915,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 5.38050208965837e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.18449396477590768,
+          "variance_ratio": 0.5176622324399968,
+          "model_variance": 0.0024155003459446177,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -8.187405235855323e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.16435194846502713,
+          "variance_ratio": 0.5228177872593233,
+          "model_variance": 0.0041671752638489865,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.01444474565650608,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.6062212569018305
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.610315665659962e-16,
+          "average_cross_covariance_trace": -0.02425945214735117
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.000223787961401929,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.33249006263461356,
+          "variance_ratio": 0.6781154406833492,
+          "model_variance": 0.007302669841653148,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 5.431498095678886e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.18624258510569894,
+          "variance_ratio": 0.5179176077298001,
+          "model_variance": 0.002416691970641591,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -8.44424652180231e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.16950771693814345,
+          "variance_ratio": 0.5238556798027262,
+          "model_variance": 0.004175447897716465,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.014605456789450327,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.6129660281375703
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.176854063733057e-16,
+          "average_cross_covariance_trace": -0.02428992428419604
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N128_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.0002279304709609731,
+          "allowance": 0.0006730666162731558,
+          "ratio": 0.3386447425115946,
+          "variance_ratio": 0.6781312898748562,
+          "model_variance": 0.00730284052264032,
+          "reference_variance": 0.010769065860370493
+        },
+        "momentum": {
+          "error": 5.4410797874292476e-05,
+          "allowance": 0.0002916356692856431,
+          "ratio": 0.1865711351686536,
+          "variance_ratio": 0.5180370298724828,
+          "model_variance": 0.0024172492147457314,
+          "reference_variance": 0.00466617070857029
+        },
+        "energy": {
+          "error": -8.467127812349669e-05,
+          "allowance": 0.0004981629553115728,
+          "ratio": -0.16996703030746152,
+          "variance_ratio": 0.5239895658227136,
+          "model_variance": 0.004176515050602735,
+          "reference_variance": 0.007970607284985165
+        },
+        "law": {
+          "error": 0.014633730667837547,
+          "allowance": 0.023827514281382606,
+          "ratio": 0.6141526344303345
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.037178172155047e-16,
+          "average_cross_covariance_trace": -0.024296264850721273
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08830014733053015,
+          "average_cross_covariance_trace": 0.06471568366776076
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 1.746189327984327e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.14814077792437638,
+          "variance_ratio": 0.8498738484637756,
+          "model_variance": 0.0001602843635750847,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 1.7064056966011143e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.0234018406883327,
+          "variance_ratio": 0.5876393343571853,
+          "model_variance": 0.0001567714370370168,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 1.7080322215261504e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.001199127135128,
+          "variance_ratio": 0.7089687612669182,
+          "model_variance": 0.0001935185847417849,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0012567457330346574,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.23941711494346227
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.412144394392699e-16,
+          "average_cross_covariance_trace": -0.0020431345698304062
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 1.4489282087428746e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.12292215314791409,
+          "variance_ratio": 0.8968872608365452,
+          "model_variance": 0.00016915099112843694,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 1.7981149288469908e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.0784036478643686,
+          "variance_ratio": 0.5928185166171983,
+          "model_variance": 0.00015815314822976236,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 1.7359607404927446e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.0175700178356246,
+          "variance_ratio": 0.7291817952881865,
+          "model_variance": 0.00019903589093471705,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.0011851107309584982,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.22577024503555385
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.3236932467996385e-16,
+          "average_cross_covariance_trace": -0.0020827677572235904
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 1.460213714447249e-06,
+          "allowance": 1.178736437360772e-05,
+          "ratio": 0.12387957716117723,
+          "variance_ratio": 0.9046642526918977,
+          "model_variance": 0.00017061771491611082,
+          "reference_variance": 0.00018859782997772352
+        },
+        "momentum": {
+          "error": 1.822834999717194e-05,
+          "allowance": 1.667385799749391e-05,
+          "ratio": 1.0932292934191759,
+          "variance_ratio": 0.5919064948005899,
+          "model_variance": 0.00015790983747359044,
+          "reference_variance": 0.00026678172795990254
+        },
+        "energy": {
+          "error": 1.730276418878409e-05,
+          "allowance": 1.705986526789714e-05,
+          "ratio": 1.014238032778842,
+          "variance_ratio": 0.7294550058851562,
+          "model_variance": 0.0001991104659103021,
+          "reference_variance": 0.00027295784428635426
+        },
+        "law": {
+          "error": 0.001176374131927893,
+          "allowance": 0.005249189195732455,
+          "ratio": 0.22410587389082393
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.0929658885858186e-16,
+          "average_cross_covariance_trace": -0.0020882186484917627
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.004421699805112528,
+          "average_cross_covariance_trace": 0.0020446788251885237
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 5.8586556193353395e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5672507436353205,
+          "variance_ratio": 0.5586245770336276,
+          "model_variance": 0.0009231301124755317,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.66740512947938e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.5099603020506658,
+          "variance_ratio": 0.3592950818380329,
+          "model_variance": 0.0003006933803866999,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 4.078537625983063e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.7006956247325438,
+          "variance_ratio": 0.44024770545591024,
+          "model_variance": 0.0004100078306360217,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.007584301289077458,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.7577969156999577
+        },
+        "model_moments": {
+          "mean_variance_trace": 3.230545290577824e-16,
+          "average_cross_covariance_trace": -0.004120759553617979
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 5.812298513874234e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5627623244050096,
+          "variance_ratio": 0.559457186361713,
+          "model_variance": 0.0009245060038599836,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.6721107741255042e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.51085993740735,
+          "variance_ratio": 0.35959828244460346,
+          "model_variance": 0.00030094712840590074,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 3.90094802190739e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.6701856061952463,
+          "variance_ratio": 0.441101817326642,
+          "model_variance": 0.0004108032749981372,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.007592381077008159,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.7586042199116472
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.8045419237375887e-16,
+          "average_cross_covariance_trace": -0.0041207640815493956
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N1024_fourier3d_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 5.8145621490237976e-05,
+          "allowance": 0.00010328158552581481,
+          "ratio": 0.5629814956288091,
+          "variance_ratio": 0.5596884897610189,
+          "model_variance": 0.0009248882339690687,
+          "reference_variance": 0.001652505368413037
+        },
+        "momentum": {
+          "error": 2.674425558102418e-05,
+          "allowance": 5.230613282549917e-05,
+          "ratio": 0.5113024828321162,
+          "variance_ratio": 0.35967454837034607,
+          "model_variance": 0.000301010955216172,
+          "reference_variance": 0.0008368981252079868
+        },
+        "energy": {
+          "error": 3.867151911474138e-05,
+          "allowance": 5.820698006413048e-05,
+          "ratio": 0.6643794107190308,
+          "variance_ratio": 0.4413946783179676,
+          "model_variance": 0.0004110760198602756,
+          "reference_variance": 0.0009313116810260877
+        },
+        "law": {
+          "error": 0.007594889878097533,
+          "allowance": 0.010008355974993687,
+          "ratio": 0.758854890560817
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.630701715172217e-16,
+          "average_cross_covariance_trace": -0.004120765507146392
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.030279452745705756,
+          "average_cross_covariance_trace": 0.026161004052752318
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j0_steps6",
+      "scores": {
+        "density": {
+          "error": 3.4477884541305143e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.3236987360981964,
+          "variance_ratio": 0.7839389691664976,
+          "model_variance": 0.0001335985804190621,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 2.4284650694136112e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.4215700962791629,
+          "variance_ratio": 0.591008376720424,
+          "model_variance": 0.00016153892965002742,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.0001622448927444471,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 6.207495212683134,
+          "variance_ratio": 0.5956103924869549,
+          "model_variance": 0.00024907887239047465,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.004077663517505124,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.7025286377869376
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.0620032843200624e-16,
+          "average_cross_covariance_trace": -0.001476044387261115
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j0_steps12",
+      "scores": {
+        "density": {
+          "error": 2.576771259559851e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.24192249931529788,
+          "variance_ratio": 0.8314887059933994,
+          "model_variance": 0.0001417019884511035,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 2.594499153883955e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.5187628014240313,
+          "variance_ratio": 0.6015108791477988,
+          "model_variance": 0.00016440955393826404,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00016992818634432811,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 6.501458291780011,
+          "variance_ratio": 0.6046154059254578,
+          "model_variance": 0.000252844687462569,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.004213838477025798,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.7259898204966093
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.1964534656441903e-16,
+          "average_cross_covariance_trace": -0.0015029596834469383
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j0_steps24",
+      "scores": {
+        "density": {
+          "error": 2.5061585194079283e-06,
+          "allowance": 1.0651226185463395e-05,
+          "ratio": 0.23529295836645447,
+          "variance_ratio": 0.837983040754543,
+          "model_variance": 0.00014280875050654444,
+          "reference_variance": 0.00017041961896741432
+        },
+        "momentum": {
+          "error": 2.6125532807958325e-05,
+          "allowance": 1.7082978009806967e-05,
+          "ratio": 1.529331290654371,
+          "variance_ratio": 0.6033521429539682,
+          "model_variance": 0.00016491282224404078,
+          "reference_variance": 0.00027332764815691146
+        },
+        "energy": {
+          "error": 0.00017159851449389266,
+          "allowance": 2.61369340105086e-05,
+          "ratio": 6.565365104602547,
+          "variance_ratio": 0.6034310152440507,
+          "model_variance": 0.0002523493860052474,
+          "reference_variance": 0.0004181909441681376
+        },
+        "law": {
+          "error": 0.00426710349332738,
+          "allowance": 0.005804266613743076,
+          "ratio": 0.7351666932776535
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.3275200196344602e-16,
+          "average_cross_covariance_trace": -0.0015072650788759356
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0028141724765647852,
+          "average_cross_covariance_trace": 0.0011252723764969062
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 6,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j2_steps6",
+      "scores": {
+        "density": {
+          "error": 0.00020062814463601506,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.6330986239383911,
+          "variance_ratio": 0.4364357806874158,
+          "model_variance": 0.0008578666311865341,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 4.212584006284728e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.7667404571839356,
+          "variance_ratio": 0.3475880754546936,
+          "model_variance": 0.0003055519408095029,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.615161430189669e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.3894841219872276,
+          "variance_ratio": 0.4417574021133865,
+          "model_variance": 0.00047458342121401353,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.011137169797104315,
+          "allowance": 0.010443186143076232,
+          "ratio": 1.0664532494700567
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.0463392557951933e-16,
+          "average_cross_covariance_trace": -0.0028564386253701526
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 12,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j2_steps12",
+      "scores": {
+        "density": {
+          "error": 0.00023328290187498498,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.898905992135679,
+          "variance_ratio": 0.4389908480490792,
+          "model_variance": 0.0008628889211247065,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 4.170810374939011e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.7591371587930991,
+          "variance_ratio": 0.3479535591285403,
+          "model_variance": 0.0003058732241151283,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.5614970691730252e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.38149172186565755,
+          "variance_ratio": 0.4418722778128667,
+          "model_variance": 0.0004747068330735837,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.011550488708449227,
+          "allowance": 0.010443186143076232,
+          "ratio": 1.1060311048948535
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.8097579857911293e-16,
+          "average_cross_covariance_trace": -0.0028565075379474027
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "steps": 24,
+      "finite": true,
+      "key": "C_seed0_N1024_slabsT_j2_steps24",
+      "scores": {
+        "density": {
+          "error": 0.0002389448009888887,
+          "allowance": 0.00012285121161401688,
+          "ratio": 1.9449934424710709,
+          "variance_ratio": 0.439141942274465,
+          "model_variance": 0.000863185914863211,
+          "reference_variance": 0.00196561938582427
+        },
+        "momentum": {
+          "error": 4.1711116720839294e-05,
+          "allowance": 5.494145987491774e-05,
+          "ratio": 0.7591919984616489,
+          "variance_ratio": 0.3482296378226249,
+          "model_variance": 0.00030611591477902215,
+          "reference_variance": 0.0008790633579986839
+        },
+        "energy": {
+          "error": 2.570025144441717e-05,
+          "allowance": 6.714423727587613e-05,
+          "ratio": 0.3827618346280756,
+          "variance_ratio": 0.4420866092559606,
+          "model_variance": 0.0004749370910139161,
+          "reference_variance": 0.001074307796414018
+        },
+        "law": {
+          "error": 0.011620178376344464,
+          "allowance": 0.010443186143076232,
+          "ratio": 1.112704323866579
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.70872568303064e-16,
+          "average_cross_covariance_trace": -0.002856518652582469
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.020448652337068073,
+          "average_cross_covariance_trace": 0.017582196497163777
+        }
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0049498858861625195,
+      "velocity_RMS": 0.0327049158513546
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0013748323544859886,
+      "velocity_RMS": 0.008755452930927277
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.004105494357645512,
+      "velocity_RMS": 0.00839793961495161
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0009211403084918857,
+      "velocity_RMS": 0.0021306038834154606
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.004866768606007099,
+      "velocity_RMS": 0.0291297510266304
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0012913198443129659,
+      "velocity_RMS": 0.007488640490919352
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005547879729419947,
+      "velocity_RMS": 0.007724215742200613
+    },
+    {
+      "track": "A_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0011630719527602196,
+      "velocity_RMS": 0.0017547253519296646
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005503992550075054,
+      "velocity_RMS": 0.03719542548060417
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0017114162910729647,
+      "velocity_RMS": 0.01060953363776207
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.003944518510252237,
+      "velocity_RMS": 0.00718168867751956
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.001156458049081266,
+      "velocity_RMS": 0.001921074348501861
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005024635698646307,
+      "velocity_RMS": 0.02871803753077984
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0015178890898823738,
+      "velocity_RMS": 0.007938944734632969
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.004840906243771315,
+      "velocity_RMS": 0.00646057678386569
+    },
+    {
+      "track": "A_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0010916515020653605,
+      "velocity_RMS": 0.0015050854999572039
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.001236302312463522,
+      "velocity_RMS": 0.01742163673043251
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.00027914211386814713,
+      "velocity_RMS": 0.0040360139682888985
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0026346135418862104,
+      "velocity_RMS": 0.0053622545674443245
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.00046080685569904745,
+      "velocity_RMS": 0.0011839696671813726
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0011181016452610493,
+      "velocity_RMS": 0.01488770917057991
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0002526135358493775,
+      "velocity_RMS": 0.0034559958148747683
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0030203612986952066,
+      "velocity_RMS": 0.0052329422906041145
+    },
+    {
+      "track": "B_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.000393396447179839,
+      "velocity_RMS": 0.0010963944951072335
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0012555343564599752,
+      "velocity_RMS": 0.022664692252874374
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.00031037483131513,
+      "velocity_RMS": 0.0052251676097512245
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0015747444704174995,
+      "velocity_RMS": 0.0034176537301391363
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0003081400354858488,
+      "velocity_RMS": 0.0007539744256064296
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0012462526792660356,
+      "velocity_RMS": 0.018436208367347717
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.00027553574182093143,
+      "velocity_RMS": 0.004216574598103762
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0017100656405091286,
+      "velocity_RMS": 0.0033046279568225145
+    },
+    {
+      "track": "B_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0004499648930504918,
+      "velocity_RMS": 0.0007150283781811595
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0050711375661194324,
+      "velocity_RMS": 0.031143788248300552
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0013002293417230248,
+      "velocity_RMS": 0.00909461546689272
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005218352656811476,
+      "velocity_RMS": 0.0070830462500452995
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0008436554344370961,
+      "velocity_RMS": 0.0015726694837212563
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005078804679214954,
+      "velocity_RMS": 0.029389651492238045
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0012519366573542356,
+      "velocity_RMS": 0.008123797364532948
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0049246507696807384,
+      "velocity_RMS": 0.007342561613768339
+    },
+    {
+      "track": "C_seed0",
+      "N": 128,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0009496011771261692,
+      "velocity_RMS": 0.0015888488851487637
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0057151783257722855,
+      "velocity_RMS": 0.0362156517803669
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0016957580810412765,
+      "velocity_RMS": 0.012150201946496964
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.0036687746178358793,
+      "velocity_RMS": 0.007114987354725599
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "fourier3d",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0007770571974106133,
+      "velocity_RMS": 0.0018409990007057786
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.005211386829614639,
+      "velocity_RMS": 0.0291798934340477
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.05,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0015628576511517167,
+      "velocity_RMS": 0.009220431558787823
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 6,
+      "fine": 12,
+      "finite": true,
+      "position_circular_RMS": 0.004988272674381733,
+      "velocity_RMS": 0.006593183148652315
+    },
+    {
+      "track": "C_seed0",
+      "N": 1024,
+      "family": "slabsT",
+      "rate": 10,
+      "time": 0.4,
+      "coarse": 12,
+      "fine": 24,
+      "finite": true,
+      "position_circular_RMS": 0.0016510792775079608,
+      "velocity_RMS": 0.0016287363832816482
+    }
+  ],
+  "selection_from_test": false
+}

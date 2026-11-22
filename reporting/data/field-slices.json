@@ -1,0 +1,98 @@
+[
+  {
+    "family": "fourier3d",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.13536255585268764,
+    "analytic_amplitude": null
+  },
+  {
+    "family": "bumps",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.566648599219212,
+    "analytic_amplitude": null
+  },
+  {
+    "family": "anisotropic",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.11129244264582605,
+    "analytic_amplitude": null
+  },
+  {
+    "family": "sinusoidalT",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.6410846121546583,
+    "analytic_amplitude": 0.9
+  },
+  {
+    "family": "checkerT",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.06454916027864988,
+    "analytic_amplitude": 0.9
+  },
+  {
+    "family": "checker3d",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.4088763248058731,
+    "analytic_amplitude": null
+  },
+  {
+    "family": "shell",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.8296496418617207,
+    "analytic_amplitude": null
+  },
+  {
+    "family": "slabsT",
+    "role": "illustration",
+    "ic": 0,
+    "slice_axes": [
+      0,
+      1
+    ],
+    "fixed_axis": 2,
+    "fixed_value": 0.34106491958365825,
+    "analytic_amplitude": 0.9
+  }
+]

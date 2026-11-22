@@ -1,0 +1,2525 @@
+{
+  "seconds": 66.24225040001329,
+  "files": [
+    {
+      "file": "data/train/N256_anisotropic_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.8657107000472024,
+      "sha256": "f85c82f5d81a4e8b0e3a5c1cc0a5e81264202ec176b1dc62cf18a76a02ee4eb9",
+      "events": 32863
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.8159590000286698,
+      "sha256": "44f663155d8ec4d5d3222dd746525e7ec60acfe06fe5ce656a702167b6fba24b",
+      "events": 32794
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.8653667001053691,
+      "sha256": "ee2d1fc7e2953e17ef63e0a545bc8d24f3e986c84e742159635cb4b015972ed3",
+      "events": 32767
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 1.098263799911365,
+      "sha256": "c7a595fb8f12f1ef4c73decfc155036420cab4e3f206eac84489953e28565ffc",
+      "events": 33017
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.8324275000486523,
+      "sha256": "abc706521607a7c1e0628b0002b1558868eab37bfd19b6a31e0c79555f8f90f7",
+      "events": 32573
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.8297572999726981,
+      "sha256": "9c3b4842346ae2e1a9960a7c12cbe3615ecadf62631de3e8cefa6b10f345b434",
+      "events": 32576
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.8336209000553936,
+      "sha256": "0a1dc614dab22e741b70388e80f221283fea9b5fc5e27cb9a098a187486c2cda",
+      "events": 32149
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.8441205000272021,
+      "sha256": "5f83cfd69b8361465ce47c630479765f9c64d119e6bd1e6d39ee2b42dbae9932",
+      "events": 32781
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.8469743999885395,
+      "sha256": "3aade91c380ef3cf1f7588494dae2520c6d216ad98860442de0db2af51288330",
+      "events": 33018
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.825375400017947,
+      "sha256": "15807322b973dedea32448bd92143c950a01e676f55a53b641eee9ffb81be440",
+      "events": 32629
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.8617159000132233,
+      "sha256": "82988411dc692fb489f95d1b9c7aafd764789f4794a813a0b936a535ae550dbb",
+      "events": 32850
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.8201482000295073,
+      "sha256": "8602a48eff17c042bc107f66ae287aaad49ecaec0b82219b502fbf65ecb0b0bd",
+      "events": 32605
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.8687415000749752,
+      "sha256": "02c084ea83b73fd5a11b2ebfd25f96b86e8864df06ba3d1f1cdd7acd40e2471b",
+      "events": 33068
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.8947960999794304,
+      "sha256": "d846756210ebfd1b0e9e34a41c3447cbb8c18b1856c7ec58d361ff3ac30edbc2",
+      "events": 32966
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.8548918999731541,
+      "sha256": "31be8885bc7947ad8c6904543bdf8a643693ed41625bb8946fcc895c29ec776f",
+      "events": 32834
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.8628456998849288,
+      "sha256": "ff02432850b89e35d0164145b452c73f3d9345503761107117392aa1e76f49d7",
+      "events": 33100
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.8448391000274569,
+      "sha256": "8a313f9f4289e1b750e5f45253fba4f276cd5c5129f8f8707e920077065b9352",
+      "events": 32680
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.8497732999967411,
+      "sha256": "60e6b5f11e40909a1daaacf7da5465f2aac35c533c8b7bbbce13114fcafcb022",
+      "events": 32716
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.8971225999994203,
+      "sha256": "b802831d0d59db3d6e1b6862e76f5b7fa9e016846a2155e4f911125e8b8f38eb",
+      "events": 33316
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.8619929000269622,
+      "sha256": "8616be6d8c468cfaf8e9a23e54d1450c44c900657ef0dac27c11e5721566559b",
+      "events": 32936
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.8463872999418527,
+      "sha256": "fcbede2102765f1661eacd1b7bb3911db28f237da0a8f24635476ae66f6f68a7",
+      "events": 32851
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.8969995999941602,
+      "sha256": "b8b77ed2953eed19406e2828dea5e5732734dbbc58d6ffa89ad3aa66a7a00620",
+      "events": 32792
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.8867259999969974,
+      "sha256": "833c537b37ad39ee62dabd52b9f9159d7faf2b07150ff864e0cffdddaca627ef",
+      "events": 32741
+    },
+    {
+      "file": "data/train/N256_anisotropic_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.897665899945423,
+      "sha256": "ffad1f83f6c3f57d9ddb4741c161c5fff382df26d0543c77e9b39422ef412374",
+      "events": 32783
+    },
+    {
+      "file": "data/train/N256_bumps_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.8684055999619886,
+      "sha256": "c194d84efead408326c37d7883e88423bff6c5850183d74e8e8120d5e072795b",
+      "events": 32876
+    },
+    {
+      "file": "data/train/N256_bumps_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.8247286999830976,
+      "sha256": "64e8bd19a87cb72ed120d03bd35cfc7bfbf05e04a91ec29539afc295e167e6a5",
+      "events": 32808
+    },
+    {
+      "file": "data/train/N256_bumps_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.8376207000110298,
+      "sha256": "704fbb7fa828ffa216b992db78bb5f21c310607a8c4e3a589d3433356a6c9a8c",
+      "events": 32672
+    },
+    {
+      "file": "data/train/N256_bumps_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.8306874999543652,
+      "sha256": "b6b08ebf0eaa36dc037d22f2f8f6247ddae481aeb2f656e0a17e4fe56bd044ac",
+      "events": 33039
+    },
+    {
+      "file": "data/train/N256_bumps_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.8318446999182925,
+      "sha256": "e445759c765e799e06bbce1912cf24a9b5c2713637d4545ca65b37d078d922d5",
+      "events": 32431
+    },
+    {
+      "file": "data/train/N256_bumps_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.8473634000401944,
+      "sha256": "9e9d074cdb7dc4793afdc0db1acc52566614e654be34577bbd2cbf5d502a3f4f",
+      "events": 32858
+    },
+    {
+      "file": "data/train/N256_bumps_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.8465262999525294,
+      "sha256": "0e7fe32148337f78d5bf7e5173343454c6359bce5ff7354b27aa3c281a347cd9",
+      "events": 33096
+    },
+    {
+      "file": "data/train/N256_bumps_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.8232372000347823,
+      "sha256": "c2e09ab35be789944137291be843a7cd10adf666c3dc4d845054d57517573529",
+      "events": 32807
+    },
+    {
+      "file": "data/train/N256_bumps_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.8349897000007331,
+      "sha256": "a7166d7707c05a7115582b014b62ba61b2e065daef405b4782ad4cef7d62750c",
+      "events": 32687
+    },
+    {
+      "file": "data/train/N256_bumps_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.8456298999954015,
+      "sha256": "49d62853634719d21ca4eac602a2424ccca4bd27f08b3127b1e7d5ffe9e1e74b",
+      "events": 32706
+    },
+    {
+      "file": "data/train/N256_bumps_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.8790943999774754,
+      "sha256": "8b2b1223cec93263b362531f3b641b392787079bf519917f333a0b1a0687c60b",
+      "events": 33237
+    },
+    {
+      "file": "data/train/N256_bumps_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.8618424999294803,
+      "sha256": "6f69aafe02d3e431cf91120f8e3e2489bc15e50d79b3edb8bb176ff923b296ea",
+      "events": 32769
+    },
+    {
+      "file": "data/train/N256_bumps_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.8716027000918984,
+      "sha256": "df7afc1d47ce3297138ace506d740ff751199c31866e99908e464a62c2e297c1",
+      "events": 32740
+    },
+    {
+      "file": "data/train/N256_bumps_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.8408812000416219,
+      "sha256": "f24eae549d845d0dd359dca5effcc8bf4f3548eeda94f560808fba8127848a4a",
+      "events": 32559
+    },
+    {
+      "file": "data/train/N256_bumps_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.8759003999875858,
+      "sha256": "13eb4819de9408ab33561c94d1adf6b30d2d8d604f7886754cf3f86b4bd0c459",
+      "events": 32576
+    },
+    {
+      "file": "data/train/N256_bumps_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.92997700010892,
+      "sha256": "9863cc02b07104224f1bf47c93e3bce257b02eeecb231dbf90d99294d3cc184e",
+      "events": 32826
+    },
+    {
+      "file": "data/train/N256_bumps_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.8632370999548584,
+      "sha256": "594328210169da50e9ee8a96ddfe9530fb200f7b4dfb26d1b89cbbf60c6a926c",
+      "events": 32827
+    },
+    {
+      "file": "data/train/N256_bumps_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.8671486999373883,
+      "sha256": "fef8eab7a214c79f826d40b9b4ba5433eb71f65b1dbb80ea6b7d90cedbbb5750",
+      "events": 32663
+    },
+    {
+      "file": "data/train/N256_bumps_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.9096680000657216,
+      "sha256": "695fd6dae9bb5671f71701750fc59968528acc7a4418463c71c4da5afb31c9bb",
+      "events": 32773
+    },
+    {
+      "file": "data/train/N256_bumps_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.9692469999426976,
+      "sha256": "cd3c96bd8c7ba2e0caf3a75377cd84ba0febdb89501f1cd80eb1a50ef2f694cb",
+      "events": 32867
+    },
+    {
+      "file": "data/train/N256_bumps_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.86817939998582,
+      "sha256": "060d05f75474683ba670e716de7970d515265e182be458caa2e8647a0e62345b",
+      "events": 32752
+    },
+    {
+      "file": "data/train/N256_bumps_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.8562466000439599,
+      "sha256": "0d36c7c6e4a1a199fdc2da2076b657374bc1a836cf722710026d5c7e58640f1e",
+      "events": 32747
+    },
+    {
+      "file": "data/train/N256_bumps_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.938158500008285,
+      "sha256": "887006584befdf16a6252d8eecbadddfc8b65c92ce6f5dc55c69eb828750f2f7",
+      "events": 32882
+    },
+    {
+      "file": "data/train/N256_bumps_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.8773210000945255,
+      "sha256": "83211c492a04e778f59186af75782463b0dc32d1e5c83a3c246242959e3eff78",
+      "events": 32773
+    },
+    {
+      "file": "data/train/N256_checkerT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.8785591999767348,
+      "sha256": "8275fe348aba69a3b7eea49ac431ba0036f7cf9c9591dec5588e62147f0cb604",
+      "events": 32765
+    },
+    {
+      "file": "data/train/N256_checkerT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.8696408000541851,
+      "sha256": "1cb2febcfa70effc2f3c82360dfe897fbc963d35c50e4a095fe3fc57d79c2c5f",
+      "events": 32915
+    },
+    {
+      "file": "data/train/N256_checkerT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.8728208999382332,
+      "sha256": "d176d0397bb22f0a407dfebbdd761c2abeb63a0f8771e5be20dd48b9623a4882",
+      "events": 32941
+    },
+    {
+      "file": "data/train/N256_checkerT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.8937905000057071,
+      "sha256": "e2ea4ebb9eb91cebee3afe16cbbb36698acc687a279bfbaffb11f5d0f7ff33ea",
+      "events": 33026
+    },
+    {
+      "file": "data/train/N256_checkerT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.8836991999996826,
+      "sha256": "eb93e211b0c825a765eb2bd974974c9e60bf109d5fe974068422a767123538a9",
+      "events": 32957
+    },
+    {
+      "file": "data/train/N256_checkerT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.8703792000887915,
+      "sha256": "b2274ded4eb324d2d1f69f49bc442997c98a889ea5b64e3319ff2a190078c4af",
+      "events": 32708
+    },
+    {
+      "file": "data/train/N256_checkerT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.831078700022772,
+      "sha256": "b7d0e1a1d7a0c7431333ca8d248c23d3a2da3bf621f56d6bc0e72fc6e58631ad",
+      "events": 32774
+    },
+    {
+      "file": "data/train/N256_checkerT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.8559623999753967,
+      "sha256": "b26b4df618cf24b46ab618b17b7b5d1dd15a4598ee326311282e562ee98d5fec",
+      "events": 32857
+    },
+    {
+      "file": "data/train/N256_checkerT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.8513303999789059,
+      "sha256": "f069298075cb0616e26ecea407cc0301bf219fec19ba7c014879c91805f869d2",
+      "events": 32756
+    },
+    {
+      "file": "data/train/N256_checkerT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.8318632000591606,
+      "sha256": "284c210e0c12f57e27113832baa1036749c0738956e0bd1648a90aa9be06674a",
+      "events": 32635
+    },
+    {
+      "file": "data/train/N256_checkerT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.827430099947378,
+      "sha256": "a0f8bd5c6850973109372bcee9d4ff8981d7b73e78f84330d4331be1cf4841d0",
+      "events": 32776
+    },
+    {
+      "file": "data/train/N256_checkerT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.8571020000381395,
+      "sha256": "3f2531c0828389f2684c5283ccd0995fa7b630203bc69610aee9d310190885f9",
+      "events": 32661
+    },
+    {
+      "file": "data/train/N256_checkerT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.8711436000885442,
+      "sha256": "97c2d7cb11d679ddb70482320e732e658e8a6177c89334ba3b6d389e30e29d5d",
+      "events": 32921
+    },
+    {
+      "file": "data/train/N256_checkerT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.9056835999945179,
+      "sha256": "cfc43ba876c1d17b28d69d3b8a255d12f5cc27cc254705170bf51e54de82575c",
+      "events": 32921
+    },
+    {
+      "file": "data/train/N256_checkerT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.8770991999190301,
+      "sha256": "d4e2dbbaa95e0b40d86a3c0ed09308799dd1568633a70d3b1dde1e993cc80de8",
+      "events": 32681
+    },
+    {
+      "file": "data/train/N256_checkerT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.8624609999824315,
+      "sha256": "2be951e995667c4981d0b8e287806703ec628d8fd603958c165bae9ab43913ef",
+      "events": 32713
+    },
+    {
+      "file": "data/train/N256_checkerT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.8570317999692634,
+      "sha256": "dd48ec7662ef40a1909d5336cc6b2710f2f172e94b10e805f830ceebc14e26d2",
+      "events": 32631
+    },
+    {
+      "file": "data/train/N256_checkerT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.8477061999728903,
+      "sha256": "457446cc698189f90bebe8c2497ccf1c14fb52ffa99989bf65e1b26e9ab98ee6",
+      "events": 32581
+    },
+    {
+      "file": "data/train/N256_checkerT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.8521411999827251,
+      "sha256": "1167f58b4b24829f6a880529ac88b597c46855dca0a2582d6698d895ab6a0124",
+      "events": 32921
+    },
+    {
+      "file": "data/train/N256_checkerT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.8773599000414833,
+      "sha256": "9f7fc0e004117f5a2a30cb5ffe4e58ee78a49ec9e8edcf1bae9d3d2baf027246",
+      "events": 32563
+    },
+    {
+      "file": "data/train/N256_checkerT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.8730278000002727,
+      "sha256": "ae68e410f706ac15d7fd5ae52ad914baa65b8c0f1a3c9e44fa3c1f38a3a912e1",
+      "events": 33137
+    },
+    {
+      "file": "data/train/N256_checkerT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.8697867000009865,
+      "sha256": "34e774c58acaeb88be2f5c09e34f5bf6191923b42d75f63f70e65cc8947a4eb5",
+      "events": 32652
+    },
+    {
+      "file": "data/train/N256_checkerT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.8789160000160336,
+      "sha256": "7890964a73320fb7bf5d10bed7391ff8f3d56748e6035aa81ccf59bf49d428d7",
+      "events": 33010
+    },
+    {
+      "file": "data/train/N256_checkerT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.865042099962011,
+      "sha256": "bc89bbe8ec003e38918099782d25b04ee1717a43d769cb48a48400c94c59ce30",
+      "events": 32902
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.8549552999902517,
+      "sha256": "25208172df55530904c39e47db770cfc3f3c0db880e730018306cad06883364e",
+      "events": 33060
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.8427601999137551,
+      "sha256": "7b2f877f6f0ca01ff0cff7ad4ad9fb3bc4c11f8cb974e96d048b0740676513cd",
+      "events": 32598
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.8588442000327632,
+      "sha256": "fe2bb193ffb1d9e0fbe6dbb647be270d2143f6a87dfdeaff27d0597796c72305",
+      "events": 32704
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.865155499894172,
+      "sha256": "76e68a99da70edf963c222c7d02cb613b180489ed57065476d6255c8b0f9db2f",
+      "events": 32981
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.8452054000226781,
+      "sha256": "61e1b0bc12b7a6762f4e6aa93ce5408a825ba00b26c8750caf13ffd63f46c3bc",
+      "events": 32890
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.8556920000119135,
+      "sha256": "04a7a541fba78b1018ee8499af67b8e60857505f1f428d9c3cd110f42657884f",
+      "events": 32862
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.8261744999326766,
+      "sha256": "fd63f08e977ae63350ad0c66d28fb28653fe7cf5039f15fa1893fba5c6113268",
+      "events": 32523
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.8297152000013739,
+      "sha256": "3c79c4669c8b5a5c753b26b5efb8245f7803efb9f5fa563a673b0e1d8ea3fb5d",
+      "events": 32820
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.8522161999717355,
+      "sha256": "52de7dc063cd16ff265c2ac70c944f6cacdb4b768bda3af5d2f6abe8caea42e1",
+      "events": 33124
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.8496063000056893,
+      "sha256": "9c867fbc3355c5c67fbb1772d916481a0fc846857be3090c335d0bbf77215c8f",
+      "events": 32923
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.8452431000769138,
+      "sha256": "2256247e87ca60bd5273fa246d38f950fa58f3cbcfd3240f7211447ec872233b",
+      "events": 32761
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.8484815999399871,
+      "sha256": "79a0a8d3073315dbb1a3672cbc5f0ec3d1ec26ee51792ecd77477cb0424c1edf",
+      "events": 33034
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.8481366999913007,
+      "sha256": "b5a6d55263c2f06349ae20ba2c9af594fa01e2f820a2cc7c0849e744bdac618e",
+      "events": 32483
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.8637006999924779,
+      "sha256": "c501155ad31f63195a45aa2b29000781016e35ec121d2311a3504cf03a4a6d44",
+      "events": 32568
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.8513967000180855,
+      "sha256": "4e76f78834d9600a108bd561b1ac0cc236b0d5abd65f14f162be686bf700b3d5",
+      "events": 32574
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.8827904999488965,
+      "sha256": "72e527629ba4fbafc24154896683df3df10e66f5608c85c645a1a4ca7c70cfe8",
+      "events": 32673
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.8533951999852434,
+      "sha256": "b456a461274030429a0edb83d329eafada0325d581dcd8e0b32107ba8aa9a597",
+      "events": 32852
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.8546180999837816,
+      "sha256": "2eba50b52a5b283967e53da56c7264534e04cdd4723d44889af1126c3adb0e32",
+      "events": 32999
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.9294737000018358,
+      "sha256": "fa65eb17e28488773ae4951432513a299b7e29d5e0f6af6e7a25df95003fc6b5",
+      "events": 32582
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.896015900070779,
+      "sha256": "321f58e233fa8b2c4cdec5e268cb755f5fee5b77fe0fe0c5229ff92913051867",
+      "events": 32911
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.8406481998972595,
+      "sha256": "242f1761776ff041416b59f58e64ea651d01b23ab214decfc658d2befab81b5d",
+      "events": 32709
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.8690303999464959,
+      "sha256": "bbe430edd77e959ba729a85f22f635f77b8246e2f5b6447048245bea1155637e",
+      "events": 32499
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.9276798999635503,
+      "sha256": "c6775063d93920b4e3da13f1df4581e220fa5b3a7eb32bcd98035e94df8ba3fd",
+      "events": 32919
+    },
+    {
+      "file": "data/train/N256_fourier3d_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.8699041000800207,
+      "sha256": "7b897f3badd08a78b47a32e1179d9249c81426e9fc9cafd7bdc8a92d17aa1240",
+      "events": 32877
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.8601861000061035,
+      "sha256": "c964701a2e7d7251b0f5fd61ede33cd95435b8b846c717385fcca6f849766af9",
+      "events": 32497
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.8515758001012728,
+      "sha256": "96be4f17115ff19b2eeb3e2bec398fe2d630ff50d65da2c343e573280027b838",
+      "events": 33110
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.8518928000703454,
+      "sha256": "a4eea134616b196a4d1bf53d1ca449fe285842ad5beefa3eed7e2a5cba11c907",
+      "events": 32970
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.8348758000647649,
+      "sha256": "0dcf4391f6f239ffbb2b36a5b27135245931dedb43524a46e8c28424a113afbe",
+      "events": 32464
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.8699038000777364,
+      "sha256": "7ce32f102e755b7ad3fb6af6c286c5f9defa20eb70e9126e0d50c9601af3b6ae",
+      "events": 32885
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.86350840004161,
+      "sha256": "985a3f7ebac4c3894af2c91840431d71f5104447d3da2dda8355d64d9f3689b5",
+      "events": 32734
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.8215855000307783,
+      "sha256": "a31cb846439e97a6f365a05cb9007dd4fe5ddfa1105abee6c7fa75b3c7187204",
+      "events": 32727
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.8207209000829607,
+      "sha256": "4242b7377c1abac4b6ad81bf958a99052cd55d23c40d9ae5d9993d7d68153a55",
+      "events": 32499
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.8590825999854133,
+      "sha256": "6760834ddf4a3ecd20de2cd82be736f45dd5e65ee81fd36d28cdc1434f3b002c",
+      "events": 33039
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.8467733999714255,
+      "sha256": "f0212fd6fd2c2ebeac5432d4be1c209a1b68b954ca8ccb6cf9058bf87e6a86f8",
+      "events": 32711
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.9262422999599949,
+      "sha256": "d9ef96bd7fc0cc194f7f405f2aa04a0368bb5375bd344a66db8f4f940cde185d",
+      "events": 33058
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.8311029999749735,
+      "sha256": "666ecfbadb26d3c9f2c97d1f319b4aa83fa2381e4f25abe5610a9494e6cd3c69",
+      "events": 32681
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.8910788999637589,
+      "sha256": "7c66584e7d657213b471308eabae1741d7976d3c99c4530372b34e522b35664a",
+      "events": 32891
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.857723499997519,
+      "sha256": "adaea963b961de8953a2adef69d112282876dc141511ecd973db7d8fa5120fa4",
+      "events": 32952
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.89456079993397,
+      "sha256": "76310480b516292b355f58c3793badbbdc61803f0899164f6023b98a89fc2d7b",
+      "events": 32980
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.9184110999340191,
+      "sha256": "7f8c2b6bd6bc6bfdbe7d6258fc9eab43c95050d8d40a29acac262803f023c243",
+      "events": 32849
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.8404345000162721,
+      "sha256": "b1cffa0623ec13f5ecd176fa7db1fe5951333586921bd0a6714670cff70954ec",
+      "events": 32707
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.8813191000372171,
+      "sha256": "11e7b646668099e18718961a2bec46928816be15207663c8ac1aced198390e27",
+      "events": 32931
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.8916067999089137,
+      "sha256": "384dda456464f552af48bf992ca40d87344bc09c702aac9b73fa05591b7febcd",
+      "events": 32839
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.8578893999801949,
+      "sha256": "596f54efbf13bb3d870ea2e5d43c06bc2e02fa15d11d1214519dcd512a870bc8",
+      "events": 33091
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.8935572999762371,
+      "sha256": "edc8104c6300d53ac34edaebb0c3ba5958dc1fdca244767280555a29a5a7c598",
+      "events": 32631
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.8725619000615552,
+      "sha256": "55743cc98386a3b8afedded09cf6e3c5818042952c10d7dbf04281978a2e7a4b",
+      "events": 32846
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.8741743999999017,
+      "sha256": "0a799ae7eb42085f9b120d7e22227030f4b0448a6b18f1d536fc186b1faaaeb9",
+      "events": 32816
+    },
+    {
+      "file": "data/train/N256_sinusoidalT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.8661761999828741,
+      "sha256": "ff8199e876c9c1bf5c26f19faad9b295907078cd3b679bfd9a31fe397d362ce0",
+      "events": 32798
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 3.2760328000877053,
+      "sha256": "94a886afa7c01652b14af7650b594b83e722c1196b779e67b48a3e7f919634a7",
+      "events": 65013
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 3.3353873998858035,
+      "sha256": "e42339d559a5a622ec5d7ace011c42150b661442028ed0cba7aecf3f6bf62762",
+      "events": 65396
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 3.2815930999349803,
+      "sha256": "511aaabdd9bba8b778e8ac1c90450a6a99e515c4b0306fc4283c4d6b46cca77d",
+      "events": 65620
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 3.3484698000829667,
+      "sha256": "3d9a518041fe8603915e74cf3e188526586de552778275904d55ee17cfc57915",
+      "events": 65494
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 3.3347005000105128,
+      "sha256": "48a2d6897377d76a844f65af49e434e837ffe9c6b19f59cafa6d29c0b9310cc7",
+      "events": 65332
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 3.2973889000713825,
+      "sha256": "2c4b73df7e051e5273cf23654b739abe96533a4b8f92258c988d1f553da4bb23",
+      "events": 65429
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 3.3305728000123054,
+      "sha256": "130af37cec3b3c4ea374772d268c29c84c1c039d1ed2a7061d901d4d9d9faf30",
+      "events": 65999
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 3.3107687999727204,
+      "sha256": "b92ed6de66ceda9b8d9895144f21397377b8affb4b3f4bfe5b0a6d611e393d94",
+      "events": 65655
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 3.3063416000222787,
+      "sha256": "5b909e6ed51849945bfc18ee69a05c2c26777d71ba73aa563b0a8bc8cba1c043",
+      "events": 65279
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 3.2762098000384867,
+      "sha256": "bdece1171044ed520c9b71f132680024d806361ff1b7caa531b2ea896fa92379",
+      "events": 65566
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 3.228903199895285,
+      "sha256": "1c3a9a31e12fb4e2d563516c7c51c4ad3daad24aa9d3f71140210bd8b13278fd",
+      "events": 65447
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 3.2875504000112414,
+      "sha256": "54d0a7a1cadc90fbb2ed4bd02c518aff11af882a042e15dc1490e631fb9005f8",
+      "events": 65608
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 3.3633135999552906,
+      "sha256": "dd4074f0af6ece335eb86fedef8332f6be6c9a99e60b5a2ed0aa9c0e1f1d6906",
+      "events": 65007
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 3.3314804000547156,
+      "sha256": "72b81d6a52d4fd69d77dda5e206b7f011ebae24f154e891a932c07873d5863e7",
+      "events": 65718
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 3.360088299959898,
+      "sha256": "4b8d2dde64b0a7c215d8e9f86f745243f1a6df45a33da3a8371ed2d6bfd74fd5",
+      "events": 65361
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 3.3532670999411494,
+      "sha256": "139b5ca0b472f47101f3efea69eb1a75b4334a3e46e214ef1165a816767f4713",
+      "events": 65753
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 3.3700791998999193,
+      "sha256": "f897aec790a9d335ba7e8b2088c77c2ca712df0a688aa6bb69a7c80c3156db00",
+      "events": 65499
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 3.376739300088957,
+      "sha256": "0321ba3e3705260bfcdcf86d853a46e3b41508abc94edd4b6b6bee52aa9376df",
+      "events": 65645
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 3.354534500045702,
+      "sha256": "8f4ff67acaddf506978e88127b34646f61fb13870e6cb008b82969e8b7a6048c",
+      "events": 65411
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 3.3410050999373198,
+      "sha256": "d191254a3b95128cccd17001d25a3591bc04b989a433270a189104c66936d0a0",
+      "events": 65429
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 3.4174368999665603,
+      "sha256": "a1605acaedba741eab6737944cdf551aa751ac92a1aae808a97be3e5d494e03f",
+      "events": 65426
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 3.362227899953723,
+      "sha256": "b5a3274490a0dfec9742d617e85aa919b5b02a8ba0b679bd3fa1fa77d0a05579",
+      "events": 65743
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 3.410939099965617,
+      "sha256": "28a459f74714701bd6546bfc0f93a0de782cf11509f65f7d3a7a9dd287e15266",
+      "events": 65418
+    },
+    {
+      "file": "data/train/N512_anisotropic_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 3.407150199986063,
+      "sha256": "8367a6d258e6eab555518a46826f47e6e9592ed82483d96b3b4ba59a8f44d6f3",
+      "events": 65788
+    },
+    {
+      "file": "data/train/N512_bumps_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 3.2827594000846148,
+      "sha256": "c6915c2c7351a235fb3b193ae5ada7ea5ef78ada0f2ffcae16e5d43de790e998",
+      "events": 65227
+    },
+    {
+      "file": "data/train/N512_bumps_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 3.29994880000595,
+      "sha256": "18e65f8629aee93cf1c42a9e6b04bbcb704db7c68fa819750e0369e0fbd29f23",
+      "events": 65221
+    },
+    {
+      "file": "data/train/N512_bumps_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 3.289494900032878,
+      "sha256": "ede48380ce5a8f2f4620ff30e58c71309ea7d330da8e488df9c1c331fd7a9312",
+      "events": 65203
+    },
+    {
+      "file": "data/train/N512_bumps_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 3.3098383999895304,
+      "sha256": "7371a396c833eac1156186ee6590723cacb49c4e762ee273ffe6974b3084d7ab",
+      "events": 65240
+    },
+    {
+      "file": "data/train/N512_bumps_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 3.2323947000550106,
+      "sha256": "1f6aa129b739ece95ff9daf03995ebfbe6aa6d979342c0996a01745bed228b15",
+      "events": 64998
+    },
+    {
+      "file": "data/train/N512_bumps_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 3.2690249999286607,
+      "sha256": "a031d274100044225c985039b6473015fd4c09ca4fb0617ec4c0adb96924fc6a",
+      "events": 65700
+    },
+    {
+      "file": "data/train/N512_bumps_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 3.3269460999872535,
+      "sha256": "3d4b9968685c3c7a1d9ea51ff814a4e212c51aec7f951d01cbbac06b02838482",
+      "events": 65458
+    },
+    {
+      "file": "data/train/N512_bumps_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 3.2955814000451937,
+      "sha256": "c0fcf3128d9897c7e2dd053a33ecc0d70f289bd458d987a49d906679162de4a9",
+      "events": 65649
+    },
+    {
+      "file": "data/train/N512_bumps_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 3.28309869999066,
+      "sha256": "a64a3c52fd06e2f6edae777a01cbe16d84c3350f2cb27d0734f6901cddfde8fe",
+      "events": 64938
+    },
+    {
+      "file": "data/train/N512_bumps_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 3.336714200093411,
+      "sha256": "cf7dff60ed63d8682d75cc2e87fff3033ec62feb0df3c7d4143b6355330db7a9",
+      "events": 65484
+    },
+    {
+      "file": "data/train/N512_bumps_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 3.3185578999109566,
+      "sha256": "a1cdabfd2b45d9d4fe637825565c968eba36524cf50c9014df54f6212269c7a7",
+      "events": 65237
+    },
+    {
+      "file": "data/train/N512_bumps_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 3.274011299945414,
+      "sha256": "407d0042c8cc10909c0589e2345e53c3d53a422fcf80fc9eb260c74204aa43ce",
+      "events": 65667
+    },
+    {
+      "file": "data/train/N512_bumps_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 3.3855816000141203,
+      "sha256": "2f9440ec7acf7bf0a0f2311e64513d9d8a773a458cc552e40a08483e2772ac0f",
+      "events": 65564
+    },
+    {
+      "file": "data/train/N512_bumps_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 3.5649384000571445,
+      "sha256": "287ab342fc5755cd5d084acc04defe8ef49da7b3d1be60da035693c65b3989e9",
+      "events": 65878
+    },
+    {
+      "file": "data/train/N512_bumps_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 3.398775399895385,
+      "sha256": "bab3fd3229e44cd6c7c5a7ad991268cea6a3e631c42c39a06d38113d955ded34",
+      "events": 65688
+    },
+    {
+      "file": "data/train/N512_bumps_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 3.3743494999362156,
+      "sha256": "56d07007eb964b7e4245af13148a63dcf3c0b9ba36aa5033ab8ab285baff653a",
+      "events": 65231
+    },
+    {
+      "file": "data/train/N512_bumps_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 3.389742400031537,
+      "sha256": "015df0bbbbd181f58e9b32880e735c8c5ac18228c814304032adf6e29ba92497",
+      "events": 65732
+    },
+    {
+      "file": "data/train/N512_bumps_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 3.4033848999533802,
+      "sha256": "dd1257e35453c7be1c854a0f6055e9e8aa5c225276e7cbb1f82820d31106841c",
+      "events": 65302
+    },
+    {
+      "file": "data/train/N512_bumps_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 3.3519651000387967,
+      "sha256": "99d4e457afb079ec14be57a4d6f6be6a99446b2da1daa5b4758745e6a3180baa",
+      "events": 65492
+    },
+    {
+      "file": "data/train/N512_bumps_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 3.385435099946335,
+      "sha256": "3a3ce4cf4a9233068424122de9c7fdfb87aa4ed5822be711d7c15e04110cc773",
+      "events": 65288
+    },
+    {
+      "file": "data/train/N512_bumps_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 3.4490152000216767,
+      "sha256": "e217d2990780b9b84ec51aded60f8b141732e7256b4e35636d7887ce9b7791a9",
+      "events": 65283
+    },
+    {
+      "file": "data/train/N512_bumps_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 3.419243699987419,
+      "sha256": "7cc319469c451a3d3dd7bddc149dd6a81d5135f3f1e36e5a51aff1ee280bb75a",
+      "events": 65737
+    },
+    {
+      "file": "data/train/N512_bumps_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 3.3788821999914944,
+      "sha256": "945ed3ec14ba30926d8bf2d54c8e00a6fc31340de5afbed551999404659304e3",
+      "events": 65270
+    },
+    {
+      "file": "data/train/N512_bumps_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 3.384507199982181,
+      "sha256": "cee728a84da328fb7a3cec26e93f95643299dce345f3165ab8f92f408dcc71da",
+      "events": 65187
+    },
+    {
+      "file": "data/train/N512_checkerT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 3.3119402999291196,
+      "sha256": "a724090b6ed9402d700e4a3ed93fa1a06f03de0bd256d189e22eefd4e42e2e1b",
+      "events": 65683
+    },
+    {
+      "file": "data/train/N512_checkerT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 3.33033509994857,
+      "sha256": "d48159e17651ff85a68737bc3995319a8fa4b15be0bc8c2af5beee877bde6668",
+      "events": 65738
+    },
+    {
+      "file": "data/train/N512_checkerT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 3.3832054999656975,
+      "sha256": "d1b78d08024d86e85da88222c6993a37e78d50b46d9d2143d0910f94d7495096",
+      "events": 66170
+    },
+    {
+      "file": "data/train/N512_checkerT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 3.39426159998402,
+      "sha256": "1888637051c4322d9bb481b52854f54f811aeafb3e5158bb569fcdbe54e0c1fe",
+      "events": 65768
+    },
+    {
+      "file": "data/train/N512_checkerT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 3.3361388000193983,
+      "sha256": "1d6cc94d01dace709dae5119b8dc2e4a8f93e4d917f5d02507239e5c9b4a985c",
+      "events": 65312
+    },
+    {
+      "file": "data/train/N512_checkerT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 3.3981838999316096,
+      "sha256": "59dd0b43e84c6387a885455abbb8fed6a545ac1a964846a93fcfe46ffc5b834f",
+      "events": 65809
+    },
+    {
+      "file": "data/train/N512_checkerT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 3.3731947999913245,
+      "sha256": "27cc4c6284a164915ff348a0d994defaab91348b8f1cde30ac3ca481768805b5",
+      "events": 65526
+    },
+    {
+      "file": "data/train/N512_checkerT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 3.3518408000236377,
+      "sha256": "06d1b36381607a3d90f791e8607a08cc963953d003c0cb3aa5695d982c0ed7fa",
+      "events": 65611
+    },
+    {
+      "file": "data/train/N512_checkerT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 3.412551900022663,
+      "sha256": "9a8308cffaeba1e95ab577fbdbc6adac5bcf7c59f60578c179ac70dafb73c718",
+      "events": 65551
+    },
+    {
+      "file": "data/train/N512_checkerT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 3.3394988999934867,
+      "sha256": "f1dbf41eb538c3daec9e13b088dec9645cd6dd66be500d5b6ef8c3559f45aa6c",
+      "events": 65957
+    },
+    {
+      "file": "data/train/N512_checkerT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 3.2843800999689847,
+      "sha256": "b96cfc2b513be15d4649aa13cf26fecad03c817674ac9b47ac13870c72554886",
+      "events": 64827
+    },
+    {
+      "file": "data/train/N512_checkerT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 3.3011547999922186,
+      "sha256": "f0835283c428249e38bf99d0331c3d5491a9f70f2e186884d759ef263889628e",
+      "events": 65510
+    },
+    {
+      "file": "data/train/N512_checkerT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 3.43734280008357,
+      "sha256": "b7c6761150ce24c7d8625a2ec7f076515bafa92fd75588aa0d7f811e11cdbcb2",
+      "events": 65317
+    },
+    {
+      "file": "data/train/N512_checkerT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 3.4157071000663564,
+      "sha256": "f4f69391901efa47e60454970668ca0f3b3a2aa411e6717410c543d2d3a0ecac",
+      "events": 65547
+    },
+    {
+      "file": "data/train/N512_checkerT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 3.43077579990495,
+      "sha256": "f635c4b0758fa092fe6ecf619ed46d92d2efd9d612dc1196a71e7b0ab5dba36e",
+      "events": 65607
+    },
+    {
+      "file": "data/train/N512_checkerT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 3.38632679998409,
+      "sha256": "aed658421321380bafc1261169dd548447e808713a9c90d127dc41230a501eba",
+      "events": 65647
+    },
+    {
+      "file": "data/train/N512_checkerT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 3.3996412000851706,
+      "sha256": "f58390b0ca2de2a0aef346bb3448bb033b101661903cefdaf9adbc542075f99b",
+      "events": 64945
+    },
+    {
+      "file": "data/train/N512_checkerT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 3.4305817999411374,
+      "sha256": "fd3e0af39cad0eeb7c49e9f436775bbbeaea8cce04506da9831096ba0ea3d3d4",
+      "events": 65511
+    },
+    {
+      "file": "data/train/N512_checkerT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 3.389866500045173,
+      "sha256": "4c9d36c20dd646cbb4cc2ab06515b6a551041e914cdac7cd4f233a267e355cc2",
+      "events": 65631
+    },
+    {
+      "file": "data/train/N512_checkerT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 3.443128199898638,
+      "sha256": "b6f25e68ca9ea8186f3723667d4812efd14abb0cf0324faf118a4902dcf49be4",
+      "events": 65543
+    },
+    {
+      "file": "data/train/N512_checkerT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 3.35291610006243,
+      "sha256": "328dd00a49ea26d752935ed48bf4e1e39f6f9df5f5e8305dbd4e390ef0d8dbb1",
+      "events": 65168
+    },
+    {
+      "file": "data/train/N512_checkerT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 3.4050301000243053,
+      "sha256": "e63f8d1e3b4f0289cb3e4030082fbd26677c212b56c504c6802e4ccf65a881a1",
+      "events": 65385
+    },
+    {
+      "file": "data/train/N512_checkerT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 3.3998285999987274,
+      "sha256": "ad5fe0ee3e7e1aee779ceead9387cc542b98356ef8f369a321feceae6fc57edb",
+      "events": 66256
+    },
+    {
+      "file": "data/train/N512_checkerT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 3.3818301000865176,
+      "sha256": "ec13b4b79a0a8cb3b7da453e5e4abb9c7c0556d4780bae8a4c011805ceef3e68",
+      "events": 65566
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 3.351381899905391,
+      "sha256": "dba50a3d75792a5fb1366546a31a0f3e269d333e68c30a8bc4e92213996dff6c",
+      "events": 65710
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 3.4144648000365123,
+      "sha256": "7571c33b2c6d1630a89cd7e39231d83c7dfa9af91f1517c89b2be1f3c3c4fa6a",
+      "events": 65891
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 3.382963899988681,
+      "sha256": "c949d4a582b46e6ccf058ed59edc6f56f4338da5b27a16ff555237577379528f",
+      "events": 65630
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 3.3625113999005407,
+      "sha256": "8f1e31c1fb81c42b108c77cae277bd5e85e7801fb6b9fbcf8650bdb5ff1a2160",
+      "events": 66194
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 3.303459000075236,
+      "sha256": "cbcc5c9d59ef3e004847c435544941f2edc2073898061c64c87d7675d865f2ca",
+      "events": 65759
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 3.3487336999969557,
+      "sha256": "528830f6fedc72cdbb9f027a643d3c7ec81d6757e0e3a94b488f89e0db49248c",
+      "events": 65842
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 3.3497928999131545,
+      "sha256": "0baa21de02681bb745f144223692720293fcd174159b00cdde4560d5f2dcecae",
+      "events": 66071
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 3.3018926000222564,
+      "sha256": "a642c2fe65539046e285d04e310521f92571ae0926a8996250d9f6abefdd8797",
+      "events": 65505
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 3.286024200031534,
+      "sha256": "7f9ffcd2cdb50d83009c18799b720a6e1ba2cefb1f82b867e83e82f20f6861a7",
+      "events": 65547
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 3.346826700028032,
+      "sha256": "f52a486fd247fcc046f4768fa239a483ea9d4e564899b7233c31b45d9645b98a",
+      "events": 65603
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 3.2746171000180766,
+      "sha256": "9ebacfbc19c0a4b36a5de0ca488a7a9c2291115dd5777ea9c994936a1c7cc2e0",
+      "events": 65656
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 3.3385015999665484,
+      "sha256": "16a4227eb31adb045db1029c849bda7d85a55dafa98514275051bd919ab652de",
+      "events": 65648
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 3.351553700049408,
+      "sha256": "b1f0564f146133970202d3148367de428d6dc2f54539e146babdc79c00752efd",
+      "events": 65128
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 3.4980869999853894,
+      "sha256": "6f47baa0f60509fe7fefd27c20d21d3c3cc10ca65d2f121aba2c21c65050be03",
+      "events": 65738
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 3.4122822999488562,
+      "sha256": "7225d2fac50ef4a3f53dbb1779e29b2fdcaad7837835e04aa96c0e7363addae3",
+      "events": 65252
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 3.4975620000623167,
+      "sha256": "9718dd489ccef5e975b8c468896d4d5d50f13dfd633a142a6de1b155ac8633d7",
+      "events": 65770
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 3.358070299960673,
+      "sha256": "1790483e866dc7459ab8e104333ab41f2bdfe1c65c3b595de8f4ed159313ff91",
+      "events": 65810
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 3.3087838999927044,
+      "sha256": "d349119af39594ecf1f5cb0040167580373b1dd69b67f82ab97694422ebf0206",
+      "events": 65125
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 3.494222999899648,
+      "sha256": "ffae4d12d93e7b22ec15d602875f39874a1239155b45bc60541c2c7ff0609d97",
+      "events": 65498
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 3.4845792999258265,
+      "sha256": "fd4e503d5107e8b119f835f6cd036138494b251efd16757763c1ecf00f8d6c3d",
+      "events": 65170
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 3.517249000025913,
+      "sha256": "ccc60ed3880a169ff66be825520d3d75c7610138ef198a9996cec0bd6ad3c48c",
+      "events": 65547
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 3.4927322000730783,
+      "sha256": "9e0d6f0e59f3bdd388a976f90fe5b94e8720a9bcd5ac2fd6b6f369e0e84b8ca7",
+      "events": 65447
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 3.5361277000047266,
+      "sha256": "40b38199d63261630b0605f217012a857399b4eb38621abb2dec6dc61aff6a7b",
+      "events": 65608
+    },
+    {
+      "file": "data/train/N512_fourier3d_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 3.403155800071545,
+      "sha256": "650d76c5586ece5601919b9e8eaed971d54a7105f4c65d34c85aa29f86ff9571",
+      "events": 65125
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 3.2301090999972075,
+      "sha256": "4ec6ebf7323e91b75bada5e3e1a730fecce8fa699f5185bd71de87c25fb7e16b",
+      "events": 65034
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 3.2710202999878675,
+      "sha256": "ac675b1eda8ee931faa3d1ef2dbb9472d2dd508d61b92bfbabd5707977f14d02",
+      "events": 65469
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 3.297053499962203,
+      "sha256": "86a53ccc50d420274c3ff553d8436bfed4ef29d8210dd6156ba061b97018411f",
+      "events": 65820
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 3.2788556999294087,
+      "sha256": "98c522189758baabe5ae6d594675c790d2c9428c7d0071550d387c202b95c05a",
+      "events": 65372
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 3.277274699998088,
+      "sha256": "476dd980e14605c54bab501a0667e1b729833555759c3105923d1bfe13336859",
+      "events": 65524
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 3.3222899000393227,
+      "sha256": "fc085a39ef57659e6d6b4967f8be3d88bbeee15f615f0457d3d85985ed40a914",
+      "events": 65768
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 3.362198799964972,
+      "sha256": "7e2e8875abc20d0469490bb170aabb8d08ee09f72454c780514bf644435272c4",
+      "events": 66181
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 3.2835898000048473,
+      "sha256": "85482d966fcc5a97a26ae86a9457862ff6159916d3217316a17165cca371fb45",
+      "events": 65754
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 3.347989200032316,
+      "sha256": "11113a36b9a03a7850c3bbe7d928f61c8c3e8dae3e1144bf29ecf157d9b4adb6",
+      "events": 65755
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 3.3134786000009626,
+      "sha256": "fe6eba750eaedc9f69d680132c77c0ab0bc39f0fa5a7406ff62e82a79f250e4b",
+      "events": 65525
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 3.3272128000389785,
+      "sha256": "37a0f6c73e07409610dfd7179c0763da5dcb3b2c77cc80422cc6b5589619e8c8",
+      "events": 66032
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 3.3503605999285355,
+      "sha256": "bbae05773b52b71848c89edae267073acd575692b5de2f2f6cdc751f7f1c26de",
+      "events": 65739
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 3.4675887000048533,
+      "sha256": "2d83c2bbf859ac1aaced1f85ea3c185b5f05a911c6dc1020662dedebbd1cbd48",
+      "events": 65620
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 3.44328070001211,
+      "sha256": "7c0af40395a3af5a92f0e2106941bc2bcb0fd07252226dd0ec7629d97d5b1fba",
+      "events": 65669
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 3.416666500037536,
+      "sha256": "96568fb50362a715f985117932b17ea951677ed1410720b6d24e382fb3509ab4",
+      "events": 65721
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 3.3761500000255182,
+      "sha256": "520b724b09ce3f50f6e65a68e34e80451aa505a287dfc8520a47d8c287bc90f4",
+      "events": 65131
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 3.447147099999711,
+      "sha256": "d90f4e4153cb5936ea3cc7b7ae6a69c76619fe6d4dcec569de5b1646c075c86c",
+      "events": 65608
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 3.4391609999584034,
+      "sha256": "168d5d9497267b04ec98f453277de4a0e87a8752ab7b4a517ac5f9a2a40c58cf",
+      "events": 65146
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 3.4420469000469893,
+      "sha256": "45db33433c5119d6a719adce9927e91adaa2f094261f3752a4902d0b0ba94dc2",
+      "events": 65597
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 3.403436299995519,
+      "sha256": "a25d71d66fd3567b000e0bb9b1d88ad3995ebd5555cae31f8aad69ae15caecb5",
+      "events": 65198
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 3.4032883999170735,
+      "sha256": "875a93baf6ac2abde827cfe1f6041fec3552132e7609d957a370300133203f37",
+      "events": 65165
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 3.452470500022173,
+      "sha256": "64afb8f24e8ac7e39a2b5963243b394491cde075dd84958901588aa83b7dfc00",
+      "events": 65367
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 3.459301399998367,
+      "sha256": "00ad0cde2bb4cea57520ffb48057223a19f2e06181102967ef92e2198b60796b",
+      "events": 65525
+    },
+    {
+      "file": "data/train/N512_sinusoidalT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 3.44853139994666,
+      "sha256": "0acedd977c384f77aa4af21ce5080b83865e94f8e147e4063a01249a6f6f4844",
+      "events": 65656
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.06428069993853569,
+      "sha256": "720fad381c838b1b44d20b1129c26c497a236237991d053d2e3e872ff5491f33",
+      "events": 8223
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.061632800032384694,
+      "sha256": "83043b3faae13d1a1e06a3027360a6a9b844c9da8c77d686579e2f2e9417755c",
+      "events": 8119
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.059898799983784556,
+      "sha256": "83e99a3cf838d8705262b24822e4e529d6067506e2aa793ef3d4a156c5841520",
+      "events": 8133
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.06419240008108318,
+      "sha256": "e46c9277df0a958395be6f3bce0fe572fe0b09c2f96f15cfcf1661b520ff94dd",
+      "events": 8262
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.06200079992413521,
+      "sha256": "13c9004cf92172e824738efefa2e3682be2de3c4292f4d8e50948f5040f6213f",
+      "events": 8281
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.06474299996625632,
+      "sha256": "0a87e3409008ac006c4af17e7d121a41b3beac39f6d3d8065b5967b8126dd67c",
+      "events": 8304
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.06127499998547137,
+      "sha256": "53711a1817d4ffebb702dd9de0281ce3c5b12b8e90321fcdbaaa20256a7d4152",
+      "events": 8219
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.05955140001606196,
+      "sha256": "feb0a2d1dc737044dba309e4fbf4586ce2b8ec972c47eb3a16a1c8aba80fc2bf",
+      "events": 8093
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.06428809999488294,
+      "sha256": "acffea035a91c9ef65dd5a0cd5bc1ff05e9dbfb73d1bc207e5910c83b0228d8e",
+      "events": 8141
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.06114340003114194,
+      "sha256": "1f73920f9f07cc2cc06af7f436282d066d8ea4e90d498652d67ac91222b09080",
+      "events": 8190
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.061673899996094406,
+      "sha256": "01d1c471215d8710ef89ac312ff9423471e0bcaa5789cad0938b929d46c44058",
+      "events": 8247
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.06048460002057254,
+      "sha256": "8078442d6ad7ffb82e30e20f29604570644079ad7e88e0bb7275c7397a54aeeb",
+      "events": 8293
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.06391129991970956,
+      "sha256": "c9b84e69f47c86a9f9eea59091a67a292fef12536da1fb3042b9e71c396f11d6",
+      "events": 8290
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.06441240001004189,
+      "sha256": "90fd989be754793890c07a97f8afaa2021a956782339a031e229a1c6d264bec8",
+      "events": 8170
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.06260619999375194,
+      "sha256": "ef3e613b9a887883f3113159854a839a625e2e6a715911e22ad48bf83b63e5ea",
+      "events": 8282
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.06129549990873784,
+      "sha256": "e1a0b4ff2197d423b7f59c772afd6ac4b708ad182a05cd3ea1954491caa62b4c",
+      "events": 8111
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.06284480006434023,
+      "sha256": "1f78573283af9a97591aa6f4d7f7c58382b2bf2f920652bda0ebe355a80887e9",
+      "events": 8166
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.06309059995692223,
+      "sha256": "f69553cccc980e8843a1a654ef000675f3e1b351325f3b37282a6697668ca46f",
+      "events": 8273
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.06315659999381751,
+      "sha256": "c94a318341cbbd1d86c63438ae3d9e5bf90bc9d321424fca739309007c879069",
+      "events": 8164
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.06149230001028627,
+      "sha256": "b9adece713dc7df36de2c9937c7cdbd36c7dcd11ee5b2879679fb57b5ae6f381",
+      "events": 8181
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.06306940002832562,
+      "sha256": "eecbead59316a223ce0c810c9c8276c3671b72c582d3d4edf838880321ed6024",
+      "events": 8169
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.06219219998456538,
+      "sha256": "703d5126409cdf31fa15dacdcc6442412634d75e57fd8bfb4209b6a0bf1cc089",
+      "events": 8129
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.061847300035879016,
+      "sha256": "dbbe41e95e891f46e171e05761bc3553eb0bfe8bf98e5c40642aa51d10edece5",
+      "events": 7932
+    },
+    {
+      "file": "data/train/N64_anisotropic_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.0626000000629574,
+      "sha256": "5fcce1641f70c4fa94eb929b153315a5b237addf2226fb66401d597f10586ec4",
+      "events": 8306
+    },
+    {
+      "file": "data/train/N64_bumps_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.06304659997113049,
+      "sha256": "175e7c2de0d481f93a1f41026190cb557c79b81deefe0acd87662903e92657be",
+      "events": 8279
+    },
+    {
+      "file": "data/train/N64_bumps_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.06234930001664907,
+      "sha256": "13aaeb2edfb65e90d5c87cdf5d801a9181c9613cbb03e4fd0e4e2c3955b5c65c",
+      "events": 8270
+    },
+    {
+      "file": "data/train/N64_bumps_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.06358299998100847,
+      "sha256": "a51e843a79008eeff32b3954c2c093903246e380e0edff0170c5eae94bf2a500",
+      "events": 8235
+    },
+    {
+      "file": "data/train/N64_bumps_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.05979740002658218,
+      "sha256": "507bad0ddb45933234d2b64e94f6325b541343b03ff338df68cceec80fdf83c1",
+      "events": 8080
+    },
+    {
+      "file": "data/train/N64_bumps_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.06354159989859909,
+      "sha256": "fad88e920f1100bae503699090794a66164b092a09ab9e7577a70f6f42bd037d",
+      "events": 8238
+    },
+    {
+      "file": "data/train/N64_bumps_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.060098899994045496,
+      "sha256": "2b88c53f6ae42c08f325895669070ed4a169103130930a57ef61aa49374438a3",
+      "events": 8140
+    },
+    {
+      "file": "data/train/N64_bumps_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.061383599997498095,
+      "sha256": "dc70344f2e346e9159d75035fac82ee9426b7b14b7e2496c853c1a3fb71c7060",
+      "events": 8194
+    },
+    {
+      "file": "data/train/N64_bumps_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.06594610004685819,
+      "sha256": "644aa6cd05902691e453c03cf0a40486dc68d19276c08276564a6d77a88c11f5",
+      "events": 8192
+    },
+    {
+      "file": "data/train/N64_bumps_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.060595600050874054,
+      "sha256": "c2acf96bf43aa5081cad6b1e7b1d583c9d6ac010b445fcb7008b18c4d2871bc6",
+      "events": 8194
+    },
+    {
+      "file": "data/train/N64_bumps_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.060368599952198565,
+      "sha256": "b0bebec37652f1e70c0728e2a7b3c7194cff2a256f271350cd3abea4db36576f",
+      "events": 8170
+    },
+    {
+      "file": "data/train/N64_bumps_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.06335389998275787,
+      "sha256": "a3d7144a6426fe650d809b80e44a8648f01e48e838f9addf2dd4720a6b017dbb",
+      "events": 8400
+    },
+    {
+      "file": "data/train/N64_bumps_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.06311230000574142,
+      "sha256": "9c3abd7a1f0d9c479464a6b44ab26289cbe79e8356b5b98262efeb21756e33ee",
+      "events": 8208
+    },
+    {
+      "file": "data/train/N64_bumps_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.06396599998697639,
+      "sha256": "4128e4fcb68d8174d43d26164a92082ef12c68ec1c7d9acadc3fd662e8871921",
+      "events": 8128
+    },
+    {
+      "file": "data/train/N64_bumps_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.06358279997948557,
+      "sha256": "88152dbabed9a7d761e82b61e494870cdc79b38dc86e7cd648ed0f4b86881976",
+      "events": 8203
+    },
+    {
+      "file": "data/train/N64_bumps_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.06259190000128001,
+      "sha256": "c607865c62d0078b605c9dc00bcff7e5ef12a84d1f31ab999aad6143b67ce61d",
+      "events": 8138
+    },
+    {
+      "file": "data/train/N64_bumps_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.06300590001046658,
+      "sha256": "9ac88aba77643aab3c3cb95b2c6b4aae918a585318bda03351480f0bd83a63d4",
+      "events": 8133
+    },
+    {
+      "file": "data/train/N64_bumps_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.06541909999214113,
+      "sha256": "2df66bf3f16fb6cd94a4b8c7773e14bd761c1e834f239c7950cd258087c0c81a",
+      "events": 8202
+    },
+    {
+      "file": "data/train/N64_bumps_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.06243359996005893,
+      "sha256": "211b22a89e7bcfa724f87b33e7283109913c592bb3cf5cfb244f746defbe11ce",
+      "events": 8146
+    },
+    {
+      "file": "data/train/N64_bumps_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.06175340001937002,
+      "sha256": "daa5742594fb09531b62bd3fdac7d6bdd94c7338ae2c1cc695067fe1a772a2ec",
+      "events": 8109
+    },
+    {
+      "file": "data/train/N64_bumps_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.06185509997885674,
+      "sha256": "bd45f0bdd171b2b2df16484e3d5a9fe5e24f9de98c66684f81a92b8c994bde91",
+      "events": 8174
+    },
+    {
+      "file": "data/train/N64_bumps_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.06395109998993576,
+      "sha256": "448029bc7bc4b5ad0633805a80f954bc775b6c525a3734473b9b02cb2bd1aa40",
+      "events": 8227
+    },
+    {
+      "file": "data/train/N64_bumps_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.06334650004282594,
+      "sha256": "cda0b5a8ac6875c8a2ced996e31c407a663c4c83a5c0154f47d86d4779373fed",
+      "events": 8183
+    },
+    {
+      "file": "data/train/N64_bumps_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.06612820003647357,
+      "sha256": "dc9ac8cf9cf019a3354f88d52beb99e1296ee63125dc107702d4678c696a3d7f",
+      "events": 8294
+    },
+    {
+      "file": "data/train/N64_bumps_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.06281519995536655,
+      "sha256": "f4bc5deebbaa4be76403540735dbffe75613f1114eddd6046edaec2c94860da8",
+      "events": 8283
+    },
+    {
+      "file": "data/train/N64_checkerT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.06185150006785989,
+      "sha256": "b1c1dc627831c5f76a3e5331153cce8f4fa58f807bbeaf6d324b99710438b7e9",
+      "events": 8172
+    },
+    {
+      "file": "data/train/N64_checkerT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.061813100008293986,
+      "sha256": "7e54ee5776da1f9c30eb59e7709d5995a03eb16c6887de9da17491f702e62b28",
+      "events": 8266
+    },
+    {
+      "file": "data/train/N64_checkerT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.06063810002524406,
+      "sha256": "255d91b34c06b7b6e0d6c8e37ca5f34feab025f6d8dd17e0d9986b7bcb35889c",
+      "events": 8216
+    },
+    {
+      "file": "data/train/N64_checkerT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.05973980005364865,
+      "sha256": "1587f8b3ee4d25f6731c8e9c76b2e79452c9ebe23ac51ff15a64c55af3bef24b",
+      "events": 8250
+    },
+    {
+      "file": "data/train/N64_checkerT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.06031460000667721,
+      "sha256": "d891c901649d609314a889a00f391b6727cde53fcab5f5a2631a0558e1f19427",
+      "events": 8073
+    },
+    {
+      "file": "data/train/N64_checkerT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.06294209999032319,
+      "sha256": "779290446ab2da090d998a15b1e4429126084c2f5d620211ae1f7669e1ee8a03",
+      "events": 8317
+    },
+    {
+      "file": "data/train/N64_checkerT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.06331990007311106,
+      "sha256": "f69f2ee77c9f4234e2e74cc1589d97fdba27d9948608d19f753edec1dc1c0ef8",
+      "events": 8130
+    },
+    {
+      "file": "data/train/N64_checkerT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.06058290007058531,
+      "sha256": "f41b91a7c3a0d7fb3f19b1be4d5766bbb3c2834286622589aface7003a0abe47",
+      "events": 8230
+    },
+    {
+      "file": "data/train/N64_checkerT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.06265700003132224,
+      "sha256": "d679d0893bf94e10999a68b9d3cd5e7dd45458a9eb620c7176ad7b8c3843143b",
+      "events": 8359
+    },
+    {
+      "file": "data/train/N64_checkerT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.06281710008624941,
+      "sha256": "3eb410089bacb419eaea4c28088ee773df87cc03c412f0580b5f8109fdcb501a",
+      "events": 8298
+    },
+    {
+      "file": "data/train/N64_checkerT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.06200390006415546,
+      "sha256": "9cf78d127c56fcc00faa6318ae0c5df7b2fa11fd2eb471c7dd1feb43f37fd4dd",
+      "events": 8201
+    },
+    {
+      "file": "data/train/N64_checkerT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.06133719999343157,
+      "sha256": "e4b732968348c0c75f6f9abf2f3da70bf4d5d83f831649fa7de8e69f1e4a98e2",
+      "events": 8316
+    },
+    {
+      "file": "data/train/N64_checkerT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.06391809997148812,
+      "sha256": "76fcf27aad5df495e2dfbfe6f434459aa34b79348eed2a02be7444ead86dab8e",
+      "events": 8240
+    },
+    {
+      "file": "data/train/N64_checkerT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.066966199898161,
+      "sha256": "4ae859f3f02595a8acf77906bcc4401b0cf23667b935ce452cc2d80c15368866",
+      "events": 8345
+    },
+    {
+      "file": "data/train/N64_checkerT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.06322589993942529,
+      "sha256": "1a7115ecec2cda5338768484e2bf0d97d53dd620b9e7fae996f20214581d9633",
+      "events": 8180
+    },
+    {
+      "file": "data/train/N64_checkerT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.06450179999228567,
+      "sha256": "fdcadca55bd14caa97e87e185b029ef2fff59c2348a8b157df173285ce53c598",
+      "events": 8227
+    },
+    {
+      "file": "data/train/N64_checkerT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.07401390001177788,
+      "sha256": "0326437035490c15ee1e5c420a24bece2c6a9f013d00246a8aaa11e6e5dd72d5",
+      "events": 8253
+    },
+    {
+      "file": "data/train/N64_checkerT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.061479900032281876,
+      "sha256": "bba3c0ec2dcce44531955373d3dc6dbebd7b3cc633a218b8df8071a04d9be3b6",
+      "events": 8032
+    },
+    {
+      "file": "data/train/N64_checkerT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.06620549992658198,
+      "sha256": "807c7f2ee1a5c45963ff47338159e28c2e1477e7c5792be2a3b02512e002129c",
+      "events": 8187
+    },
+    {
+      "file": "data/train/N64_checkerT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.06286479998379946,
+      "sha256": "5dc81670b95e933d7f9f08a02545eaf869ba9691f069d09fde5766d57566e0ea",
+      "events": 8354
+    },
+    {
+      "file": "data/train/N64_checkerT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.061379200080409646,
+      "sha256": "197008396456604014663c3c33e3b970a6948e8b4d44d11e204888c6398390cc",
+      "events": 8093
+    },
+    {
+      "file": "data/train/N64_checkerT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.07140480005182326,
+      "sha256": "55473a8ed5780e28731ed53c1ccecf446caa1396a212052fdca2227f0cd46e7d",
+      "events": 8247
+    },
+    {
+      "file": "data/train/N64_checkerT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.06314939993899316,
+      "sha256": "035fe5f3932538776492ebcc640cc15bed0ac7524f5809da8a0a5cf1bc77afbd",
+      "events": 8119
+    },
+    {
+      "file": "data/train/N64_checkerT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.06456460000481457,
+      "sha256": "81e53dd31fac5974881e504cb8a6513a73236ca79fbc04e94b296d74b79140d6",
+      "events": 8154
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.29359280003700405,
+      "sha256": "ec5bd9f32a2c62e0a5f60d5e4352d137490b9f8e853de307d412e32e2fc9380c",
+      "events": 8045
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.29298339993692935,
+      "sha256": "95240fa58c3646f49dc180c9245fea46881b254ee9313f3225726b869162d411",
+      "events": 8187
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.2861621000338346,
+      "sha256": "e5627bd6b3bc1a0a9a3fbfd7182625ae5a0a3c7b0cf40263740bd39e3584e87c",
+      "events": 8166
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.2880452999379486,
+      "sha256": "e33d7ffa621bc9d3cd3bbe66ead9f5219b2dac3e9841964cd35906860ea0741c",
+      "events": 8181
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.2890846999362111,
+      "sha256": "d181f5dc0146da8e73e233c346ab6b2f8dda4b3850164b7080ec2a70bd7a9b2b",
+      "events": 8190
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.2912382000358775,
+      "sha256": "03f1ec0fbf29d0b3ea0bcc7b67521b401fa2f36c448791daa163fe61dfacfb20",
+      "events": 8201
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.2843737000366673,
+      "sha256": "788677e05fa45adef577ad7dffc722662c57399af2ed8ef936582efcd4344e46",
+      "events": 8180
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.06643369991797954,
+      "sha256": "b3c7cf12898a00ffea3983704cb23e4877781ff090e2425bdefdd1a52323e430",
+      "events": 8239
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.28242039994802326,
+      "sha256": "48fe352ed875cca1dd5ca749173e24f277cecfcf8787f6f6c0949a1c51ee88eb",
+      "events": 8007
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.06320729991421103,
+      "sha256": "92bd4ed48915a0ae6d13dccee4f85dd7db32619fe05da21774c4713c0e374292",
+      "events": 8258
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.0617997000226751,
+      "sha256": "5b3eadd01b3d43ca7060289db57aa2804734fd570d4dc6d63f1e408dc73f4ad8",
+      "events": 8276
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.06036609993316233,
+      "sha256": "d0831830cbe021f6996eb768babb049fa4f5aeb463428580c7d64fc1f5e30611",
+      "events": 8190
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.06323660002090037,
+      "sha256": "1121bbb57afd6fa20450f7bfbf7f1b3d9baa9212e600bbe9b9f7a859c615b9b3",
+      "events": 8222
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.06316310004331172,
+      "sha256": "2c2839378ae4530abaa27efd8d59d9df5f1bacb8cf45d25b82b9838915d4de19",
+      "events": 8167
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.0633637000573799,
+      "sha256": "495a1a669739fbf6ceeac6c7d751d1aa94cd4fe41189f7dea98f89d9b2bc5297",
+      "events": 8305
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.06815740000456572,
+      "sha256": "5bd155c98d00e32fb0fda957d67ee53951aaac642769e378b8ef7e254eb56282",
+      "events": 8205
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.07645839999895543,
+      "sha256": "44946a6b8042c63ebcfb608799d272854fb8c2bab796332fdf278bca89e6fced",
+      "events": 8254
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.06458729994483292,
+      "sha256": "2e51149ab8f49b83bd8814c471884970a186f44ea6ac23a720d97b57bf14a187",
+      "events": 8056
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.06326020008418709,
+      "sha256": "4470b89bb94976345b83412d953a280abc467208e50261f1c2dee8cda49b42b4",
+      "events": 8258
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.0643807000014931,
+      "sha256": "e65bb87ba6abd6e27c2ed625decf3aefc8447e0c9e38ca30817c0be9fd9d10ca",
+      "events": 8226
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.07172230002470315,
+      "sha256": "3bc4f278cf7b5d535a6640cfe442e0b65b50379b2ca8b6fecc60914f2a3c5268",
+      "events": 8208
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.06581890000961721,
+      "sha256": "9dadee84092bb8c39368b755434344b426cfc30a288c749f3e890ec4674b880c",
+      "events": 8320
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.06635019998066127,
+      "sha256": "a0de96fcb48baad39b2f4c4f80d69e631efb452d7a98f987be30dda0ba004c1d",
+      "events": 8208
+    },
+    {
+      "file": "data/train/N64_fourier3d_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.0661707998951897,
+      "sha256": "f0ee474d1bfb9c2e7939518681ce4f0b7161f86a18294e48aa6682fb9a72a62b",
+      "events": 8203
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic0_rate1.npz",
+      "cached": false,
+      "seconds": 0.06016919994726777,
+      "sha256": "ad21b7729aeca10dc723210601361b53360d7329140d3f9fbe1aa3245062136f",
+      "events": 8174
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic0_rate20.npz",
+      "cached": false,
+      "seconds": 0.061136199976317585,
+      "sha256": "9cc7624e4d90625283fe53df9dca7ae61ab1c7fda8dda936148d61dffa3ab55a",
+      "events": 8337
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic0_rate5.npz",
+      "cached": false,
+      "seconds": 0.05998580006416887,
+      "sha256": "7ca0b253367c2c4cc7c8f84fb3c7fb08181d28537b7ffcc6bc6bd70f171c2cff",
+      "events": 8253
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic1_rate1.npz",
+      "cached": false,
+      "seconds": 0.06467859994154423,
+      "sha256": "c081be0a7143141cd34a47958587924a88b579e4928d0362560b85d5da510713",
+      "events": 8238
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic1_rate20.npz",
+      "cached": false,
+      "seconds": 0.060829399968497455,
+      "sha256": "13e888d2ddbcebbe008e5e86e4172bcca0db2b6b79393753db6cdd29c71ecac4",
+      "events": 8281
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic1_rate5.npz",
+      "cached": false,
+      "seconds": 0.061632400029338896,
+      "sha256": "9ee7cc7059dde2068731a621ea9ba48847ea105e57d69c63af91b6bcd16f1438",
+      "events": 8122
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic2_rate1.npz",
+      "cached": false,
+      "seconds": 0.06112190010026097,
+      "sha256": "52e83e4c1a9135cfa214d1f5e5b9e4c901f7b40adedb19d434415bd73d89de10",
+      "events": 8310
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic2_rate20.npz",
+      "cached": false,
+      "seconds": 0.05930520000401884,
+      "sha256": "f4f690b1cffd10476d17c3b9675cb5b14251775c631ae44be69882963f299656",
+      "events": 8039
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic2_rate5.npz",
+      "cached": false,
+      "seconds": 0.06132650002837181,
+      "sha256": "4c82567e211b150284760f3d371c3424d24b56d4e44598212795427ce0054a98",
+      "events": 8130
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic3_rate1.npz",
+      "cached": false,
+      "seconds": 0.06342199991922826,
+      "sha256": "c886e3a7a7af9615daa0281ab4d7757b4bda60659eb18ac464c4eead450c1204",
+      "events": 8349
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic3_rate20.npz",
+      "cached": false,
+      "seconds": 0.06050989998038858,
+      "sha256": "6dca08fc5fd33cbea7cca39b3e07ea7c8e9d8924dfc67b9e7abeaed42b662e44",
+      "events": 8343
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic3_rate5.npz",
+      "cached": false,
+      "seconds": 0.061616500024683774,
+      "sha256": "cc4c14f83401c1d741ff0ba100644df88da2eab2eee19a5fbcc97b233dabe371",
+      "events": 8238
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic4_rate1.npz",
+      "cached": false,
+      "seconds": 0.06168969999998808,
+      "sha256": "31dc08012879228ad81d37b81116f24b902749067cfc839e7235d9f97e8ff8fc",
+      "events": 8259
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic4_rate20.npz",
+      "cached": false,
+      "seconds": 0.06300989992450923,
+      "sha256": "57a96ea6e767b75a2cec00be8b57a9d87b15d29e1921205fa77e61b7b0cd39be",
+      "events": 8196
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic4_rate5.npz",
+      "cached": false,
+      "seconds": 0.0609197000740096,
+      "sha256": "e0485ce25c0d07304ffc6bf3bdd4e53289fdd7eb83c4b09eb6eb831554373ade",
+      "events": 8148
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic5_rate1.npz",
+      "cached": false,
+      "seconds": 0.06373300007544458,
+      "sha256": "9207794161068923df9f8aa2e02a8c06b162d67cd21606a18c34d6f1cd47896d",
+      "events": 8187
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic5_rate20.npz",
+      "cached": false,
+      "seconds": 0.0642235999694094,
+      "sha256": "254508a0df5c29db9ff9dbcdbf14d622d80a192fded6568033a62126b182df4c",
+      "events": 8252
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic5_rate5.npz",
+      "cached": false,
+      "seconds": 0.0649453999940306,
+      "sha256": "f94a905d942897cdd665258473015b5d7fb1db076f2699b8f72cc0638c818feb",
+      "events": 8148
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic6_rate1.npz",
+      "cached": false,
+      "seconds": 0.06369430001359433,
+      "sha256": "4fc5eb712df6ae2a63fe44644409c3a61010e6c17e736daf3468b7501def2dc0",
+      "events": 8258
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic6_rate20.npz",
+      "cached": false,
+      "seconds": 0.06240229995455593,
+      "sha256": "298772c84f2351d8574b23b37647504f3d6e176231699f7f3a46215feeb56322",
+      "events": 8266
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic6_rate5.npz",
+      "cached": false,
+      "seconds": 0.05977539997547865,
+      "sha256": "18c578eabdd69beef6fce7a79f1763b07e270bc649175ca55853689d3fa522b9",
+      "events": 7986
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic7_rate1.npz",
+      "cached": false,
+      "seconds": 0.06165569997392595,
+      "sha256": "3db60a4acb97c7298be33057575c2f4bee7cd19d9cff2b90bbc5df71fc4ca457",
+      "events": 8101
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic7_rate20.npz",
+      "cached": false,
+      "seconds": 0.06490710005164146,
+      "sha256": "5830b11f221c8361b358f451b9bac09bd54fb995c0ef73ff80ab4b282e9ebce9",
+      "events": 8202
+    },
+    {
+      "file": "data/train/N64_sinusoidalT_ic7_rate5.npz",
+      "cached": false,
+      "seconds": 0.06423189991619438,
+      "sha256": "3064ffe04e4f95e7cd7ef48e0f8112afc8cc170e6593101f99a7a3aab6273420",
+      "events": 8137
+    }
+  ]
+}

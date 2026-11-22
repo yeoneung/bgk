@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-19T03:57:55.188254+00:00",
+  "sha256": "cefd17c5cbe635a6ab1fb6ba8ab14c3f809a3b4c0a5856c57f3fa84712df7fb5",
+  "source": "mathcom_submission/data/appeal/feature-directions.npy",
+  "interpretation": "Previously fixed evaluation directions inherited unchanged; sealed before final test references or predictions."
+}

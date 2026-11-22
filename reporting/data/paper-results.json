@@ -1,0 +1,486 @@
+{
+  "campaign": "operator_consolidated_20261119",
+  "raw_input_queries_verified": 20403,
+  "cell_metrics_verified": 3831,
+  "transfer": [
+    {
+      "label": "All endpoint cells",
+      "n": 810,
+      "finite": 810,
+      "law": 799,
+      "law_upper": 760,
+      "law_input_upper": 790,
+      "density": 758,
+      "energy": 615,
+      "joint": 586,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.19036256913317823
+    },
+    {
+      "label": "GC hard stratum",
+      "n": 231,
+      "finite": 231,
+      "law": 220,
+      "law_upper": 181,
+      "law_input_upper": 211,
+      "density": 179,
+      "energy": 103,
+      "joint": 74,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.4329669257981209
+    },
+    {
+      "label": "Unseen particle counts",
+      "n": 324,
+      "finite": 324,
+      "law": 313,
+      "law_upper": 285,
+      "law_input_upper": 305,
+      "density": 294,
+      "energy": 228,
+      "joint": 216,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.24286003741951642
+    },
+    {
+      "label": "Excluded field classes",
+      "n": 405,
+      "finite": 405,
+      "law": 397,
+      "law_upper": 369,
+      "law_input_upper": 388,
+      "density": 373,
+      "energy": 317,
+      "joint": 300,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.21522711652430615
+    },
+    {
+      "label": "Withheld collision rate",
+      "n": 270,
+      "finite": 270,
+      "law": 268,
+      "law_upper": 251,
+      "law_input_upper": 265,
+      "density": 231,
+      "energy": 203,
+      "joint": 174,
+      "law_max": 1.1594063885038302,
+      "law_upper_max": 1.57977378314077,
+      "law_mean": 0.23029026934401278
+    },
+    {
+      "label": "All three exclusions",
+      "n": 54,
+      "finite": 54,
+      "law": 52,
+      "law_upper": 42,
+      "law_input_upper": 49,
+      "density": 42,
+      "energy": 41,
+      "joint": 35,
+      "law_max": 1.1594063885038302,
+      "law_upper_max": 1.57977378314077,
+      "law_mean": 0.3321160969846022
+    },
+    {
+      "label": "Count extrapolation to 2048",
+      "n": 36,
+      "finite": 36,
+      "law": 23,
+      "law_upper": 13,
+      "law_input_upper": 23,
+      "density": 17,
+      "energy": 6,
+      "joint": 1,
+      "law_max": 2.870085413376494,
+      "law_upper_max": 3.3509709189789345,
+      "law_mean": 1.015902130999457
+    }
+  ],
+  "GC": {
+    "n": 270,
+    "finite": 270,
+    "law": 193,
+    "law_upper": 141,
+    "law_input_upper": 180,
+    "density": 139,
+    "energy": 131,
+    "joint": 90,
+    "law_max": 6.518113462435563,
+    "law_upper_max": 7.069974188005528,
+    "law_mean": 0.9664150140148742
+  },
+  "free": {
+    "n": 270,
+    "finite": 270,
+    "law": 0,
+    "law_upper": 0,
+    "law_input_upper": 0,
+    "density": 49,
+    "energy": 57,
+    "joint": 0,
+    "law_max": 12.19903816763562,
+    "law_upper_max": 12.844517606897961,
+    "law_mean": 6.402682002555632
+  },
+  "beats_controls_all_fits": {
+    "GC": 266,
+    "free": 270
+  },
+  "arms": [
+    {
+      "arm": "A",
+      "n": 810,
+      "finite": 810,
+      "law": 799,
+      "law_upper": 760,
+      "law_input_upper": 790,
+      "density": 758,
+      "energy": 615,
+      "joint": 586,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.19036256913317823,
+      "positive_covariance": 810,
+      "mean_variance_ratio_median": 0.9486432449867399
+    },
+    {
+      "arm": "B",
+      "n": 810,
+      "finite": 810,
+      "law": 704,
+      "law_upper": 641,
+      "law_input_upper": 681,
+      "density": 475,
+      "energy": 443,
+      "joint": 360,
+      "law_max": 2.0330948709583745,
+      "law_upper_max": 2.4850089680974676,
+      "law_mean": 0.3917575932038622,
+      "positive_covariance": 810,
+      "mean_variance_ratio_median": 0.9453428145383926
+    },
+    {
+      "arm": "C",
+      "n": 810,
+      "finite": 810,
+      "law": 750,
+      "law_upper": 656,
+      "law_input_upper": 737,
+      "density": 749,
+      "energy": 621,
+      "joint": 580,
+      "law_max": 2.080094060657176,
+      "law_upper_max": 2.4404462340310724,
+      "law_mean": 0.4529452323238057,
+      "positive_covariance": 0,
+      "mean_variance_ratio_median": 1.0578572681412115e-14
+    }
+  ],
+  "composition": [
+    {
+      "rate": 1,
+      "calls": 10,
+      "composed": {
+        "n": 9,
+        "finite": 9,
+        "law": 9,
+        "law_upper": 9,
+        "law_input_upper": 9,
+        "density": 9,
+        "energy": 9,
+        "joint": 9,
+        "law_max": 0.1424022225064156,
+        "law_upper_max": 0.6840708663023257,
+        "law_mean": 0.044015280277714265
+      },
+      "direct": {
+        "n": 9,
+        "finite": 9,
+        "law": 9,
+        "law_upper": 9,
+        "law_input_upper": 9,
+        "density": 9,
+        "energy": 9,
+        "joint": 9,
+        "law_max": 0.48971127589715924,
+        "law_upper_max": 0.8900933911287882,
+        "law_mean": 0.39145983292460224
+      },
+      "GC": {
+        "n": 3,
+        "finite": 3,
+        "law": 3,
+        "law_upper": 0,
+        "law_input_upper": 3,
+        "density": 3,
+        "energy": 3,
+        "joint": 3,
+        "law_max": 0.9181383132063748,
+        "law_upper_max": 1.2935623088351182,
+        "law_mean": 0.8121470104879144
+      }
+    },
+    {
+      "rate": 5,
+      "calls": 15,
+      "composed": {
+        "n": 9,
+        "finite": 9,
+        "law": 9,
+        "law_upper": 9,
+        "law_input_upper": 9,
+        "density": 9,
+        "energy": 9,
+        "joint": 9,
+        "law_max": 0.22842127992865843,
+        "law_upper_max": 0.7959620537209586,
+        "law_mean": 0.03813649554751299
+      },
+      "direct": {
+        "n": 9,
+        "finite": 9,
+        "law": 4,
+        "law_upper": 1,
+        "law_input_upper": 3,
+        "density": 9,
+        "energy": 8,
+        "joint": 3,
+        "law_max": 1.3612281822149501,
+        "law_upper_max": 2.010390085300128,
+        "law_mean": 1.018872807479199
+      },
+      "GC": {
+        "n": 3,
+        "finite": 3,
+        "law": 0,
+        "law_upper": 0,
+        "law_input_upper": 0,
+        "density": 3,
+        "energy": 3,
+        "joint": 0,
+        "law_max": 2.3145362994251637,
+        "law_upper_max": 2.78504000667074,
+        "law_mean": 2.292763562721857
+      }
+    },
+    {
+      "rate": 20,
+      "calls": 50,
+      "composed": {
+        "n": 9,
+        "finite": 6,
+        "law": 1,
+        "law_upper": 0,
+        "law_input_upper": 1,
+        "density": 6,
+        "energy": 1,
+        "joint": 0,
+        "law_max": 1.564496371278296,
+        "law_upper_max": 6.50675513618226,
+        "law_mean": 1.267014754876921
+      },
+      "direct": {
+        "n": 9,
+        "finite": 9,
+        "law": 0,
+        "law_upper": 0,
+        "law_input_upper": 0,
+        "density": 0,
+        "energy": 2,
+        "joint": 0,
+        "law_max": 15.289644296833428,
+        "law_upper_max": 17.17324706062312,
+        "law_mean": 10.233879876343428
+      },
+      "GC": {
+        "n": 3,
+        "finite": 3,
+        "law": 0,
+        "law_upper": 0,
+        "law_input_upper": 0,
+        "density": 3,
+        "energy": 3,
+        "joint": 0,
+        "law_max": 3.738501254399235,
+        "law_upper_max": 4.262239575359683,
+        "law_mean": 3.658619046474812
+      }
+    }
+  ],
+  "by_N": [
+    {
+      "N": 64,
+      "n": 162,
+      "finite": 162,
+      "law": 162,
+      "law_upper": 162,
+      "law_input_upper": 162,
+      "density": 162,
+      "energy": 161,
+      "joint": 161,
+      "law_max": 0.24881346119251338,
+      "law_upper_max": 0.6155145508675401,
+      "law_mean": 0.08774734179621811,
+      "mean_variance_ratio_median": 0.9174314258075515,
+      "density_variance_median": 0.8781416047353705,
+      "energy_ratio_median": 0.13923939138727656,
+      "energy_allowance_median": 0.0005835312039727196,
+      "energy_error_median": 6.51522490786908e-05
+    },
+    {
+      "N": 128,
+      "n": 162,
+      "finite": 162,
+      "law": 162,
+      "law_upper": 162,
+      "law_input_upper": 162,
+      "density": 162,
+      "energy": 141,
+      "joint": 141,
+      "law_max": 0.313059855281608,
+      "law_upper_max": 0.6769232091253737,
+      "law_mean": 0.11703655910333907,
+      "mean_variance_ratio_median": 0.9517234469465332,
+      "density_variance_median": 0.845576460307482,
+      "energy_ratio_median": 0.22256195919687827,
+      "energy_allowance_median": 0.00033008809202654066,
+      "energy_error_median": 5.413807082385626e-05
+    },
+    {
+      "N": 256,
+      "n": 162,
+      "finite": 162,
+      "law": 162,
+      "law_upper": 162,
+      "law_input_upper": 162,
+      "density": 159,
+      "energy": 123,
+      "joint": 120,
+      "law_max": 0.42865135736385124,
+      "law_upper_max": 0.7984590912911687,
+      "law_mean": 0.1482312081666977,
+      "mean_variance_ratio_median": 0.9740075314508131,
+      "density_variance_median": 0.8641285682632804,
+      "energy_ratio_median": 0.30790382630675606,
+      "energy_allowance_median": 0.00016066323514007144,
+      "energy_error_median": 4.2071311995822065e-05
+    },
+    {
+      "N": 512,
+      "n": 162,
+      "finite": 162,
+      "law": 162,
+      "law_upper": 151,
+      "law_input_upper": 161,
+      "density": 143,
+      "energy": 103,
+      "joint": 89,
+      "law_max": 0.9838823235434244,
+      "law_upper_max": 1.3809495245490249,
+      "law_mean": 0.23011422086394231,
+      "mean_variance_ratio_median": 0.9589719648223233,
+      "density_variance_median": 0.8539520593052397,
+      "energy_ratio_median": 0.5250860343030426,
+      "energy_allowance_median": 7.427289018926869e-05,
+      "energy_error_median": 4.014289048436182e-05
+    },
+    {
+      "N": 1024,
+      "n": 162,
+      "finite": 162,
+      "law": 151,
+      "law_upper": 123,
+      "law_input_upper": 143,
+      "density": 132,
+      "energy": 87,
+      "joint": 75,
+      "law_max": 1.599702867991412,
+      "law_upper_max": 2.001749662746381,
+      "law_mean": 0.3686835157356938,
+      "mean_variance_ratio_median": 0.9105372295567957,
+      "density_variance_median": 0.8064936783832559,
+      "energy_ratio_median": 0.7142932009767002,
+      "energy_allowance_median": 3.473321084305059e-05,
+      "energy_error_median": 3.0380901271990304e-05
+    }
+  ],
+  "individual": {
+    "n": 4860,
+    "law": 4780,
+    "max": 1.8431179373021807
+  },
+  "paired_ablations": [
+    {
+      "arm": "B",
+      "pairs": 4860,
+      "fields": 36,
+      "nonfinite_pairs": 0,
+      "metrics": {
+        "law": {
+          "mean_delta": 0.2012831590816384,
+          "lower05": 0.19602314280576788,
+          "upper95": 0.2065371386571956
+        },
+        "density": {
+          "mean_delta": 1.4115940298056076,
+          "lower05": 1.3621101392754797,
+          "upper95": 1.4573235968882656
+        },
+        "energy": {
+          "mean_delta": 1.9064551086123707,
+          "lower05": 1.8058375156917545,
+          "upper95": 2.022060062384735
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "pairs": 4860,
+      "fields": 36,
+      "nonfinite_pairs": 0,
+      "metrics": {
+        "law": {
+          "mean_delta": 0.2623320427232489,
+          "lower05": 0.2602939949821743,
+          "upper95": 0.2646471141334321
+        },
+        "density": {
+          "mean_delta": 0.014659401527497897,
+          "lower05": 0.011752461400309763,
+          "upper95": 0.017696033671636625
+        },
+        "energy": {
+          "mean_delta": -0.014755166896983913,
+          "lower05": -0.019231194084617785,
+          "upper95": -0.010503768107698784
+        }
+      }
+    }
+  ],
+  "partition": {
+    "n": 9,
+    "finite": 9,
+    "law": 9,
+    "law_upper": 9,
+    "law_input_upper": 9,
+    "density": 9,
+    "energy": 8,
+    "joint": 8,
+    "law_max": 0.17090559901883323,
+    "law_upper_max": 0.7445562044058339,
+    "law_mean": 0.04236042404677803
+  },
+  "floor": {
+    "median_relative_to_radius": 0.00873007799114402,
+    "median_mean_term": 0.02634992027275809,
+    "median_radius_term": 0.0072131912601161655
+  },
+  "cost_qualified": 0,
+  "author_review_completed": false
+}
