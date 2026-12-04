@@ -11,4 +11,4 @@
 | Loss weights | 0.2, 1, 5, 0.25 |
 | Selection | Final prescribed checkpoint; 3 training runs per arm |
 
-Table: \label{tab:architecture} Common architecture and fitting settings. Only the predefined position representation or velocity-moment decoder changes between arms. Monitoring at updates 10,000, 30,000 and 60,000 does not select checkpoints.
+Table: \label{tab:architecture} Architecture and fitting settings for the A/B/C comparison. Only the predefined position representation or velocity-moment decoder changes between these models.

@@ -98,7 +98,7 @@ def transfer(core):
 def composition(core):
     fig,axes=plt.subplots(1,3,figsize=(9.5,3.7),sharey=True,layout='constrained');times=[1,2,5,10]
     for ax,rate in zip(axes,[1,5,20]):
-        for prefix,c,label in [('composed_A_',BLUE,'Repeated operator'),('direct_A_',GRAY,'Direct extrapolation'),('GC',GREEN,'Global collision')]:
+        for prefix,c,label in [('composed_A_',BLUE,'Plain composition'),('direct_A_',GRAY,'Direct extrapolation'),('GC',GREEN,'Global collision')]:
             vals=[]
             for t in times:
                 rr=[r['law_ratio'] for r in core if r['role']=='long' and r['rate']==rate and r['time']==t and r['finite'] and (r['track'].startswith(prefix) if prefix!='GC' else r['track']=='GC')];vals.append(np.quantile(rr,[0,.5,1]) if rr else [np.nan]*3)

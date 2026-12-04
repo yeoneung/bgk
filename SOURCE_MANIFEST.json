@@ -3,8 +3,8 @@
   "campaign": "operator_consolidated_20261119",
   "confirmation": "utility_20261204",
   "journal": "Computer Methods in Applied Mechanics and Engineering",
-  "manuscript_sha256": "4def78eaa28f171b957880d92cc07eb800fcdb7ddc9519db3f58c863db96e214",
-  "manuscript_PDF_sha256": "7619763d09d904b92f9f6ddfd29665d26ddd15d7fb00e7df8e3df9a88d9209f7",
+  "manuscript_sha256": "b1216deba8e0692ca601c45c0a30d22324cd82f6c39be6ca83c49c274c356611",
+  "manuscript_PDF_sha256": "45cdc87b0d840bece95c824ddc5238d0705a20d6f8d6562a08dfa797764421a4",
   "scope": "Final CMAME experiment/confirmation sources and CPU reporting inputs; raw continuations and fitted checkpoints supplied separately.",
   "files": {
     ".gitattributes": "e6d4599ced4259311112500d2b078e48f87098c09435a60ebf4f6f1a232fa897",
@@ -99,7 +99,7 @@
     "experiments/consolidated/vendor/boltzmann_approx/utils/device.py": "bbeaf2eb455396b92729a42dee22e1981d261c6c5667841f8f597bf708154b86",
     "experiments/consolidated/vendor/boltzmann_approx/utils/random.py": "ae5af1fbae8a7fde198517cedb17b06abad9c19ac8d34c86f43ee1ccc3c3b64c",
     "experiments/consolidated/wait_then_final.py": "da5a6b9741ed53c6b02d6419f66e5f5bb493897b9af78d2c797f149d3de39500",
-    "README.md": "ab406e59974b0c6fd22d55aef44409ecfb62f145a288f856caa896aa4bec8d31",
+    "README.md": "a32419d1257c6364c72d36f6a2f6262e96d4722bf4ad9677399360179dbedd2e",
     "reporting/assets/fig01_operator.pdf": "4fd7ce519b466e8f2d3228b2c6b54f6a34814d1d8126c7949f238447cd7be864",
     "reporting/assets/fig01_operator.png": "40cfa43221cf5f006c9146e892daa5bf8ae553909ac2356dd0d33eac9eb1d312",
     "reporting/assets/fig02_fields.pdf": "917a8390c7ddc6c461747d2ff47319a4d249d2a3b59c381f1ed4b97816f69bd8",
@@ -108,12 +108,14 @@
     "reporting/assets/fig03_transfer.png": "d4f604727e803b97ca8c1d2c923039e0e5709813262fd19598bfae522bfad43b",
     "reporting/assets/fig04_fluctuations.pdf": "bf04f3e70237deb4e8b8ac8e5e3cd2cf2a0da24bc9100814dae3cd85155a3e6e",
     "reporting/assets/fig04_fluctuations.png": "0c98ec35752969ac84fe3325ab0e96eaf23edb4910823c62754ffac8ee330414",
-    "reporting/assets/fig05_composition.pdf": "084628143ebdffeafeede262dabba547a22abfa92dd6df25b73c293e8537a2c4",
-    "reporting/assets/fig05_composition.png": "2c70459706c478f4e9d5f806b4c4408e9c0501f36cc2251262cb014f80cd3cbf",
-    "reporting/assets/fig06_query_value.pdf": "517eb0fa81b67bc67e8521792e21867bf7e2507d0ba12b426ea42c523577c40e",
-    "reporting/assets/fig06_query_value.png": "1d7cc019651d5fabbf5a20471e5c6674f791c4d35e386cac0eeb3c480c508c65",
-    "reporting/assets/fig07_extension.pdf": "b8c6943e4d958426e905fd3074e8d4f6e6d0aee3cd61e09bd2ca5b40c90c99e4",
-    "reporting/assets/fig07_extension.png": "5d154f8c0eb93451c5384fe5efb7131d6a6433d0ad1c78fb1666dc0316f61afe",
+    "reporting/assets/fig05_composition.pdf": "bb5eb945cc59d396a26b1e256978dea91e6810b32f42e4aac00a91c43646fa77",
+    "reporting/assets/fig05_composition.png": "a784b5aa44c9720d46d5afe71e41c9e668e39e25c63bfb94f1abac1c2d10c04c",
+    "reporting/assets/fig06_query_value.pdf": "dd70aadef09cbd7ecea24a4f4eb9db42a0566d145c133098de33a6fbfbc99942",
+    "reporting/assets/fig06_query_value.png": "697bef4b473236aa5dbc4c62972e983e224016c1e8c06a9ab70d0437f4111f1b",
+    "reporting/assets/fig07_anchored_composition.pdf": "c54066c70e5861c7ac0956816ab70c751e4cdaccefe620269cd647c1342bf4cb",
+    "reporting/assets/fig07_anchored_composition.png": "45a1db7d8f8d5bcec6b8d4dd8d4fa9104102f694507f2395d3e882b90ea62a01",
+    "reporting/assets/fig08_field_means.pdf": "aded2a6477fbc49b2b53e6fe82ce0ab425be69625941498ccf19c24322794192",
+    "reporting/assets/fig08_field_means.png": "c22d6652fe74f6a37f46550da65bb8a24d4359f47c9ca7ffb3c00dfafcb09132",
     "reporting/data/analysis-validation.json": "fadd4aa1abe8437fdd1385cbe6c429d258b37a7277f16ec3471f4329b7f7c5c9",
     "reporting/data/consolidated/all-cells.json": "95ac4e720d136954ec50886564ec2fc29c853963a046744323195100057d49ed",
     "reporting/data/consolidated/audit-replay.json": "3eb8784c582994eb9e8e21bf53307841710d6e62f4979f1cb80ba997fbb126aa",
@@ -172,20 +174,21 @@
     "reporting/data/input-manifest.json": "c881526e93eae48af6742ca93e178bc0714832cb84c2866aabffded44eb6e182",
     "reporting/data/paper-results.json": "6e7966b685079fd3b825d7c591df536d20720f19dc72c49318190bbcdbca812b",
     "reporting/data/table-ablation.md": "3dae1c84d9b28581eab6eacfc3eb74209bc28d4c4e204b74046db74a47937966",
-    "reporting/data/table-anchored-composition.md": "c30850928de3b4641cd71fa387b7ee88fa200fea19df961c66892005c26ed22d",
-    "reporting/data/table-architecture.md": "f687a705a27588c5e9725b3ac98a16b9557ebac5e0648c3d6bae1e342ac5e824",
+    "reporting/data/table-anchored-composition.md": "0a041e0f8eb12c98a0df92a40649de8b0a9fd2f899aba0ab428a75367565cd9a",
+    "reporting/data/table-architecture.md": "f630f003cbb2e14f26a81b51568170b67e761b52ba199484231a42521751968b",
+    "reporting/data/table-captions.json": "6d2a6d92478757f5021d27604c2da0fbf6a6ab0eacf662637e8766646d2d5838",
     "reporting/data/table-classes.md": "ce19749541069c9247f35040a6fb0e369b71aa6d7aabe18bf84f022991d1ff1f",
-    "reporting/data/table-composition.md": "a9e98317f05a9daa18eac52b549c2421f596ebfc18a725dafc20e3205888eafe",
+    "reporting/data/table-composition.md": "f28a18773b81d977272596827f3fbc738abd42fbf1de998ff7fa173737b4fe06",
     "reporting/data/table-cost.md": "616748dd8ec2694c0265fd58fb3ef724064d4f3cdf4416d39426df2ad1cefcf1",
     "reporting/data/table-design.md": "4512099c4ef145b95e73a353d70a72ee7d7afcec0b4ed17bfcc2542540fb9189",
     "reporting/data/table-expanded.md": "e90a5ac58a468da032aeb33d30f9126b33d0e132c170cfe05370cdbbb2ded70b",
-    "reporting/data/table-field-confirmation.md": "4aa1ad5a5cc960be075bc1bd5992c766ef7ca26917b8e52101b9410749e55226",
+    "reporting/data/table-field-confirmation.md": "953f22f5528631ac8f274ccb01c12a392802bfbd07174939b517896dd4e80cc2",
     "reporting/data/table-floor.md": "4ef9a97cf2677c8bc8ace7029a7dd7a23b5665a185e3c339c571d8cf03de47ae",
-    "reporting/data/table-observable-risk.md": "d8365db2e70f70523a0ac53d6a66c9a597360dac9ac281e673b962de9fe793ec",
+    "reporting/data/table-observable-risk.md": "f07f19d98d57219dd4fc5a83e83f098f197118a577288b2245801623fefd6fbe",
     "reporting/data/table-partition.md": "88548531950ea24ed294d5107d3a5a27f55e36764db40ef439ca514a6cdae32b",
     "reporting/data/table-scaling.md": "88a120cb907470fb0c396be13fcf4f0e99ac98659c4bf477b735ee71a858b79d",
     "reporting/data/table-transfer.md": "354f00818bcd5c08556e37c3c22e61e82b5bd2b9e228366f9d45d586e0b6fe8d",
-    "reporting/data/table-utility-cost.md": "d96d3b3738d1a5fcd487a7eed221402b647a6ee48a69537d96325d75a1373b3f",
+    "reporting/data/table-utility-cost.md": "0a44cdb1166ebff068d40762e3be6d3f63966845fc701847a1d9e94c364bd9f5",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic0.npz": "8733ab318df3b5ed1ed16072dee11cd6c23df03a8e305d9c953d904f2bfc16a4",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic1.npz": "5aaef87933828df73e83d219c5ca40800c513ad7c8f64157a4419988f7f28975",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic2.npz": "bf7f4accdd7a4e160bde77d6345fa3d7fe37d6c5d1dead05b29ab7b58d5b187a",
@@ -269,11 +272,11 @@
     "reporting/scripts/analyze_extension.py": "6651a2e887e9b709655eb0899d90b6d55b84325f83d5e614306569142672b26d",
     "reporting/scripts/analyze_results.py": "95f162c1aa2cec0a999d8f49096725a4ec76632de8965418c6f4cf28a0768870",
     "reporting/scripts/analyze_utility.py": "53cf030411d3eac08f4269022b12b7ad49403e1e1c6f1a828078e04d95b77818",
-    "reporting/scripts/make_extension_figure.py": "1c789082cb7578a4c1328bfb1cbe11a061f810b444c60342518de34e29949de0",
-    "reporting/scripts/make_figures.py": "879da1394f11383722b61972e6e556e6f99d53ab119980194109090ac18c3d19",
-    "reporting/scripts/make_utility_figure.py": "3b4c116bd048a5a0bf9301423ceca34dd80f42bc5841ca2b4a29e29b8353dc2d",
+    "reporting/scripts/make_extension_figure.py": "c25344f2b069d9b03cda5d47ca0c16a4b9f7c166af030629aa5a165438de850b",
+    "reporting/scripts/make_figures.py": "31bf4b311d9c59b0126a88f77a73a1fa35448f943a297fadc2e5c260849303dd",
+    "reporting/scripts/make_utility_figure.py": "959b6f0800fd74fe41bb4582c86b7e2d5204d00fe26de36aa7b39bf0fbfcae2c",
     "reporting/scripts/render_extension_tables.py": "c4a787deb2bca07f7d1bc57f00ba21963ffc019126b7838e75b90db5d978e28b",
-    "reporting/scripts/render_tables.py": "1861487798846d357a9733023eb60d2fcf4d20fbb838fe5af662df8c5910bc42",
+    "reporting/scripts/render_tables.py": "97c69cfd61c74738c8545a6998cba53df910ce92309cea76350842b8f9bb2be1",
     "reporting/scripts/render_utility_tables.py": "8990f36600426518dd482c7626dfa7c2b4755e3791c1b55d509a8b213aa90e4b",
     "reporting/scripts/utility_math.py": "de0cbd2146d0c8e52f155cc5d02555eb3a1dcbb74b044a2b35914533078a3f7a",
     "reproduce.py": "ef668061329eb1ce8683db5a53f414afaf52755d537d3d0be3f3dba5daf47763"
@@ -290,6 +293,7 @@
     "reporting/data/table-ablation.md": "CRLF",
     "reporting/data/table-anchored-composition.md": "CRLF",
     "reporting/data/table-architecture.md": "CRLF",
+    "reporting/data/table-captions.json": "CRLF",
     "reporting/data/table-classes.md": "CRLF",
     "reporting/data/table-composition.md": "CRLF",
     "reporting/data/table-cost.md": "CRLF",
@@ -756,7 +760,7 @@
     },
     "reporting/data/table-architecture.md": {
       "source": "CMAME_SUBMISSION/data/table-architecture.md",
-      "sha256": "f687a705a27588c5e9725b3ac98a16b9557ebac5e0648c3d6bae1e342ac5e824"
+      "sha256": "f630f003cbb2e14f26a81b51568170b67e761b52ba199484231a42521751968b"
     },
     "reporting/data/table-classes.md": {
       "source": "CMAME_SUBMISSION/data/table-classes.md",
@@ -764,7 +768,7 @@
     },
     "reporting/data/table-composition.md": {
       "source": "CMAME_SUBMISSION/data/table-composition.md",
-      "sha256": "a9e98317f05a9daa18eac52b549c2421f596ebfc18a725dafc20e3205888eafe"
+      "sha256": "f28a18773b81d977272596827f3fbc738abd42fbf1de998ff7fa173737b4fe06"
     },
     "reporting/data/table-cost.md": {
       "source": "CMAME_SUBMISSION/data/table-cost.md",
@@ -940,11 +944,11 @@
     },
     "reporting/assets/fig05_composition.pdf": {
       "source": "CMAME_SUBMISSION/assets/fig05_composition.pdf",
-      "sha256": "084628143ebdffeafeede262dabba547a22abfa92dd6df25b73c293e8537a2c4"
+      "sha256": "bb5eb945cc59d396a26b1e256978dea91e6810b32f42e4aac00a91c43646fa77"
     },
     "reporting/assets/fig05_composition.png": {
       "source": "CMAME_SUBMISSION/assets/fig05_composition.png",
-      "sha256": "2c70459706c478f4e9d5f806b4c4408e9c0501f36cc2251262cb014f80cd3cbf"
+      "sha256": "a784b5aa44c9720d46d5afe71e41c9e668e39e25c63bfb94f1abac1c2d10c04c"
     },
     "reporting/scripts/analyze_results.py": {
       "source": "CMAME_SUBMISSION/scripts/analyze_results.py",
@@ -952,7 +956,7 @@
     },
     "reporting/scripts/make_figures.py": {
       "source": "CMAME_SUBMISSION/scripts/make_figures.py",
-      "sha256": "879da1394f11383722b61972e6e556e6f99d53ab119980194109090ac18c3d19"
+      "sha256": "31bf4b311d9c59b0126a88f77a73a1fa35448f943a297fadc2e5c260849303dd"
     },
     "reporting/requirements.txt": {
       "source": "CMAME_SUBMISSION/requirements-reporting.txt",
@@ -960,11 +964,11 @@
     },
     "reporting/data/table-observable-risk.md": {
       "source": "CMAME_SUBMISSION/data/table-observable-risk.md",
-      "sha256": "d8365db2e70f70523a0ac53d6a66c9a597360dac9ac281e673b962de9fe793ec"
+      "sha256": "f07f19d98d57219dd4fc5a83e83f098f197118a577288b2245801623fefd6fbe"
     },
     "reporting/data/table-utility-cost.md": {
       "source": "CMAME_SUBMISSION/data/table-utility-cost.md",
-      "sha256": "d96d3b3738d1a5fcd487a7eed221402b647a6ee48a69537d96325d75a1373b3f"
+      "sha256": "0a44cdb1166ebff068d40762e3be6d3f63966845fc701847a1d9e94c364bd9f5"
     },
     "reporting/data/utility-accuracy-cost.csv": {
       "source": "CMAME_SUBMISSION/data/utility-accuracy-cost.csv",
@@ -1192,11 +1196,11 @@
     },
     "reporting/assets/fig06_query_value.pdf": {
       "source": "CMAME_SUBMISSION/assets/fig06_query_value.pdf",
-      "sha256": "517eb0fa81b67bc67e8521792e21867bf7e2507d0ba12b426ea42c523577c40e"
+      "sha256": "dd70aadef09cbd7ecea24a4f4eb9db42a0566d145c133098de33a6fbfbc99942"
     },
     "reporting/assets/fig06_query_value.png": {
       "source": "CMAME_SUBMISSION/assets/fig06_query_value.png",
-      "sha256": "1d7cc019651d5fabbf5a20471e5c6674f791c4d35e386cac0eeb3c480c508c65"
+      "sha256": "697bef4b473236aa5dbc4c62972e983e224016c1e8c06a9ab70d0437f4111f1b"
     },
     "reporting/scripts/analyze_utility.py": {
       "source": "CMAME_SUBMISSION/scripts/analyze_utility.py",
@@ -1208,7 +1212,7 @@
     },
     "reporting/scripts/make_utility_figure.py": {
       "source": "CMAME_SUBMISSION/scripts/make_utility_figure.py",
-      "sha256": "3b4c116bd048a5a0bf9301423ceca34dd80f42bc5841ca2b4a29e29b8353dc2d"
+      "sha256": "959b6f0800fd74fe41bb4582c86b7e2d5204d00fe26de36aa7b39bf0fbfcae2c"
     },
     "reporting/experiments/utility_20261204/benchmark.py": {
       "source": "CMAME_SUBMISSION/experiments/utility_20261204/benchmark.py",
@@ -1248,11 +1252,11 @@
     },
     "reporting/data/table-anchored-composition.md": {
       "source": "CMAME_SUBMISSION/data/table-anchored-composition.md",
-      "sha256": "c30850928de3b4641cd71fa387b7ee88fa200fea19df961c66892005c26ed22d"
+      "sha256": "0a041e0f8eb12c98a0df92a40649de8b0a9fd2f899aba0ab428a75367565cd9a"
     },
     "reporting/data/table-field-confirmation.md": {
       "source": "CMAME_SUBMISSION/data/table-field-confirmation.md",
-      "sha256": "4aa1ad5a5cc960be075bc1bd5992c766ef7ca26917b8e52101b9410749e55226"
+      "sha256": "953f22f5528631ac8f274ccb01c12a392802bfbd07174939b517896dd4e80cc2"
     },
     "reporting/data/extension/audit.json": {
       "source": "CMAME_SUBMISSION/data/extension/audit.json",
@@ -1338,21 +1342,13 @@
       "source": "CMAME_SUBMISSION/data/extension/seals/pre-data.json",
       "sha256": "923258a5e13696830212dcebf497d54abc2e36d12d0e8931d423df3645be6bb6"
     },
-    "reporting/assets/fig07_extension.pdf": {
-      "source": "CMAME_SUBMISSION/assets/fig07_extension.pdf",
-      "sha256": "b8c6943e4d958426e905fd3074e8d4f6e6d0aee3cd61e09bd2ca5b40c90c99e4"
-    },
-    "reporting/assets/fig07_extension.png": {
-      "source": "CMAME_SUBMISSION/assets/fig07_extension.png",
-      "sha256": "5d154f8c0eb93451c5384fe5efb7131d6a6433d0ad1c78fb1666dc0316f61afe"
-    },
     "reporting/scripts/analyze_extension.py": {
       "source": "CMAME_SUBMISSION/scripts/analyze_extension.py",
       "sha256": "6651a2e887e9b709655eb0899d90b6d55b84325f83d5e614306569142672b26d"
     },
     "reporting/scripts/make_extension_figure.py": {
       "source": "CMAME_SUBMISSION/scripts/make_extension_figure.py",
-      "sha256": "1c789082cb7578a4c1328bfb1cbe11a061f810b444c60342518de34e29949de0"
+      "sha256": "c25344f2b069d9b03cda5d47ca0c16a4b9f7c166af030629aa5a165438de850b"
     },
     "reporting/experiments/extension/audit.py": {
       "source": "CMAME_SUBMISSION/experiments/extension/audit.py",
@@ -1417,12 +1413,32 @@
     "reporting/experiments/extension/src/data/feature-directions.npy": {
       "source": "CMAME_SUBMISSION/experiments/extension/src/data/feature-directions.npy",
       "sha256": "cefd17c5cbe635a6ab1fb6ba8ab14c3f809a3b4c0a5856c57f3fa84712df7fb5"
+    },
+    "reporting/data/table-captions.json": {
+      "source": "CMAME_SUBMISSION/data/table-captions.json",
+      "sha256": "6d2a6d92478757f5021d27604c2da0fbf6a6ab0eacf662637e8766646d2d5838"
+    },
+    "reporting/assets/fig07_anchored_composition.pdf": {
+      "source": "CMAME_SUBMISSION/assets/fig07_anchored_composition.pdf",
+      "sha256": "c54066c70e5861c7ac0956816ab70c751e4cdaccefe620269cd647c1342bf4cb"
+    },
+    "reporting/assets/fig07_anchored_composition.png": {
+      "source": "CMAME_SUBMISSION/assets/fig07_anchored_composition.png",
+      "sha256": "45a1db7d8f8d5bcec6b8d4dd8d4fa9104102f694507f2395d3e882b90ea62a01"
+    },
+    "reporting/assets/fig08_field_means.pdf": {
+      "source": "CMAME_SUBMISSION/assets/fig08_field_means.pdf",
+      "sha256": "aded2a6477fbc49b2b53e6fe82ce0ab425be69625941498ccf19c24322794192"
+    },
+    "reporting/assets/fig08_field_means.png": {
+      "source": "CMAME_SUBMISSION/assets/fig08_field_means.png",
+      "sha256": "c22d6652fe74f6a37f46550da65bb8a24d4359f47c9ca7ffb3c00dfafcb09132"
     }
   },
   "table_renderer_derivations": [
     {
       "source": "CMAME_SUBMISSION/scripts/render_paper.py",
-      "source_sha256": "2555cf282e703a2939d7fcc5f01b9b94a435e388efa4489473ba79060a18bfdb",
+      "source_sha256": "a8a6eb08bc26b044ea52562186be78964c0ded196a71c94ff7640107747e6f7e",
       "change": "AST extraction retains numerical table calculations, formatting and captions; article prose and document assembly omitted."
     },
     {
@@ -1438,5 +1454,6 @@
   ],
   "fixed_weight_confirmation": "operator_extension_20261204",
   "confirmation_training_updates": 0,
-  "existing_confirmation_fits": 6
+  "existing_confirmation_fits": 6,
+  "editorial_revision": "Unified model D and anchored-composition names, condensed captions and split figures; numerical tables and plotted arrays unchanged."
 }

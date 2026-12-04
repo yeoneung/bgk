@@ -32,6 +32,13 @@ def decimal_summary(x):
     return f'{x:.{places}f}'
 
 def table(tag, headers, rows, caption):
+    captions = ROOT / 'data/table-captions.json'
+    if captions.exists():
+        caption = json.loads(captions.read_text(encoding='utf-8')).get(tag, caption)
+    aliases = {'D20': 'D', 'A: first fit': 'A: first model', 'A: three fits': 'A: three models'}
+    rows = [[aliases.get(cell, cell) if isinstance(cell, str) else cell for cell in row] for row in rows]
+    if tag == 'composition':
+        headers = ['Plain' if h == 'Composed' else h for h in headers]
     text = '| ' + ' | '.join(headers) + ' |\n| ' + ' | '.join(['---'] + ['---:'] * (len(headers) - 1)) + ' |\n'
     text += '\n'.join(('| ' + ' | '.join(map(str, r)) + ' |' for r in rows)) + '\n\nTable: \\label{tab:' + tag + '} ' + caption + '\n'
     (ROOT / 'data' / ('table-' + tag + '.md')).write_text(text, encoding='utf-8')

@@ -4,12 +4,12 @@ Experiment and numerical-reporting code for the paper by Minseok Kim, Sungjun So
 
 One fitted model takes an input particle cloud, particle count, collision rate and transition lag and generates a future cloud. The same weights are reused when a generated cloud becomes the next input. The consolidated study tests transfer across particle counts, initial-field classes and collision rates, collective fluctuations, and repeated short-lag transitions.
 
-This repository matches the **final CMAME manuscript: fifteen tables and seven figures**. The main training campaign (`operator_consolidated_20261119`) is preserved. Independent physical-observable and query-cost confirmation (`utility_20261204`) reuses its final weights, with new initial fields and uncontended timings. The later fixed-weight confirmation reuses three completed D20 fits, adding energy/momentum mean matching, and the original A fits for corrected symmetry-based composition. Confirmation performs no training; the original A/B/C study remains separate.
+This repository matches the **final CMAME manuscript: fifteen tables and eight figures**. The main training campaign (`operator_consolidated_20261119`) is preserved. Independent physical-observable and query-cost confirmation (`utility_20261204`) reuses its final weights, with new initial fields and uncontended timings. The later fixed-weight confirmation reuses three completed model D fits, adding energy/momentum mean matching, and the original A fits for corrected symmetry-based composition. Confirmation performs no training; the original A/B/C study remains separate.
 
 ## Repository layout
 
 - `experiments/consolidated/`: the original simulator, model, training, inference, evaluation and saved-kernel analysis sources; A/B/C protocol; chronological seals; checkpoint hashes; software environment; and required vendor modules.
-- `reporting/`: immutable numerical inputs, CPU reaggregation, all fifteen table renderers and all seven figure scripts, with expected outputs copied from the CMAME submission.
+- `reporting/`: immutable numerical inputs, CPU reaggregation, all fifteen table renderers and all eight figure scripts, with expected outputs copied from the CMAME submission.
 - `reporting/experiments/utility_20261204/`: confirmation generation, raw-distance replay and clean CPU/GPU benchmarking interfaces, byte-identical to the submission code. The exact executed benchmark source is retained.
 - `reporting/data/utility/`: the nine-field/eighteen-query protocol, saved physical coefficients and scalar-observable samples, initial clouds and all 684 clean timing observations. The same nine fields are reused across the two query regimes.
 - `reporting/experiments/extension/`: corrected anchored inference, new-field generation/evaluation, CPU audit and independent D20 training launcher. Its full numerical archive supplies the six fixed checkpoints and new trajectories.
@@ -27,7 +27,7 @@ python reproduce.py verify
 python reproduce.py report
 ```
 
-`report` reaggregates 20,403 main-campaign records into 3,831 conditions, recalculates 972 new observable/budget estimates and 126 physical-precision checks, regenerates fifteen tables and seven figures, and verifies the expected file hashes. It does not simulate trajectories, use a GPU or fit a model. `tables` and `figures` run those stages separately. Outputs are under `reporting/data/` and `reporting/assets/`.
+`report` reaggregates 20,403 main-campaign records into 3,831 conditions, recalculates 972 new observable/budget estimates and 126 physical-precision checks, regenerates fifteen tables and eight figures, and verifies the expected file hashes. It does not simulate trajectories, use a GPU or fit a model. `tables` and `figures` run those stages separately. Outputs are under `reporting/data/` and `reporting/assets/`.
 
 The copied reports retain signed finite-sample estimates, original thresholds and separate continuation/input resampling. Overlapping subsets, particle counts and training seeds are not additional independent initial fields. Frozen author-review fields record historical provenance; software verification does not grant scientific author approval.
 
@@ -90,8 +90,14 @@ The empirical operating domain, physical-field precision and temporal-compositio
 
 ## Fixed-weight physical-field and composition confirmation
 
-The independent extension freezes all three A and all three existing D20 fits before generating 18 new endpoint fields and nine separate long-horizon fields. D20 fixes the energy/momentum mean-matching weights at 20. Its new-field comparison does not replace the primary A/B/C study or the A query-cost measurements.
+The independent extension freezes all three A and all three existing model D fits before generating 18 new endpoint fields and nine separate long-horizon fields. Model D fixes the energy/momentum mean-matching weights at 20. Its new-field comparison does not replace the primary A/B/C study or the A query-cost measurements.
 
 Corrected composition uses a retained initial mean/thermal-scale anchor. For a current cloud with mean m, scale s and a=s/s0, its inverse position shift is `(m-a*m0)*h`. The earlier exploratory `(m-m0)*h` formula is preserved only in the historical source; it is not the confirmed symmetry transformation. A shared-random-tape reference test and a saved-array NumPy audit accompany the numerical archive.
 
 After extracting `operator_extension_20261204.zip`, run `python run.py verify`, `python run.py evaluate`, and `python run.py report`. `sample.py` accepts an arbitrary input cloud without a field-class label; `--compose --anchored` applies corrected temporal reuse. Independent D20 fitting into a fresh directory is documented by `train_field_matching.py`; it requires the original full training corpus.
+
+The article uses **model D** for the checkpoint family named **D20** in the
+unchanged numerical archives. Its mean energy-field prediction and anchored
+composition are plotted separately. All fifteen numerical tables and all plotted
+arrays are unchanged by this editorial revision. Table captions are shared through
+`reporting/data/table-captions.json`.
