@@ -78,9 +78,9 @@ def transfer(core):
     a=[r for r in core if r['role']=='test' and r['track'].startswith('A_')];gc=[r for r in core if r['role']=='test' and r['track']=='GC'];ns=[64,128,256,512,1024]
     fig,axes=plt.subplots(1,3,figsize=(9.5,3.8),layout='constrained',gridspec_kw={'width_ratios':[1,1.12,1]})
     ax=axes[0]
-    for rr,c,label in [(a,BLUE,'Operator: three fits'),(gc,GREEN,'Global collision')]:ax.plot(ns,[max(r['law_ratio'] for r in rr if r['N']==n and r['finite']) for n in ns],'o-',color=c,label=label,ms=4,lw=1.4)
+    for rr,c,label in [(a,BLUE,'Operator: three runs'),(gc,GREEN,'Global collision')]:ax.plot(ns,[max(r['law_ratio'] for r in rr if r['N']==n and r['finite']) for n in ns],'o-',color=c,label=label,ms=4,lw=1.4)
     ax.axhline(1,color='black',ls='--',lw=.8);ax.set_xscale('log',base=2);ax.set_xticks(ns,[str(n)+('*' if n in [128,1024] else '') for n in ns],rotation=25)
-    ax.set_xlabel('Particle count (* excluded)');ax.set_ylabel('Worst feature-law ratio');ax.set_title('(a) Transfer across counts');ax.legend(fontsize=8)
+    ax.set_xlabel('Particle count (* excluded)');ax.set_ylabel('Worst normalized energy distance');ax.set_title('(a) Transfer across counts');ax.legend(fontsize=8)
     fs=['fourier3d','bumps','sinusoidalT','checker3d','shell','slabsT'];rates=[1,10,20];mat=np.array([[max(r['law_ratio'] for r in a if r['family']==f and r['rate']==rate and r['finite']) for rate in rates] for f in fs])
     ax=axes[1];ax.imshow(mat,cmap='Blues',vmin=0,vmax=max(1,float(mat.max())),aspect='auto')
     for i in range(6):
@@ -91,7 +91,7 @@ def transfer(core):
         rr=[q['law_ratio'] for q in a if q['finite'] and all(q[k]==r[k] for k in ['N','family','rate','time'])];xs.append(r['law_ratio']);ys.append(max(rr))
     ax=axes[2];ax.scatter(xs,ys,c=[GREEN if x>1 else BLUE for x in xs],s=13,alpha=.65,linewidths=0)
     hi=max(1.12,max(xs)*1.05,max(ys)*1.05);ax.plot([0,hi],[0,hi],color=GRAY,ls=':',lw=.8);ax.axhline(1,color='black',ls='--',lw=.8);ax.axvline(1,color='black',ls='--',lw=.8)
-    ax.set_xlim(min(-.05,min(xs)-.03),max(1.2,max(xs)*1.05));ax.set_ylim(min(-.05,min(ys)-.03),max(1.12,max(ys)*1.1));ax.set_xlabel('Global-collision ratio');ax.set_ylabel('Operator, worst of three fits');ax.set_title('(c) Same 270 endpoint cells')
+    ax.set_xlim(min(-.05,min(xs)-.03),max(1.2,max(xs)*1.05));ax.set_ylim(min(-.05,min(ys)-.03),max(1.12,max(ys)*1.1));ax.set_xlabel('Global-collision distance');ax.set_ylabel('Operator, worst of three runs');ax.set_title('(c) Same 270 conditions')
     summary=json.loads((ROOT/'data/paper-results.json').read_text());ax.text(.04,.96,f"Below GC: {summary['beats_controls_all_fits']['GC']}/270",transform=ax.transAxes,va='top',fontsize=9,bbox=dict(facecolor='white',alpha=.85,edgecolor='none',pad=2))
     save(fig,'fig03_transfer')
 
@@ -104,7 +104,7 @@ def composition(core):
                 rr=[r['law_ratio'] for r in core if r['role']=='long' and r['rate']==rate and r['time']==t and r['finite'] and (r['track'].startswith(prefix) if prefix!='GC' else r['track']=='GC')];vals.append(np.quantile(rr,[0,.5,1]) if rr else [np.nan]*3)
             v=np.array(vals);ax.plot(times,v[:,1],'o-',color=c,label=label,ms=3.5);ax.fill_between(times,v[:,0],v[:,2],color=c,alpha=.12)
         ax.axhline(1,color='black',ls='--',lw=.8);ax.set_yscale('symlog',linthresh=.25,linscale=.8);ax.set_xticks(times);ax.set_xlabel('Physical forecast time');ax.set_title('$\\lambda='+str(rate)+'$');ax.grid(axis='y',alpha=.15)
-    axes[0].set_ylabel('Feature-law ratio (symmetric log)');axes[1].legend(fontsize=8);save(fig,'fig05_composition')
+    axes[0].set_ylabel('Normalized energy distance');axes[1].legend(fontsize=8);save(fig,'fig05_composition')
 
 def components(core,moments):
     fig,axes=plt.subplots(1,3,figsize=(9.5,3.7),layout='constrained');ns=[64,128,256,512,1024]
@@ -114,7 +114,7 @@ def components(core,moments):
             q=np.array([np.quantile([r[key] for r in source if r['N']==n],[.25,.5,.75]) for n in ns]);ax.plot(ns,q[:,1],'o-',color=c,label=label,ms=3.5,lw=1.3);ax.fill_between(ns,q[:,0],q[:,2],color=c,alpha=.1)
     for ax in axes:
         ax.set_xscale('log',base=2);ax.set_xticks(ns,[str(n) for n in ns],rotation=25);ax.set_xlabel('Particle count $N$');ax.grid(axis='y',alpha=.15);ax.axhline(1,color='black',ls='--',lw=.8)
-    axes[0].set_title('(a) Matched component comparison');axes[0].set_ylabel('Feature-law ratio');axes[0].legend(fontsize=7.5)
+    axes[0].set_title('(a) Matched component comparison');axes[0].set_ylabel('Normalized energy distance');axes[0].legend(fontsize=7.5)
     axes[1].set_title('(b) Velocity-mean fluctuations');axes[1].set_ylabel('Model / reference variance')
     axes[2].set_title('(c) Density-mode fluctuations');axes[2].set_ylabel('Model / reference variance')
     save(fig,'fig04_fluctuations')

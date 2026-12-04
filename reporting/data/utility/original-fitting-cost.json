@@ -1,0 +1,6 @@
+{
+  "source": "C:\\Users\\YE\\Dropbox\\bgk-jump\\operator_consolidated_20261119\\runs\\A_seed0\\DONE.json",
+  "source_sha256": "d8b8cc6e76dc5288878350f70a94a2f3d4b4a4f521793d6146be0f502f91ff20",
+  "A_seed0_original_fitting_seconds": 1217.5787395999068,
+  "scope": "Original fitting only. Corpus generation and other development cost excluded. No end-to-end amortized speedup asserted."
+}

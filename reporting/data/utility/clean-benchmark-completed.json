@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "completed_utc": "2026-12-04T09:54:54.178752+00:00",
+  "cases": 18,
+  "observations": 684,
+  "protocol_sha256": "da16e8fe83677d24d7ce96b20045f9003c56545e0f037e8cf598c1fda1bd5759",
+  "benchmark_rows_sha256": "ce4d8aaaf8f1475689a04f34b6563c51df619818b4db8e77b91a042767bdbe82",
+  "timing_wall_seconds": 603.6570000001229,
+  "torch": "2.11.0+cu128",
+  "CUDA": "12.8",
+  "GPU": "NVIDIA GeForce RTX 5070",
+  "CPU": "Intel Core i9-14900KF",
+  "checkpoint_sha256": "36e308ae2f894bee7046ac4aac20591b155911798b02e42955853296ca030f73",
+  "competing_research_processes_detected": false,
+  "new_training_updates": 0
+}

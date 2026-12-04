@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "protected_submission_files_unchanged": 293,
+  "research_source_files_unchanged": 10,
+  "checkpoints_unchanged": 9,
+  "reference_cases": 18,
+  "model_banks": 108,
+  "independent_arithmetic_checks": 216,
+  "maximum_raw_vs_coefficient_gap": 4.656612873077393e-10,
+  "GC_formula_validation": [
+    {
+      "case": "composed_lambda5_fourier3d_ic0",
+      "metric": "velocity_drift",
+      "z_score": 0.7669925777804245
+    },
+    {
+      "case": "composed_lambda5_fourier3d_ic0",
+      "metric": "energy_drift",
+      "z_score": 0.22658991900128447
+    },
+    {
+      "case": "composed_lambda5_fourier3d_ic1",
+      "metric": "velocity_drift",
+      "z_score": -0.057624425043371154
+    },
+    {
+      "case": "composed_lambda5_fourier3d_ic1",
+      "metric": "energy_drift",
+      "z_score": -1.3850946196886167
+    },
+    {
+      "case": "composed_lambda5_fourier3d_ic2",
+      "metric": "velocity_drift",
+      "z_score": 0.6307939452367443
+    },
+    {
+      "case": "composed_lambda5_fourier3d_ic2",
+      "metric": "energy_drift",
+      "z_score": -0.7911064904321217
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic0",
+      "metric": "velocity_drift",
+      "z_score": 2.3878731488381737
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic0",
+      "metric": "energy_drift",
+      "z_score": -1.164203837664178
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic1",
+      "metric": "velocity_drift",
+      "z_score": -0.11930440056616726
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic1",
+      "metric": "energy_drift",
+      "z_score": 0.742970216798284
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic2",
+      "metric": "velocity_drift",
+      "z_score": 1.0966393948807522
+    },
+    {
+      "case": "composed_lambda5_checker3d_ic2",
+      "metric": "energy_drift",
+      "z_score": 0.2506454466027457
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic0",
+      "metric": "velocity_drift",
+      "z_score": 0.5063851621995743
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic0",
+      "metric": "energy_drift",
+      "z_score": -0.07542114254635966
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic1",
+      "metric": "velocity_drift",
+      "z_score": -1.1685975489882117
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic1",
+      "metric": "energy_drift",
+      "z_score": 0.13435029043728974
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic2",
+      "metric": "velocity_drift",
+      "z_score": 1.023680392585507
+    },
+    {
+      "case": "composed_lambda5_slabsT_ic2",
+      "metric": "energy_drift",
+      "z_score": 1.51874255381436
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic0",
+      "metric": "velocity_drift",
+      "z_score": 1.2609207071901611
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic0",
+      "metric": "energy_drift",
+      "z_score": 0.053703398712681066
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic1",
+      "metric": "velocity_drift",
+      "z_score": -1.0360418091697237
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic1",
+      "metric": "energy_drift",
+      "z_score": 0.33177673663612506
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic2",
+      "metric": "velocity_drift",
+      "z_score": -0.0290494748106069
+    },
+    {
+      "case": "joint_transfer_fourier3d_ic2",
+      "metric": "energy_drift",
+      "z_score": -0.62620699170341
+    },
+    {
+      "case": "joint_transfer_checker3d_ic0",
+      "metric": "velocity_drift",
+      "z_score": 0.015287392883967191
+    },
+    {
+      "case": "joint_transfer_checker3d_ic0",
+      "metric": "energy_drift",
+      "z_score": -0.13856035374360726
+    },
+    {
+      "case": "joint_transfer_checker3d_ic1",
+      "metric": "velocity_drift",
+      "z_score": 0.9502023396853422
+    },
+    {
+      "case": "joint_transfer_checker3d_ic1",
+      "metric": "energy_drift",
+      "z_score": -0.8364524884345592
+    },
+    {
+      "case": "joint_transfer_checker3d_ic2",
+      "metric": "velocity_drift",
+      "z_score": -0.4144877490553681
+    },
+    {
+      "case": "joint_transfer_checker3d_ic2",
+      "metric": "energy_drift",
+      "z_score": -1.3856535409874884
+    },
+    {
+      "case": "joint_transfer_slabsT_ic0",
+      "metric": "velocity_drift",
+      "z_score": -0.2021557961445496
+    },
+    {
+      "case": "joint_transfer_slabsT_ic0",
+      "metric": "energy_drift",
+      "z_score": -0.16949866954436146
+    },
+    {
+      "case": "joint_transfer_slabsT_ic1",
+      "metric": "velocity_drift",
+      "z_score": 1.0443289889689484
+    },
+    {
+      "case": "joint_transfer_slabsT_ic1",
+      "metric": "energy_drift",
+      "z_score": -0.09849154812259668
+    },
+    {
+      "case": "joint_transfer_slabsT_ic2",
+      "metric": "velocity_drift",
+      "z_score": 0.6208212206222544
+    },
+    {
+      "case": "joint_transfer_slabsT_ic2",
+      "metric": "energy_drift",
+      "z_score": -2.8822444823755573
+    }
+  ],
+  "no_retraining": true,
+  "manuscript_modified": false,
+  "created_utc": "2026-12-04T07:51:32.551959+00:00"
+}

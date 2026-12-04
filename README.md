@@ -1,15 +1,17 @@
 # Learning stochastic transition operators for a BGK particle system
 
-Experiment and numerical-reporting code for the paper by Minseok Kim, Sungjun Son, Donghyun Lee and Yeoneung Kim, prepared for *Mathematics and Computers in Simulation*.
+Experiment and numerical-reporting code for the paper by Minseok Kim, Sungjun Son, Donghyun Lee and Yeoneung Kim, prepared for *Computer Methods in Applied Mechanics and Engineering* (CMAME). Code revision: **4 December 2026**.
 
 One fitted model takes an input particle cloud, particle count, collision rate and transition lag and generates a future cloud. The same weights are reused when a generated cloud becomes the next input. The consolidated study tests transfer across particle counts, initial-field classes and collision rates, collective fluctuations, and repeated short-lag transitions.
 
-This repository contains the **final consolidated V2 experiment** (`operator_consolidated_20261119`). Earlier development campaigns are not pooled into its reported results.
+This repository matches the **final CMAME manuscript: thirteen tables and six figures**. The main training campaign (`operator_consolidated_20261119`) is preserved. Independent physical-observable and query-cost confirmation (`utility_20261204`) reuses its final weights, with new initial fields and uncontended timings. No additional fitting was performed, and performance from earlier model families is not pooled.
 
 ## Repository layout
 
 - `experiments/consolidated/`: the original simulator, model, training, inference, evaluation and saved-kernel analysis sources; A/B/C protocol; chronological seals; checkpoint hashes; software environment; and required vendor modules.
-- `reporting/`: immutable input-level numerical reports, CPU reaggregation, all eleven table renderers and all five figure scripts, together with their expected outputs.
+- `reporting/`: immutable numerical inputs, CPU reaggregation, all thirteen table renderers and all six figure scripts, with expected outputs copied from the CMAME submission.
+- `reporting/experiments/utility_20261204/`: confirmation generation, raw-distance replay and clean CPU/GPU benchmarking interfaces, byte-identical to the submission code. The exact executed benchmark source is retained.
+- `reporting/data/utility/`: the nine-field/eighteen-query protocol, saved physical coefficients and scalar-observable samples, initial clouds and all 684 clean timing observations. The same nine fields are reused across the two query regimes.
 - `SOURCE_MANIFEST.json`: SHA-256 hashes of the published files and their local source counterparts.
 - `reproduce.py`: CPU verification and reporting commands.
 
@@ -23,9 +25,27 @@ python reproduce.py verify
 python reproduce.py report
 ```
 
-`report` reaggregates 20,403 input-level score records into 3,831 cells, regenerates eleven tables and five figures, and verifies the expected file hashes. It does not simulate new trajectories or train a model. `tables` and `figures` run those stages separately. Outputs are under `reporting/data/` and `reporting/assets/`.
+`report` reaggregates 20,403 main-campaign records into 3,831 conditions, recalculates 972 new observable/budget estimates and 126 physical-precision checks, regenerates thirteen tables and six figures, and verifies the expected file hashes. It does not simulate trajectories, use a GPU or fit a model. `tables` and `figures` run those stages separately. Outputs are under `reporting/data/` and `reporting/assets/`.
 
-The copied numerical reports retain signed finite-sample estimates, numerical-status records, original thresholds, and separate conditional and input-resampling diagnostics. Overlapping test subsets and fitted seeds are not independent initial-field samples. Creation-time author-review flags inside frozen numerical reports are historical provenance, separate from the subsequently completed author review of the paper.
+The copied reports retain signed finite-sample estimates, original thresholds and separate continuation/input resampling. Overlapping subsets, particle counts and training seeds are not additional independent initial fields. Frozen author-review fields record historical provenance; software verification does not grant scientific author approval.
+
+## Independent physical prediction and query value
+
+The same fixed operator predicts bulk-velocity and total-energy fluctuations on new clouds. At an untrained count N=1024 and collision rate 10, all three A fits satisfy the original distribution/density/energy precision criteria on the same six of nine inputs. The preselected first fit's 64-cloud GPU queries are **7.80–7.94 times faster** than the fastest tested 16-path CPU reference configuration, selected among 1, 8 and 16 workers. These are hardware-specific query comparisons and exclude data generation/fitting. The training-only break-even is about 2,400–2,500 repeated endpoint queries.
+
+Across the three fits, energy-fluctuation prediction has a mean inputwise MSE ratio **0.393** to sixteen reference paths. All field classes, training seeds, operational budgets and cases outside the accuracy criteria are retained. The nine new fields also test fifteen-call composition to time ten; its first-fit accuracy-qualified query advantage is 1.84–1.87 times. The six original cost queries remain separately reported.
+
+The confirmation protocol was fixed after screening saved continuations and before generating the new fields. The timing rerun stopped competing research jobs, counterbalanced method order, and used seven GPU/parallel-CPU repeats and three single-thread CPU repeats per input. Complete particle/physical-coefficient output, transfer and scheduling are included; loading, compilation and pool creation are warmed.
+
+Confirmation commands, from the repository root, require an extracted original numerical archive for model sources and checkpoints:
+
+```bash
+python reporting/experiments/utility_20261204/generate.py all --campaign /path/to/operator_consolidated_20261119 --output /path/to/fresh_confirmation
+python reporting/experiments/utility_20261204/score_raw.py --campaign /path/to/operator_consolidated_20261119 --raw /path/to/fresh_confirmation --output /path/to/fresh_confirmation/full-metrics.json
+python reporting/experiments/utility_20261204/benchmark.py --campaign /path/to/operator_consolidated_20261119 --output-dir /path/to/fresh_timing
+```
+
+Generation and raw-distance evaluation use CUDA; the reference uses eight CPU workers. No field-family label is supplied to the trained model. Benchmarking checks for competing workloads and refuses to replace an existing timing seal. The experiment folder's README records the complete numerical environment and interfaces. CPU reporting reaggregates saved distributional-distance diagnostics; `score_raw.py` regenerates them from raw arrays.
 
 ## Run, train and evaluate the operator
 
@@ -42,7 +62,12 @@ The scientific source files are copied byte for byte from the consolidated exper
 
 Training and inference require a CUDA-compatible PyTorch installation. Exact software and hardware used in the study are recorded in `experiments/consolidated/environment.json`; experiment dependencies are listed in `requirements-full.txt` there.
 
-**Raw training/test trajectories, fitted weights and saved score kernels are not stored in this Git repository.** The complete numerical archive is `operator_consolidated_20261119.zip` (5,777,329,480 bytes; SHA-256 `1d18ac7b043109f8579b9b89ad002bc8f7e2f15afd75aaffc8c6ffa695919697`). Repository deposit is pending. Until then, obtain the archive from the corresponding authors. No public download URL or DOI has been assigned here.
+**Raw continuation trajectories, fitted weights and pairwise distance kernels are supplied separately.** This Git repository includes the compact saved inputs needed for CPU table/figure replay, including new confirmation initial clouds and physical-observable arrays.
+
+- `operator_consolidated_20261119.zip`: 5,777,329,480 bytes; SHA-256 `1d18ac7b043109f8579b9b89ad002bc8f7e2f15afd75aaffc8c6ffa695919697`. Original training/validation/test arrays, model sources and checkpoints; unchanged.
+- `operator_utility_20261204.zip`: 1,449,186,222 bytes; SHA-256 `227c20fa0e8fd453fea56bbd65e2e8fe4fdd7dd687977a364c4be33573da4f5d`. Discovery/independent-confirmation arrays and clean submission timings. Earlier shared-load timings remain historical records and are not the article benchmarks.
+
+Permanent deposit is pending; obtain the numerical archives from the corresponding authors. No public raw-archive download URL or DOI has been invented.
 
 Extract that archive into a separate working directory, then run:
 

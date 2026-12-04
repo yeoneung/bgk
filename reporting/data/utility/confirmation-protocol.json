@@ -1,0 +1,70 @@
+{
+  "prepared_date": "2026-12-04",
+  "created_utc": "2026-12-04T07:20:54.432502+00:00",
+  "scope": "Independent confirmation after full archived-data screening; new continuous fields and new reference/model samples; no changes to trained operators.",
+  "primary_task": "Estimate conditional mean-squared bulk-velocity drift W_M = ||M_t-m0||^2, equal to reference velocity-mean variance trace under its expectation balance.",
+  "secondary_task": "Estimate conditional mean-squared total-energy drift W_E=(K_t-K0)^2. All results reported.",
+  "query_draws": [
+    16,
+    64,
+    256
+  ],
+  "primary_operational_draws": 64,
+  "evaluation_draws": 512,
+  "reference_target_draws": 16,
+  "bootstrap_replicates": 500,
+  "primary_model": "A_seed0",
+  "fit_seeds": [
+    0,
+    1,
+    2
+  ],
+  "learned_models": [
+    "A",
+    "B"
+  ],
+  "controls": [
+    "Exact zero-cost global-collision moment predictor",
+    "fixed physical moments (zero drift)",
+    "MC global collision"
+  ],
+  "families": [
+    "fourier3d",
+    "checker3d",
+    "slabsT"
+  ],
+  "fields_per_family": 3,
+  "field_role": "operator-value-confirmation-20261204",
+  "independent_continuous_fields": 9,
+  "reused_fields_across_regimes": true,
+  "regimes": [
+    {
+      "name": "composed_lambda5",
+      "N": 256,
+      "rate": 5.0,
+      "times": [
+        1.0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "calls": 15
+    },
+    {
+      "name": "joint_transfer",
+      "N": 1024,
+      "rate": 10.0,
+      "times": [
+        0.4
+      ],
+      "calls": 1
+    }
+  ],
+  "reference_workers": 8,
+  "variance_risk": "Signed unbiased squared-mean-bias estimate plus model Var(W)/R, divided by reference Var(W)/16. Bootstrap 95th percentile below one is the unchanged operational comparator. This is a new observable-specific task, not a replacement for the original three full-state/field criteria.",
+  "primary_comparison": "A_seed0 versus 16 exact reference paths; report all 9 cases per regime and pooled uncertainty using the 9 continuous input fields as clusters.",
+  "reporting": "Include all seeds, B, both regimes, both observables, all declared query draw counts and nonfinite outcomes. No selecting the best model or dropping fields. Old full-field criteria are secondary diagnostics and remain reported independently.",
+  "reference_random_namespace": "value-reference-20261204",
+  "model_random_namespace": "value-evaluation-20261204-seed{seed}; shared between A/B within seed",
+  "status": "Confirmation protocol and source fixed before new input/reference arrays exist."
+}

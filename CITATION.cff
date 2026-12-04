@@ -12,4 +12,5 @@ authors:
   - family-names: Kim
     given-names: Yeoneung
 repository-code: "https://github.com/yeoneung/bgk"
-date-released: 2026-11-22
+version: "2026.12.04"
+date-released: 2026-12-04

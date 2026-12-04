@@ -1,0 +1,425 @@
+[
+  {
+    "id": "composed_lambda5_fourier3d_ic0",
+    "regime": "composed_lambda5",
+    "family": "fourier3d",
+    "ic": 0,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_fourier3d_ic0.npz",
+    "input_sha256": "d14fafe72da7e23bafe2fb00b72294c4f21d6d6011e38dca514e5f55dadeaa12",
+    "speed": 1.760051416448327,
+    "m0": [
+      -0.007807752939697821,
+      -0.009026807696500327,
+      0.006124616471765876
+    ],
+    "K0": 1.548890494270881
+  },
+  {
+    "id": "composed_lambda5_fourier3d_ic1",
+    "regime": "composed_lambda5",
+    "family": "fourier3d",
+    "ic": 1,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_fourier3d_ic1.npz",
+    "input_sha256": "cc83126cb18fd43724c5311fa7004243c35bed5a0c6b517c04ef47ac1da5cedc",
+    "speed": 1.776565938615663,
+    "m0": [
+      -0.0052682914883916965,
+      -0.008999516808216868,
+      -0.07502912215932156
+    ],
+    "K0": 1.5780932671246757
+  },
+  {
+    "id": "composed_lambda5_fourier3d_ic2",
+    "regime": "composed_lambda5",
+    "family": "fourier3d",
+    "ic": 2,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_fourier3d_ic2.npz",
+    "input_sha256": "f0b3349d7de45bec5c7af8c3ff11a03fd78aa8956ad8cfaa867b93339ab175f6",
+    "speed": 1.846740088754312,
+    "m0": [
+      -0.018834819751646137,
+      0.06051965192091302,
+      0.03320225813149591
+    ],
+    "K0": 1.705224477706142
+  },
+  {
+    "id": "composed_lambda5_checker3d_ic0",
+    "regime": "composed_lambda5",
+    "family": "checker3d",
+    "ic": 0,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_checker3d_ic0.npz",
+    "input_sha256": "2d97eff18ad93c2c8d1886af2d0d1253a7ebd065eec86ef6d6c91113ea6c6121",
+    "speed": 2.0459188741402996,
+    "m0": [
+      -0.06119511433053049,
+      -0.03418943449287326,
+      0.025750277967745205
+    ],
+    "K0": 2.0928920197817558
+  },
+  {
+    "id": "composed_lambda5_checker3d_ic1",
+    "regime": "composed_lambda5",
+    "family": "checker3d",
+    "ic": 1,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_checker3d_ic1.npz",
+    "input_sha256": "4bbc53f9359b42d8f1b6105bc6b38e2b2665958e83a276c1643e0c36675ec33a",
+    "speed": 1.965712754872931,
+    "m0": [
+      0.08264980376679887,
+      0.07177939068969863,
+      0.0785211967727264
+    ],
+    "K0": 1.9320133173350638
+  },
+  {
+    "id": "composed_lambda5_checker3d_ic2",
+    "regime": "composed_lambda5",
+    "family": "checker3d",
+    "ic": 2,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_checker3d_ic2.npz",
+    "input_sha256": "176bd59c747f06c827561867c81f2cd7ae3c5d963f6af16a58f270ce5e9ed03f",
+    "speed": 2.301086221027338,
+    "m0": [
+      -0.08292789098413778,
+      0.13552601664196118,
+      0.0012985730395485007
+    ],
+    "K0": 2.6474988983009373
+  },
+  {
+    "id": "composed_lambda5_slabsT_ic0",
+    "regime": "composed_lambda5",
+    "family": "slabsT",
+    "ic": 0,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_slabsT_ic0.npz",
+    "input_sha256": "dadd99d962d418b25d9b4c0948b7a38883a1239e74b28a387c41fbd242b64427",
+    "speed": 1.7591995773634974,
+    "m0": [
+      -0.023898616456733635,
+      0.03616259242949127,
+      0.05850423251877146
+    ],
+    "K0": 1.5473915764979538
+  },
+  {
+    "id": "composed_lambda5_slabsT_ic1",
+    "regime": "composed_lambda5",
+    "family": "slabsT",
+    "ic": 1,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_slabsT_ic1.npz",
+    "input_sha256": "f826267fbdb0dcb17c01cd3a1a9a742f4971b251179aa9e0688476a7777ebea4",
+    "speed": 1.860150305384846,
+    "m0": [
+      0.011021361089660786,
+      0.033014397914485016,
+      0.08129978991405551
+    ],
+    "K0": 1.730079579311668
+  },
+  {
+    "id": "composed_lambda5_slabsT_ic2",
+    "regime": "composed_lambda5",
+    "family": "slabsT",
+    "ic": 2,
+    "N": 256,
+    "rate": 5.0,
+    "times": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "time": 10.0,
+    "calls": 15,
+    "input_file": "inputs/composed_lambda5_slabsT_ic2.npz",
+    "input_sha256": "9f49f48c51c0a7afb9fdca8661538a3eb01da3971a7d2043236eef0b446e6f9b",
+    "speed": 1.7981763291235726,
+    "m0": [
+      -0.007347315719016478,
+      -0.07742723933370144,
+      0.042179835352726514
+    ],
+    "K0": 1.6167190553101634
+  },
+  {
+    "id": "joint_transfer_fourier3d_ic0",
+    "regime": "joint_transfer",
+    "family": "fourier3d",
+    "ic": 0,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_fourier3d_ic0.npz",
+    "input_sha256": "eadf8eb848da669bdcde32e743f364ccb4f694a047de2676e21b56e9cc08017b",
+    "speed": 1.7605023661402388,
+    "m0": [
+      -0.05541911972119351,
+      -0.01084776445100033,
+      -0.06101509032782815
+    ],
+    "K0": 1.5496842905926898
+  },
+  {
+    "id": "joint_transfer_fourier3d_ic1",
+    "regime": "joint_transfer",
+    "family": "fourier3d",
+    "ic": 1,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_fourier3d_ic1.npz",
+    "input_sha256": "4ee9aef01b9194fbc5f7b608bfd5e432f3a9463f5dd43f89e872e55a61aaba50",
+    "speed": 1.8626884190656339,
+    "m0": [
+      -0.04316248599820938,
+      -0.012732095017383926,
+      0.031227627723410478
+    ],
+    "K0": 1.7348040732606154
+  },
+  {
+    "id": "joint_transfer_fourier3d_ic2",
+    "regime": "joint_transfer",
+    "family": "fourier3d",
+    "ic": 2,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_fourier3d_ic2.npz",
+    "input_sha256": "d1e812ec899467a68ad492cd59f4744798b70345c32ae2e71c90e886892517ac",
+    "speed": 1.8397888628439458,
+    "m0": [
+      -0.04000979506383828,
+      0.010179855802562088,
+      0.06338571692123196
+    ],
+    "K0": 1.6924115299223095
+  },
+  {
+    "id": "joint_transfer_checker3d_ic0",
+    "regime": "joint_transfer",
+    "family": "checker3d",
+    "ic": 0,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_checker3d_ic0.npz",
+    "input_sha256": "a66d852b8fe6f688850d20e415436cfaacfe27f1ee9c2954a47e377e1b95c72d",
+    "speed": 1.9971315765461477,
+    "m0": [
+      0.02442772005048255,
+      -0.022001294950314332,
+      -0.031210463614084638
+    ],
+    "K0": 1.9942672670188508
+  },
+  {
+    "id": "joint_transfer_checker3d_ic1",
+    "regime": "joint_transfer",
+    "family": "checker3d",
+    "ic": 1,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_checker3d_ic1.npz",
+    "input_sha256": "a5f573a07ac838adea3a6dd954f4e65c2ae61ac34797f8036d5e429439f3f832",
+    "speed": 2.0025564412123105,
+    "m0": [
+      -0.07280341689875058,
+      0.01721156026337667,
+      0.030593697921631247
+    ],
+    "K0": 2.0051161501204566
+  },
+  {
+    "id": "joint_transfer_checker3d_ic2",
+    "regime": "joint_transfer",
+    "family": "checker3d",
+    "ic": 2,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_checker3d_ic2.npz",
+    "input_sha256": "49937a94e78813683c5a13ab1ecf761d4b4fa5e248a249d7c71fc2a08ab2da6f",
+    "speed": 2.3431121167790994,
+    "m0": [
+      0.0060869356752846215,
+      -0.05107029411919939,
+      0.04397196219565558
+    ],
+    "K0": 2.7450871958985164
+  },
+  {
+    "id": "joint_transfer_slabsT_ic0",
+    "regime": "joint_transfer",
+    "family": "slabsT",
+    "ic": 0,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_slabsT_ic0.npz",
+    "input_sha256": "224a60655ff94746212f01d58e6da28f7f33b56780d51e1d8e9a72e32c595aea",
+    "speed": 1.7351537102757386,
+    "m0": [
+      -0.008092885721147525,
+      -0.052584997279950585,
+      -0.001285807272040529
+    ],
+    "K0": 1.505379199141831
+  },
+  {
+    "id": "joint_transfer_slabsT_ic1",
+    "regime": "joint_transfer",
+    "family": "slabsT",
+    "ic": 1,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_slabsT_ic1.npz",
+    "input_sha256": "a50f51e814ff1012bbd7a5fb7f1646b71b0f6755f22442e6292c017fbd2ce51a",
+    "speed": 1.7100006172560953,
+    "m0": [
+      0.009712000356842054,
+      -0.016859364567835655,
+      0.01754115295730685
+    ],
+    "K0": 1.4620510555081134
+  },
+  {
+    "id": "joint_transfer_slabsT_ic2",
+    "regime": "joint_transfer",
+    "family": "slabsT",
+    "ic": 2,
+    "N": 1024,
+    "rate": 10.0,
+    "times": [
+      0.4
+    ],
+    "time": 0.4,
+    "calls": 1,
+    "input_file": "inputs/joint_transfer_slabsT_ic2.npz",
+    "input_sha256": "e96b624c304cbf351faf51187d5405c2cee67bf87cee41f599399843a6bfd57c",
+    "speed": 1.7334854782903384,
+    "m0": [
+      0.004476818522547887,
+      0.04211682122172533,
+      0.026024465103830607
+    ],
+    "K0": 1.5024859517217417
+  }
+]

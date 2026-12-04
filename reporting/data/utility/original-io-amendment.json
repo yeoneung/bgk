@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-04T07:30:28.443294+00:00",
+  "reason": "Windows Dropbox sharing lock caused only the progress-JSON atomic rename to fail. All 144 independently seeded reference blocks finished and were retained. No numerical, sampling, analysis or protocol changes. Resume merges the existing blocks.",
+  "original_script_sha256": "c9e0536908cde6ae658e0f2641a6dacc1deaca625c84cd0a373936d66a5077c9",
+  "amended_script_sha256": "622949cf3e9ab7194848fc1c62098bedd660a02947c60e1a23f93e685f5ec7c5",
+  "changed_code": "Retry progress/output JSON os.replace on PermissionError, for up to 120 attempts at 0.25 seconds.",
+  "completed_reference_blocks_before_resume": 144,
+  "completed_model_banks_before_resume": 108,
+  "statistical_results_viewed": false
+}

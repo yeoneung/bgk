@@ -10,6 +10,8 @@ venv/
 *.pt
 *.pth
 *.npz
+!reporting/data/utility/arrays/*.npz
+!reporting/data/utility/inputs/*.npz
 *.zip
 /experiments/consolidated/data/train/
 /experiments/consolidated/data/validation/

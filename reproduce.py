@@ -25,6 +25,19 @@ def verify():
 def run(script):
     subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'reporting/scripts' / script)],
                    cwd=ROOT / 'reporting', check=True)
+    # Keep archival newline bytes when replaying a Windows-generated report on
+    # another OS. A candidate is accepted only if its full published hash matches.
+    manifest = json.loads((ROOT / 'SOURCE_MANIFEST.json').read_text(encoding='utf-8'))
+    for name, ending in manifest.get('generated_text_line_endings', {}).items():
+        path = ROOT / name
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() == manifest['files'][name]:
+            continue
+        candidate = data.replace(b'\r\n', b'\n')
+        if ending == 'CRLF':
+            candidate = candidate.replace(b'\n', b'\r\n')
+        if hashlib.sha256(candidate).hexdigest() == manifest['files'][name]:
+            path.write_bytes(candidate)
 
 
 def main():
@@ -34,10 +47,13 @@ def main():
     verify()
     if args.command in ['tables', 'figures', 'report']:
         run('analyze_results.py')
+        run('analyze_utility.py')
     if args.command in ['tables', 'report']:
         run('render_tables.py')
+        run('render_utility_tables.py')
     if args.command in ['figures', 'report']:
         run('make_figures.py')
+        run('make_utility_figure.py')
     if args.command != 'verify':
         verify()
 

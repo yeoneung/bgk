@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "3fd30f511d4a9aca22aa92e55ca4c5dba3387e7c6680fff20de86d25f6528007",
+  "script_sha256": "c9e0536908cde6ae658e0f2641a6dacc1deaca625c84cd0a373936d66a5077c9",
+  "research_source_hashes": {
+    "common.py": "2e4ee27271517e9f46dd1340d239a13b7e9fa15f315246a74bdc3ae99c3eec71",
+    "legacy_model.py": "53a1bae60b449f55131d09e91174739123951d5169dda380a8200aea725592c4",
+    "model.py": "462d0a3e1e36aeec0916666d76e832ebaa9bbd8a90dc63005e3140f7346729ba",
+    "reference.py": "21c18dc83b94eee6b1c6bc9128aea914c8d8a7c54f6cb705b4ff80ac209579d7",
+    "metrics.py": "692b34bade4b5444a845291fdaa0b17d904b6eaf8c4d3e2b486a5949d966008b",
+    "sampling.py": "1470eaad2713829e38ae39dec726a751157db2fda9ec1f9a4d8a6a2755dfa928",
+    "test.py": "ffa2316cd1fc45d16d639a6d95d61d9b0daf907aef599b055f8e069c6e7361b4",
+    "test/rows.json": "f19dbc22584608f7be81822e8a9360aa011ff2f9f4801bcf74d642faa4797a06",
+    "protocol_consolidated.json": "5216f4f59416320dc484f17d66b4ac7a6d28c305eaf56c3b48b1bee1e675c284",
+    "pre-test-freeze.json": "5c8bc95d6431a224a84f463378c6ebb6df0400eb5beade1bf1860bd9ae4f6baa"
+  },
+  "new_inputs_existed": false,
+  "new_reference_arrays_existed": false
+}

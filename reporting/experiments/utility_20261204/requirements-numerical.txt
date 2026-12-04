@@ -1,0 +1,6 @@
+# Exact versions recorded for the numerical confirmation and clean benchmark.
+# CUDA-enabled Torch is required for sampling and raw distance regeneration.
+numpy==2.5.2
+numba==0.68.1
+torch==2.11.0+cu128
+psutil==7.2.2

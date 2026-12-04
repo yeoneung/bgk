@@ -6,4 +6,4 @@
 | 512 | 0.0192 | $5.68\times10^{-3}$ | 0.774 |
 | 1024 | 0.0106 | $2.72\times10^{-3}$ | 0.424 |
 
-Table: \label{tab:floor} Reference-only velocity-cloud moment floor from Proposition 2. Medians cover individual endpoint input queries, with each reference set used once. The denominator is the input squared centered velocity radius. These values are not feature-law allowances.
+Table: \label{tab:floor} Reference-only velocity-cloud moment floor from Proposition 2. Medians cover individual endpoint input queries, with each reference set used once. The denominator is the input squared centered velocity radius. The floor is a distance between velocity-cloud distributions.

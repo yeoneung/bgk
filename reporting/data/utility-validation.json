@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "result_sha256": "8c3f83116273aeb1c5a9b0edb1afab5735e52ab6fe124aef0cf5223428ceb6c7",
+  "source_files_hashed": 47,
+  "observable_checks": 972,
+  "physical_precision_checks": 126,
+  "maximum_original_statistic_difference": 0.0,
+  "old_classifications_preserved": true,
+  "no_retraining": true,
+  "isolated_timing_complete": true,
+  "benchmark_observations": 684
+}

@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-12-04T09:44:44.004441+00:00",
+  "cases": [
+    "composed_lambda5_fourier3d_ic0",
+    "composed_lambda5_fourier3d_ic1",
+    "composed_lambda5_fourier3d_ic2",
+    "composed_lambda5_checker3d_ic0",
+    "composed_lambda5_checker3d_ic1",
+    "composed_lambda5_checker3d_ic2",
+    "composed_lambda5_slabsT_ic0",
+    "composed_lambda5_slabsT_ic1",
+    "composed_lambda5_slabsT_ic2",
+    "joint_transfer_fourier3d_ic0",
+    "joint_transfer_fourier3d_ic1",
+    "joint_transfer_fourier3d_ic2",
+    "joint_transfer_checker3d_ic0",
+    "joint_transfer_checker3d_ic1",
+    "joint_transfer_checker3d_ic2",
+    "joint_transfer_slabsT_ic0",
+    "joint_transfer_slabsT_ic1",
+    "joint_transfer_slabsT_ic2"
+  ],
+  "primary_model": "A_seed0",
+  "reference_draws": 16,
+  "reference_workers": [
+    1,
+    8,
+    16
+  ],
+  "CPU1_repetitions": [
+    0,
+    3,
+    6
+  ],
+  "parallel_and_GPU_repetitions": 7,
+  "GPU_draws": [
+    16,
+    64,
+    256
+  ],
+  "primary_GPU_draws": 64,
+  "method_order": "Pseudorandom permutation within each case/repetition, seed fixed by case and repeat",
+  "load_JIT_pool_creation_excluded": true,
+  "output_included": "Particle clouds, host/device transfers and all physical coefficients; warm CPU pools include input IPC and scheduling.",
+  "same_reference_random_tapes_across_worker_counts": true,
+  "selection": "All 18 confirmation cases; no accuracy-based timing selection; fastest measured reference worker count reported per case.",
+  "max_wall_seconds": 1200,
+  "checkpoint_sha256": "36e308ae2f894bee7046ac4aac20591b155911798b02e42955853296ca030f73",
+  "benchmark_source_sha256": "01e4a7d85cd9bfc9afe7dc26e3bff7ea6c7783a4293a10a6dc6786d443814931",
+  "idle_window": [
+    {
+      "utc": "2026-12-04T09:44:36.200648+00:00",
+      "competitors": [],
+      "hardware": {
+        "GPU_utilization_percent": 1.0,
+        "GPU_memory_MiB": 1511.0,
+        "GPU_power_W": 17.44,
+        "GPU_temperature_C": 40.0,
+        "CPU_utilization_percent": 13.1
+      }
+    },
+    {
+      "utc": "2026-12-04T09:44:40.156507+00:00",
+      "competitors": [],
+      "hardware": {
+        "GPU_utilization_percent": 1.0,
+        "GPU_memory_MiB": 1512.0,
+        "GPU_power_W": 17.42,
+        "GPU_temperature_C": 40.0,
+        "CPU_utilization_percent": 18.3
+      }
+    },
+    {
+      "utc": "2026-12-04T09:44:43.984419+00:00",
+      "competitors": [],
+      "hardware": {
+        "GPU_utilization_percent": 1.0,
+        "GPU_memory_MiB": 1514.0,
+        "GPU_power_W": 17.53,
+        "GPU_temperature_C": 40.0,
+        "CPU_utilization_percent": 10.3
+      }
+    }
+  ]
+}

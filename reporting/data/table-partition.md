@@ -4,4 +4,4 @@
 | 3D checkerboard | [-0.0600, 0.0660] | [-0.0393, 0.0797] |
 | Temperature slabs | [-0.00822, 0.0598] | [-0.0180, 0.0698] |
 
-Table: \label{tab:partition} Rate-five feature-law point ratios at time ten. Ranges cover all three fitted A models and each cell averages the same three inputs. The two partitions were specified before the final composition data existed.
+Table: \label{tab:partition} Normalized energy distances at rate five and time ten. Ranges cover the three trained A models; each condition averages the same three inputs under both prescribed partitions.

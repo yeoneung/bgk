@@ -1,0 +1,2 @@
+# Preserve byte identities of the frozen source/report manifests on checkout.
+* -text

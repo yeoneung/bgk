@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-04T07:46:11.420230+00:00",
+  "operational_deviation": "The 30-minute wall cap and the literal total reference-path cap were exceeded only for auditing/postprocessing and cost measurement. No scientific validation paths beyond the fixed 9,216 were generated.",
+  "evaluation_reference_paths": 9216,
+  "timing_only_full_reference_paths": 704,
+  "tiny_time_warmup_paths": 52,
+  "scientific_evaluation_seeds_cases_criteria_unchanged": true,
+  "reason": "Additional interleaved eight-worker reference vs GPU64 timing after discovering competing user workloads. The shared-workstation status is retained explicitly; no uncontended timing claim.",
+  "new_training_updates": 0,
+  "new_scientific_validation_data_after_initial_bank": 0,
+  "author_review_completed": false
+}
