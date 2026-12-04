@@ -3,8 +3,8 @@
   "campaign": "operator_consolidated_20261119",
   "confirmation": "utility_20261204",
   "journal": "Computer Methods in Applied Mechanics and Engineering",
-  "manuscript_sha256": "f8a7328610969817ce76051134ebe189d570c4bfc4a6498add4b8d1de4c26018",
-  "manuscript_PDF_sha256": "8ddbd2e83b945241fc9473c918583b74a9eee8226db161eb4016202daa8b3a31",
+  "manuscript_sha256": "457d0549f91e181b27ddad8e834f6a9bb2cb24964a65baf8fff374445a2a66a1",
+  "manuscript_PDF_sha256": "6b11ce0b6697f6238cbc2b87cb1355f84c52e0b813baaaeaa31a94dc77d30306",
   "scope": "Final CMAME experiment/confirmation sources and CPU reporting inputs; raw continuations and fitted checkpoints supplied separately.",
   "files": {
     ".gitattributes": "e6d4599ced4259311112500d2b078e48f87098c09435a60ebf4f6f1a232fa897",
@@ -99,7 +99,7 @@
     "experiments/consolidated/vendor/boltzmann_approx/utils/device.py": "bbeaf2eb455396b92729a42dee22e1981d261c6c5667841f8f597bf708154b86",
     "experiments/consolidated/vendor/boltzmann_approx/utils/random.py": "ae5af1fbae8a7fde198517cedb17b06abad9c19ac8d34c86f43ee1ccc3c3b64c",
     "experiments/consolidated/wait_then_final.py": "da5a6b9741ed53c6b02d6419f66e5f5bb493897b9af78d2c797f149d3de39500",
-    "README.md": "211b5c77bf3d7d523d49f42539b1a217be7d9a933ca937320e71cd0d5444c808",
+    "README.md": "e8a5c03e822b11e934834edd654514f263125b04423080cf71854b605e93ae24",
     "reporting/assets/fig01_operator.pdf": "4fd7ce519b466e8f2d3228b2c6b54f6a34814d1d8126c7949f238447cd7be864",
     "reporting/assets/fig01_operator.png": "40cfa43221cf5f006c9146e892daa5bf8ae553909ac2356dd0d33eac9eb1d312",
     "reporting/assets/fig02_fields.pdf": "917a8390c7ddc6c461747d2ff47319a4d249d2a3b59c381f1ed4b97816f69bd8",
@@ -154,11 +154,11 @@
     "reporting/data/table-design.md": "4512099c4ef145b95e73a353d70a72ee7d7afcec0b4ed17bfcc2542540fb9189",
     "reporting/data/table-expanded.md": "e90a5ac58a468da032aeb33d30f9126b33d0e132c170cfe05370cdbbb2ded70b",
     "reporting/data/table-floor.md": "4ef9a97cf2677c8bc8ace7029a7dd7a23b5665a185e3c339c571d8cf03de47ae",
-    "reporting/data/table-observable-risk.md": "a60794c94293a92e641d3e22b9dec129ef903ce7b48b2aa381ec37c75292eacd",
+    "reporting/data/table-observable-risk.md": "d8365db2e70f70523a0ac53d6a66c9a597360dac9ac281e673b962de9fe793ec",
     "reporting/data/table-partition.md": "88548531950ea24ed294d5107d3a5a27f55e36764db40ef439ca514a6cdae32b",
     "reporting/data/table-scaling.md": "88a120cb907470fb0c396be13fcf4f0e99ac98659c4bf477b735ee71a858b79d",
     "reporting/data/table-transfer.md": "354f00818bcd5c08556e37c3c22e61e82b5bd2b9e228366f9d45d586e0b6fe8d",
-    "reporting/data/table-utility-cost.md": "4c9984e6b2a3d84bb70bf44181d517efdb570db65d4d7c7922feb24a03c03991",
+    "reporting/data/table-utility-cost.md": "d96d3b3738d1a5fcd487a7eed221402b647a6ee48a69537d96325d75a1373b3f",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic0.npz": "8733ab318df3b5ed1ed16072dee11cd6c23df03a8e305d9c953d904f2bfc16a4",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic1.npz": "5aaef87933828df73e83d219c5ca40800c513ad7c8f64157a4419988f7f28975",
     "reporting/data/utility/arrays/composed_lambda5_checker3d_ic2.npz": "bf7f4accdd7a4e160bde77d6345fa3d7fe37d6c5d1dead05b29ab7b58d5b187a",
@@ -228,7 +228,7 @@
     "reporting/scripts/make_figures.py": "879da1394f11383722b61972e6e556e6f99d53ab119980194109090ac18c3d19",
     "reporting/scripts/make_utility_figure.py": "3b4c116bd048a5a0bf9301423ceca34dd80f42bc5841ca2b4a29e29b8353dc2d",
     "reporting/scripts/render_tables.py": "1861487798846d357a9733023eb60d2fcf4d20fbb838fe5af662df8c5910bc42",
-    "reporting/scripts/render_utility_tables.py": "c035257d4023c5a4f074263f821c7303b277584729a574f2601afd3f6ac098f1",
+    "reporting/scripts/render_utility_tables.py": "8990f36600426518dd482c7626dfa7c2b4755e3791c1b55d509a8b213aa90e4b",
     "reporting/scripts/utility_math.py": "de0cbd2146d0c8e52f155cc5d02555eb3a1dcbb74b044a2b35914533078a3f7a",
     "reproduce.py": "31b21cd31dccf1c9fa6725e76a83ec5894aaf0d7a8442cfeeec54c6c9d1858e6"
   },
@@ -848,11 +848,11 @@
     },
     "reporting/data/table-observable-risk.md": {
       "source": "CMAME_SUBMISSION/data/table-observable-risk.md",
-      "sha256": "a60794c94293a92e641d3e22b9dec129ef903ce7b48b2aa381ec37c75292eacd"
+      "sha256": "d8365db2e70f70523a0ac53d6a66c9a597360dac9ac281e673b962de9fe793ec"
     },
     "reporting/data/table-utility-cost.md": {
       "source": "CMAME_SUBMISSION/data/table-utility-cost.md",
-      "sha256": "4c9984e6b2a3d84bb70bf44181d517efdb570db65d4d7c7922feb24a03c03991"
+      "sha256": "d96d3b3738d1a5fcd487a7eed221402b647a6ee48a69537d96325d75a1373b3f"
     },
     "reporting/data/utility-accuracy-cost.csv": {
       "source": "CMAME_SUBMISSION/data/utility-accuracy-cost.csv",
@@ -1135,7 +1135,7 @@
     },
     {
       "source": "CMAME_SUBMISSION/scripts/utility_article.py",
-      "source_sha256": "f2ecb6de289eb3c15e52d079ae010f8f0932f25db53cfaf226850364e5ee0408",
+      "source_sha256": "f7d0fe6dd2d082be33d36cfab09e3584a94422680b1ffd512b2eb7ffe8298c36",
       "change": "AST extraction retains both table calculations and captions; imports the numerical-only table helper; article prose omitted."
     }
   ]
