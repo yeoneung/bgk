@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "finite_queries_recomputed": 2587,
+  "classifications_unchanged": 10348,
+  "max_field_absolute_difference": 9.313225746154785e-10,
+  "energy_scale": [
+    {
+      "model": "A",
+      "N": 256,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.24391258756768636,
+      "pooled_energy_ratio": 0.6412669635443854
+    },
+    {
+      "model": "A",
+      "N": 1024,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.2815982052929813,
+      "pooled_energy_ratio": 2.3081519903510093
+    },
+    {
+      "model": "A",
+      "N": 2048,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.28425435480830075,
+      "pooled_energy_ratio": 4.224030520537917
+    },
+    {
+      "model": "D20",
+      "N": 256,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.16477752960651632,
+      "pooled_energy_ratio": 0.29266205298242093
+    },
+    {
+      "model": "D20",
+      "N": 1024,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.16378408646116435,
+      "pooled_energy_ratio": 0.7808148126446984
+    },
+    {
+      "model": "D20",
+      "N": 2048,
+      "queries": 324,
+      "relative_energy_structure_RMS": 0.16129982037280005,
+      "pooled_energy_ratio": 1.3601304430871917
+    }
+  ]
+}

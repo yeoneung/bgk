@@ -12,6 +12,7 @@ venv/
 *.npz
 !reporting/data/utility/arrays/*.npz
 !reporting/data/utility/inputs/*.npz
+!reporting/data/extension/figure-energy-input.npz
 *.zip
 /experiments/consolidated/data/train/
 /experiments/consolidated/data/validation/

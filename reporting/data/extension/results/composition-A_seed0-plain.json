@@ -1,0 +1,6190 @@
+{
+  "created_utc": "2026-12-04T12:34:08.966904+00:00",
+  "checkpoint_sha256": "36e308ae2f894bee7046ac4aac20591b155911798b02e42955853296ca030f73",
+  "protocol_sha256": "4912e68a0bb312d5e3a5a1aa64a418f66f98bf44b24feddb2862665f8b237a52",
+  "seconds": 23.72745619993657,
+  "rows": [
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.762760093921015e-05,
+          "allowance": 0.00022332124658716547,
+          "ratio": -0.16849091393784404,
+          "variance_ratio": 0.8392774245817147,
+          "model_variance": 0.0029988556910408685,
+          "reference_variance": 0.0035731399453946475
+        },
+        "momentum": {
+          "error": -7.516545140607833e-06,
+          "allowance": 7.811859401893285e-05,
+          "ratio": -0.09621966748129288,
+          "variance_ratio": 0.9541385392010737,
+          "model_variance": 0.0011925753789066612,
+          "reference_variance": 0.0012498975043029256
+        },
+        "energy": {
+          "error": 5.977973651341803e-07,
+          "allowance": 0.00010942882557193667,
+          "ratio": 0.005462887516244048,
+          "variance_ratio": 0.9071232859944137,
+          "model_variance": 0.0015882469733651955,
+          "reference_variance": 0.0017508612091509867
+        },
+        "law": {
+          "error": -2.9497996050148467e-05,
+          "allowance": 0.012121048290615381,
+          "ratio": -0.002433617566971253
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.04481575426607188,
+          "average_cross_covariance_trace": 0.024535730008785624
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0399779682636218,
+          "average_cross_covariance_trace": 0.018272879224458746
+        }
+      },
+      "key": "N256_checker3d_ic0_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -8.232040259409418e-06,
+          "allowance": 0.00024166756757227123,
+          "ratio": -0.034063487881747345,
+          "variance_ratio": 0.8872523972644857,
+          "model_variance": 0.003430722058713196,
+          "reference_variance": 0.0038666810811563397
+        },
+        "momentum": {
+          "error": 9.464628382746556e-06,
+          "allowance": 9.424992054979362e-05,
+          "ratio": 0.10042054494620241,
+          "variance_ratio": 0.9154239496982197,
+          "model_variance": 0.0013804581524549677,
+          "reference_variance": 0.0015079987287966979
+        },
+        "energy": {
+          "error": -2.2958705944544445e-05,
+          "allowance": 0.00013203940522112448,
+          "ratio": -0.1738776837573286,
+          "variance_ratio": 0.7966261938526625,
+          "model_variance": 0.0016829767811179803,
+          "reference_variance": 0.0021126304835379917
+        },
+        "law": {
+          "error": -0.0008554097555649731,
+          "allowance": 0.014688721987512494,
+          "ratio": -0.05823581903804792
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.08670192361161835,
+          "average_cross_covariance_trace": 0.060074823257925423
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.0837187712296003,
+          "average_cross_covariance_trace": 0.056569398522694735
+        }
+      },
+      "key": "N256_checker3d_ic0_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -5.33460874045938e-06,
+          "allowance": 0.00024318198306095146,
+          "ratio": -0.021936693966025874,
+          "variance_ratio": 0.9689068234343926,
+          "model_variance": 0.003769930923585004,
+          "reference_variance": 0.0038909117289752234
+        },
+        "momentum": {
+          "error": 5.1154762274682955e-06,
+          "allowance": 0.00010953027090874765,
+          "ratio": 0.04670376677631085,
+          "variance_ratio": 0.9122143591027024,
+          "model_variance": 0.001598641374069898,
+          "reference_variance": 0.0017524843345399625
+        },
+        "energy": {
+          "error": 2.0681856187457894e-05,
+          "allowance": 0.0001385512752960322,
+          "ratio": 0.1492722181247954,
+          "variance_ratio": 0.8504110133895342,
+          "model_variance": 0.0018852084868945772,
+          "reference_variance": 0.002216820404736515
+        },
+        "law": {
+          "error": -0.0006697894420397144,
+          "allowance": 0.017829972506720377,
+          "ratio": -0.037565365946989594
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1709025053113813,
+          "average_cross_covariance_trace": 0.14324446422719891
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1926303114907696,
+          "average_cross_covariance_trace": 0.16447205636299822
+        }
+      },
+      "key": "N256_checker3d_ic0_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.381629178523338e-05,
+          "allowance": 0.00024381181358153363,
+          "ratio": -0.17971357146966416,
+          "variance_ratio": 0.9813972333204062,
+          "model_variance": 0.0038284198287959637,
+          "reference_variance": 0.003900989017304538
+        },
+        "momentum": {
+          "error": 2.096214559842443e-05,
+          "allowance": 0.00012954052054209815,
+          "ratio": 0.16181921695777146,
+          "variance_ratio": 0.9692790291726133,
+          "model_variance": 0.002008974559832958,
+          "reference_variance": 0.0020726483286735704
+        },
+        "energy": {
+          "error": 4.315495056045288e-05,
+          "allowance": 0.00013459763768938448,
+          "ratio": 0.32062190170115035,
+          "variance_ratio": 1.2137487490917436,
+          "model_variance": 0.0026138834300191063,
+          "reference_variance": 0.0021535622030301516
+        },
+        "law": {
+          "error": 0.0010162925696522163,
+          "allowance": 0.02069531679324077,
+          "ratio": 0.0491073695467249
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.33018033192526,
+          "average_cross_covariance_trace": 0.3021122165112817
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.32375653711830954,
+          "average_cross_covariance_trace": 0.29754100255365107
+        }
+      },
+      "key": "N256_checker3d_ic0_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 5.176447152801812e-07,
+          "allowance": 0.0004253861636984172,
+          "ratio": 0.0012168818815817709,
+          "variance_ratio": 0.5844836909295773,
+          "model_variance": 0.0039781004004611886,
+          "reference_variance": 0.0068061786191746755
+        },
+        "momentum": {
+          "error": 8.263176771222726e-06,
+          "allowance": 0.00026385657040174507,
+          "ratio": 0.03131692630826401,
+          "variance_ratio": 0.5862349683970756,
+          "model_variance": 0.0024749111713732444,
+          "reference_variance": 0.004221705126427921
+        },
+        "energy": {
+          "error": -6.177594452514981e-05,
+          "allowance": 0.00029898649342187107,
+          "ratio": -0.20661784356253082,
+          "variance_ratio": 0.7021727922264394,
+          "model_variance": 0.0033590428947844345,
+          "reference_variance": 0.004783783894749937
+        },
+        "law": {
+          "error": -0.00023478394405085368,
+          "allowance": 0.027880859156562323,
+          "ratio": -0.008420972349971237
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5545626555211002,
+          "average_cross_covariance_trace": 0.5280252042605436
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.6234959854664672,
+          "average_cross_covariance_trace": 0.597670079521819
+        }
+      },
+      "key": "N256_checker3d_ic0_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.935654378604608e-05,
+          "allowance": 0.00045373858834973457,
+          "ratio": -0.10877748786048329,
+          "variance_ratio": 0.5439294015849214,
+          "model_variance": 0.00394882814139293,
+          "reference_variance": 0.007259817413595753
+        },
+        "momentum": {
+          "error": -1.1870007066454226e-06,
+          "allowance": 0.0003448896420078751,
+          "ratio": -0.0034416826777834025,
+          "variance_ratio": 0.7129857564486779,
+          "model_variance": 0.003934422436772777,
+          "reference_variance": 0.005518234272126002
+        },
+        "energy": {
+          "error": 1.6874703041221242e-05,
+          "allowance": 0.0003305066531644297,
+          "ratio": 0.05105707518942423,
+          "variance_ratio": 1.3365277888930007,
+          "model_variance": 0.007067701221892498,
+          "reference_variance": 0.005288106450630875
+        },
+        "law": {
+          "error": 0.003314267200356269,
+          "allowance": 0.03549154338067558,
+          "ratio": 0.09338188437758442
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.0950336973575352,
+          "average_cross_covariance_trace": 1.0691731514589218
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.1737066101819869,
+          "average_cross_covariance_trace": 1.1506691219877392
+        }
+      },
+      "key": "N256_checker3d_ic0_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.277594597220276e-05,
+          "allowance": 0.0004646588218860769,
+          "ratio": 0.07053765995265798,
+          "variance_ratio": 0.5557880409174386,
+          "model_variance": 0.004132029060977083,
+          "reference_variance": 0.00743454115017723
+        },
+        "momentum": {
+          "error": 0.0007942746669273157,
+          "allowance": 0.000493186138862076,
+          "ratio": 1.6104967361003668,
+          "variance_ratio": 2.021813803137386,
+          "model_variance": 0.015954088689078025,
+          "reference_variance": 0.007890978221793216
+        },
+        "energy": {
+          "error": 0.009071465944367467,
+          "allowance": 0.00043846308002852243,
+          "ratio": 20.68923555382898,
+          "variance_ratio": 10.857043597147943,
+          "model_variance": 0.07616660440975097,
+          "reference_variance": 0.007015409280456359
+        },
+        "law": {
+          "error": 0.03282946691360994,
+          "allowance": 0.04633233525964405,
+          "ratio": 0.7085649089266767
+        },
+        "model_moments": {
+          "mean_variance_trace": 5.804896667816536,
+          "average_cross_covariance_trace": 5.778685405495456
+        },
+        "reference_moments": {
+          "mean_variance_trace": 2.3258185109943157,
+          "average_cross_covariance_trace": 2.3103745208411053
+        }
+      },
+      "key": "N256_checker3d_ic0_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": false,
+      "scores": null,
+      "key": "N256_checker3d_ic0_rate20/j3",
+      "calls": 47,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.2755365263033585e-05,
+          "allowance": 0.0002728472974960197,
+          "ratio": -0.12005017298553754,
+          "variance_ratio": 0.8557226316296448,
+          "model_variance": 0.003735705719141289,
+          "reference_variance": 0.004365556759936315
+        },
+        "momentum": {
+          "error": -4.088822999593204e-06,
+          "allowance": 0.0001376192985156919,
+          "ratio": -0.029711116418217904,
+          "variance_ratio": 0.7434064380244574,
+          "model_variance": 0.0016369131602076,
+          "reference_variance": 0.00220190877625107
+        },
+        "energy": {
+          "error": 2.755702503370702e-05,
+          "allowance": 0.00016188834130400237,
+          "ratio": 0.17022241880877018,
+          "variance_ratio": 0.8456333766411928,
+          "model_variance": 0.0021903709551319263,
+          "reference_variance": 0.002590213460864038
+        },
+        "law": {
+          "error": -0.0009813826834545736,
+          "allowance": 0.01797162048019888,
+          "ratio": -0.05460735633360722
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.18580476625640707,
+          "average_cross_covariance_trace": 0.1579172702596553
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.17170322009704847,
+          "average_cross_covariance_trace": 0.1436665895919226
+        }
+      },
+      "key": "N256_checker3d_ic0_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -5.300750530994299e-05,
+          "allowance": 0.00030343506455601246,
+          "ratio": -0.17469142990281566,
+          "variance_ratio": 0.7706391046149272,
+          "model_variance": 0.0037414228233314892,
+          "reference_variance": 0.004854961032896199
+        },
+        "momentum": {
+          "error": -1.7158033850413602e-05,
+          "allowance": 0.0001633935877249875,
+          "ratio": -0.10501044801888301,
+          "variance_ratio": 0.8048058745347125,
+          "model_variance": 0.0021040019081979655,
+          "reference_variance": 0.0026142974035998
+        },
+        "energy": {
+          "error": -2.3304524345548947e-08,
+          "allowance": 0.00018607239042484625,
+          "ratio": -0.0001252443970453614,
+          "variance_ratio": 0.9296816830001869,
+          "model_variance": 0.002767809489440623,
+          "reference_variance": 0.00297715824679754
+        },
+        "law": {
+          "error": -0.0020861732915626596,
+          "allowance": 0.022130624030039896,
+          "ratio": -0.09426635637255
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.37599389829813046,
+          "average_cross_covariance_trace": 0.34769396036108696
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3480326719017763,
+          "average_cross_covariance_trace": 0.3211770071981494
+        }
+      },
+      "key": "N256_checker3d_ic0_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.5162626418141738e-05,
+          "allowance": 0.0003479057767449401,
+          "ratio": 0.04358256583148921,
+          "variance_ratio": 0.6430163959695723,
+          "model_variance": 0.003579345899192416,
+          "reference_variance": 0.0055664924279190415
+        },
+        "momentum": {
+          "error": 7.563159681804122e-05,
+          "allowance": 0.00023531002435995464,
+          "ratio": 0.3214125578532399,
+          "variance_ratio": 0.9563181040020701,
+          "model_variance": 0.0036004997815774838,
+          "reference_variance": 0.0037649603897592743
+        },
+        "energy": {
+          "error": 1.2514091175250573e-05,
+          "allowance": 0.00022697524320119207,
+          "ratio": 0.055134167932834925,
+          "variance_ratio": 1.2886503764069894,
+          "model_variance": 0.004679867721380546,
+          "reference_variance": 0.003631603891219073
+        },
+        "law": {
+          "error": 0.003667356377910602,
+          "allowance": 0.031135337030254562,
+          "ratio": 0.1177875920966261
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.9778949166466983,
+          "average_cross_covariance_trace": 0.9517822499295813
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.8738578527213947,
+          "average_cross_covariance_trace": 0.8492251287978335
+        }
+      },
+      "key": "N256_checker3d_ic0_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.7593507990192964e-05,
+          "allowance": 0.0003261945308175168,
+          "ratio": -0.14590529114915857,
+          "variance_ratio": 0.76213261195016,
+          "model_variance": 0.003977655836412977,
+          "reference_variance": 0.005219112493080269
+        },
+        "momentum": {
+          "error": 0.0005597730615229501,
+          "allowance": 0.000355360327338701,
+          "ratio": 1.5752266599794615,
+          "variance_ratio": 1.1513830023283538,
+          "model_variance": 0.006546493449593922,
+          "reference_variance": 0.005685765237419216
+        },
+        "energy": {
+          "error": 0.0004910230026661724,
+          "allowance": 0.00038676697967359824,
+          "ratio": 1.2695577142613321,
+          "variance_ratio": 1.439369348696971,
+          "model_variance": 0.008907208570084507,
+          "reference_variance": 0.006188271674777572
+        },
+        "law": {
+          "error": 0.01976735233066579,
+          "allowance": 0.04213534355694664,
+          "ratio": 0.4691394601767011
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.1470731513107086,
+          "average_cross_covariance_trace": 2.121734281133171
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.6942767857568923,
+          "average_cross_covariance_trace": 1.6728224411941255
+        }
+      },
+      "key": "N256_checker3d_ic0_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.199804658762161e-05,
+          "allowance": 0.00021119451883409846,
+          "ratio": -0.1515098344609849,
+          "variance_ratio": 0.9255163196663228,
+          "model_variance": 0.003127423580880555,
+          "reference_variance": 0.0033791123013455753
+        },
+        "momentum": {
+          "error": 4.072023695190508e-06,
+          "allowance": 7.639292613378373e-05,
+          "ratio": 0.05330367484627233,
+          "variance_ratio": 0.9517266405223854,
+          "model_variance": 0.0011632829271836917,
+          "reference_variance": 0.0012222868181405396
+        },
+        "energy": {
+          "error": 2.685501146386418e-05,
+          "allowance": 0.00010974841640215926,
+          "ratio": 0.24469611812399525,
+          "variance_ratio": 0.9565241559994246,
+          "model_variance": 0.0016796321819415809,
+          "reference_variance": 0.0017559746624345482
+        },
+        "law": {
+          "error": -2.047833423866885e-05,
+          "allowance": 0.012181125421470762,
+          "ratio": -0.0016811528927017873
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.017874348525454792,
+          "average_cross_covariance_trace": 0.006135634412900539
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.019307999556686856,
+          "average_cross_covariance_trace": 0.007032790559828241
+        }
+      },
+      "key": "N256_checker3d_ic1_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.4436022205593045e-05,
+          "allowance": 0.0002478710072554046,
+          "ratio": 0.05824005947867177,
+          "variance_ratio": 0.9332487475345722,
+          "model_variance": 0.0037012049131398272,
+          "reference_variance": 0.0039659361160864735
+        },
+        "momentum": {
+          "error": 1.2968042239223799e-05,
+          "allowance": 9.630520720402348e-05,
+          "ratio": 0.13465567040161058,
+          "variance_ratio": 0.897275570751113,
+          "model_variance": 0.0013825969561647097,
+          "reference_variance": 0.0015408833152643756
+        },
+        "energy": {
+          "error": 6.494473717878491e-06,
+          "allowance": 0.00013465924941278293,
+          "ratio": 0.048228946367957284,
+          "variance_ratio": 0.8814758971863483,
+          "model_variance": 0.0018991821230491693,
+          "reference_variance": 0.002154547990604527
+        },
+        "law": {
+          "error": 0.0007472596721450897,
+          "allowance": 0.014470800833110923,
+          "ratio": 0.05163913737484868
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.035357941234532446,
+          "average_cross_covariance_trace": 0.020392949307400675
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.04515080416960171,
+          "average_cross_covariance_trace": 0.029659420444650426
+        }
+      },
+      "key": "N256_checker3d_ic1_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 5.706799286149268e-05,
+          "allowance": 0.0002375527452459041,
+          "ratio": 0.24023293354247882,
+          "variance_ratio": 0.9727484435437314,
+          "model_variance": 0.0036972650111599,
+          "reference_variance": 0.0038008439239344658
+        },
+        "momentum": {
+          "error": 4.63203941887831e-07,
+          "allowance": 0.00011368302855284198,
+          "ratio": 0.004074521481212345,
+          "variance_ratio": 0.8715574749927839,
+          "model_variance": 0.0015853006930407602,
+          "reference_variance": 0.0018189284568454716
+        },
+        "energy": {
+          "error": 7.036508100992297e-05,
+          "allowance": 0.00015695259873693316,
+          "ratio": 0.44832058580859335,
+          "variance_ratio": 0.7819648819557846,
+          "model_variance": 0.001963702725503673,
+          "reference_variance": 0.0025112415797909305
+        },
+        "law": {
+          "error": 0.000498271723129301,
+          "allowance": 0.01795782151780714,
+          "ratio": 0.027746780010883293
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09329462894028838,
+          "average_cross_covariance_trace": 0.07763270203417856
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1080664424738523,
+          "average_cross_covariance_trace": 0.09161614788719485
+        }
+      },
+      "key": "N256_checker3d_ic1_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.273721476695012e-05,
+          "allowance": 0.00026530000689702413,
+          "ratio": -0.1610901381677631,
+          "variance_ratio": 0.8733460785259368,
+          "model_variance": 0.0037071795305027204,
+          "reference_variance": 0.004244800110352386
+        },
+        "momentum": {
+          "error": 6.056962313737882e-06,
+          "allowance": 0.00013517425859461816,
+          "ratio": 0.0448085484374836,
+          "variance_ratio": 0.8962515880088157,
+          "model_variance": 0.001938402302773453,
+          "reference_variance": 0.0021627881375138906
+        },
+        "energy": {
+          "error": 5.06457215169801e-05,
+          "allowance": 0.00018803340226938815,
+          "ratio": 0.2693442808869774,
+          "variance_ratio": 0.68679340702693,
+          "model_variance": 0.0020662416156713337,
+          "reference_variance": 0.0030085344363102104
+        },
+        "law": {
+          "error": 0.0019803534184268667,
+          "allowance": 0.020990657862311506,
+          "ratio": 0.0943445141842157
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.18000682910529056,
+          "average_cross_covariance_trace": 0.16526722809509303
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.176234133742605,
+          "average_cross_covariance_trace": 0.15994724078896508
+        }
+      },
+      "key": "N256_checker3d_ic1_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.00010937144614967465,
+          "allowance": 0.00046860605306533917,
+          "ratio": 0.23339742505294667,
+          "variance_ratio": 0.5185528634131947,
+          "model_variance": 0.0038879521700765935,
+          "reference_variance": 0.007497696849045427
+        },
+        "momentum": {
+          "error": -1.1768387471991097e-05,
+          "allowance": 0.0003241885921450718,
+          "ratio": -0.03630105363709047,
+          "variance_ratio": 0.4939789217050278,
+          "model_variance": 0.0025622772988302977,
+          "reference_variance": 0.005187017474321149
+        },
+        "energy": {
+          "error": 9.277416973521552e-05,
+          "allowance": 0.0004325435825022132,
+          "ratio": 0.21448513742483008,
+          "variance_ratio": 0.47603981275679974,
+          "model_variance": 0.003294527456376143,
+          "reference_variance": 0.006920697320035411
+        },
+        "law": {
+          "error": 0.003005788177119717,
+          "allowance": 0.031062925860776372,
+          "ratio": 0.09676448994507537
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3216871221861273,
+          "average_cross_covariance_trace": 0.30700655063579574
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.40250424845903093,
+          "average_cross_covariance_trace": 0.38627893108638
+        }
+      },
+      "key": "N256_checker3d_ic1_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.046664211741809e-05,
+          "allowance": 0.000499719776475263,
+          "ratio": 0.060967453264132006,
+          "variance_ratio": 0.4693537556413175,
+          "model_variance": 0.0037527256617104704,
+          "reference_variance": 0.007995516423604208
+        },
+        "momentum": {
+          "error": 5.134833250706596e-05,
+          "allowance": 0.0004125419890731569,
+          "ratio": 0.12446813625548368,
+          "variance_ratio": 0.612942144489033,
+          "model_variance": 0.004045829943588352,
+          "reference_variance": 0.006600671825170511
+        },
+        "energy": {
+          "error": 0.0001122107262744151,
+          "allowance": 0.0006039900447839993,
+          "ratio": 0.18578241022920208,
+          "variance_ratio": 0.4994456848487526,
+          "model_variance": 0.004826563544943573,
+          "reference_variance": 0.009663840716543989
+        },
+        "law": {
+          "error": 0.005719526021088883,
+          "allowance": 0.03972506405532371,
+          "ratio": 0.14397776711255894
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.6821614489320017,
+          "average_cross_covariance_trace": 0.6692239120536636
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.7811735871402634,
+          "average_cross_covariance_trace": 0.7661882139164368
+        }
+      },
+      "key": "N256_checker3d_ic1_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -0.00010872201774127138,
+          "allowance": 0.00047678656045021194,
+          "ratio": -0.22803079356643188,
+          "variance_ratio": 0.5259265340500126,
+          "model_variance": 0.004012075251507308,
+          "reference_variance": 0.007628584967203391
+        },
+        "momentum": {
+          "error": 0.0009355301795393206,
+          "allowance": 0.0005995251251717114,
+          "ratio": 1.560451998190023,
+          "variance_ratio": 1.1253444795718994,
+          "model_variance": 0.010794756639626198,
+          "reference_variance": 0.009592402002747382
+        },
+        "energy": {
+          "error": -0.0006199505307353054,
+          "allowance": 0.0009403935831018331,
+          "ratio": -0.6592458114084901,
+          "variance_ratio": 2.5900529507399805,
+          "model_variance": 0.038970706796317534,
+          "reference_variance": 0.01504629732962933
+        },
+        "law": {
+          "error": 0.07260911877550635,
+          "allowance": 0.05226287420206173,
+          "ratio": 1.3893058865224444
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.2692484390424306,
+          "average_cross_covariance_trace": 2.260545110663523
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.5468413481867054,
+          "average_cross_covariance_trace": 1.5350439518467864
+        }
+      },
+      "key": "N256_checker3d_ic1_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": false,
+      "scores": null,
+      "key": "N256_checker3d_ic1_rate20/j3",
+      "calls": 48,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.9178667543139578e-05,
+          "allowance": 0.0003156641472685701,
+          "ratio": -0.09243579860310865,
+          "variance_ratio": 0.7675478084493742,
+          "model_variance": 0.003876597191072504,
+          "reference_variance": 0.005050626356297122
+        },
+        "momentum": {
+          "error": 4.666412378845643e-06,
+          "allowance": 0.00013835007105182756,
+          "ratio": 0.03372902047225946,
+          "variance_ratio": 0.7537082782798913,
+          "model_variance": 0.0016684095016379773,
+          "reference_variance": 0.002213601136829241
+        },
+        "energy": {
+          "error": -7.217125625012084e-06,
+          "allowance": 0.0001937514127668804,
+          "ratio": -0.03724940903370677,
+          "variance_ratio": 0.7285249853283116,
+          "model_variance": 0.0022584439222932988,
+          "reference_variance": 0.0031000226042700862
+        },
+        "law": {
+          "error": 0.000311856876831329,
+          "allowance": 0.017943777964086634,
+          "ratio": 0.017379666503647744
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.10548528122706358,
+          "average_cross_covariance_trace": 0.08920791808179886
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08747535343001825,
+          "average_cross_covariance_trace": 0.07124087216653076
+        }
+      },
+      "key": "N256_checker3d_ic1_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -5.0189639517989634e-05,
+          "allowance": 0.000354572094442375,
+          "ratio": -0.14154988591790166,
+          "variance_ratio": 0.6491060614048717,
+          "model_variance": 0.0036824783313210594,
+          "reference_variance": 0.005673153511078
+        },
+        "momentum": {
+          "error": -2.668271505002097e-06,
+          "allowance": 0.00016535153973911142,
+          "ratio": -0.01613696194914209,
+          "variance_ratio": 0.763699251820924,
+          "model_variance": 0.002020461554979155,
+          "reference_variance": 0.0026456246358257827
+        },
+        "energy": {
+          "error": -2.4064950017522683e-05,
+          "allowance": 0.00020515065376326556,
+          "ratio": -0.11730379394887297,
+          "variance_ratio": 0.6959635506838951,
+          "model_variance": 0.002284438038691275,
+          "reference_variance": 0.003282410460212249
+        },
+        "law": {
+          "error": 0.00018467997495144606,
+          "allowance": 0.022038213090109227,
+          "ratio": 0.008379988622323042
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.199522285700146,
+          "average_cross_covariance_trace": 0.18343286490693902
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.18754807524536832,
+          "average_cross_covariance_trace": 0.17205069861436412
+        }
+      },
+      "key": "N256_checker3d_ic1_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.0834090877476386e-05,
+          "allowance": 0.00033909095219384613,
+          "ratio": -0.061441010863558174,
+          "variance_ratio": 0.6485118786227695,
+          "model_variance": 0.0035184721668994378,
+          "reference_variance": 0.005425455235101538
+        },
+        "momentum": {
+          "error": 0.00016228378318341666,
+          "allowance": 0.00024608948477642946,
+          "ratio": 0.659450294395351,
+          "variance_ratio": 0.8568860987964362,
+          "model_variance": 0.0033739305370383936,
+          "reference_variance": 0.003937431756422871
+        },
+        "energy": {
+          "error": -6.209850307211432e-05,
+          "allowance": 0.0002883939310834204,
+          "ratio": -0.2153252769183683,
+          "variance_ratio": 0.9257793982534676,
+          "model_variance": 0.004271826559653775,
+          "reference_variance": 0.004614302897334726
+        },
+        "law": {
+          "error": 0.010051936532275152,
+          "allowance": 0.030955806325239272,
+          "ratio": 0.32471893727024265
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5210952162779661,
+          "average_cross_covariance_trace": 0.5060256222173259
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.4737748631463373,
+          "average_cross_covariance_trace": 0.4588402715272377
+        }
+      },
+      "key": "N256_checker3d_ic1_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.5242805800610874e-05,
+          "allowance": 0.00034717253170916176,
+          "ratio": 0.1015138082126122,
+          "variance_ratio": 0.6680903821770228,
+          "model_variance": 0.003711082070255015,
+          "reference_variance": 0.005554760507346588
+        },
+        "momentum": {
+          "error": 0.0005029505775262928,
+          "allowance": 0.0003664630223411273,
+          "ratio": 1.3724456407995078,
+          "variance_ratio": 1.0160679243709674,
+          "model_variance": 0.005957621159501771,
+          "reference_variance": 0.005863408357458037
+        },
+        "energy": {
+          "error": 1.6893469520341473e-05,
+          "allowance": 0.00040850250860256305,
+          "ratio": 0.04135462858755007,
+          "variance_ratio": 1.122150106704991,
+          "model_variance": 0.0073344181378819625,
+          "reference_variance": 0.006536040137641009
+        },
+        "law": {
+          "error": 0.02129569006284071,
+          "allowance": 0.0404728162716743,
+          "ratio": 0.5261726764921204
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.1407139524412497,
+          "average_cross_covariance_trace": 1.127775292577562
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.9522130221673737,
+          "average_cross_covariance_trace": 0.9398367415066085
+        }
+      },
+      "key": "N256_checker3d_ic1_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 6.19591944400755e-05,
+          "allowance": 0.0002167333194762019,
+          "ratio": 0.285877568755084,
+          "variance_ratio": 0.8418582710853197,
+          "model_variance": 0.0029193398019330815,
+          "reference_variance": 0.0034677331116192305
+        },
+        "momentum": {
+          "error": -6.2301461351063755e-06,
+          "allowance": 7.899441018107187e-05,
+          "ratio": -0.07886818979755106,
+          "variance_ratio": 0.8588147586295505,
+          "model_variance": 0.0010854650450038551,
+          "reference_variance": 0.00126391056289715
+        },
+        "energy": {
+          "error": -7.629724735409897e-06,
+          "allowance": 0.00011360180124728513,
+          "ratio": -0.06716200492984906,
+          "variance_ratio": 0.877890500035511,
+          "model_variance": 0.001595679073630622,
+          "reference_variance": 0.001817628819956562
+        },
+        "law": {
+          "error": 0.00021005150423297758,
+          "allowance": 0.012491293614716157,
+          "ratio": 0.016815832748140126
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.026043721505679428,
+          "average_cross_covariance_trace": 0.010379526910368177
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.03283433945727264,
+          "average_cross_covariance_trace": 0.01652869357880117
+        }
+      },
+      "key": "N256_checker3d_ic2_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.4784200956600765e-05,
+          "allowance": 0.0002517287432968989,
+          "ratio": 0.05873068273003568,
+          "variance_ratio": 0.8808725090746271,
+          "model_variance": 0.003547854875426273,
+          "reference_variance": 0.004027659892750383
+        },
+        "momentum": {
+          "error": -1.2036467874747596e-06,
+          "allowance": 9.436036334179793e-05,
+          "ratio": -0.012755851555115742,
+          "variance_ratio": 0.9337153749217375,
+          "model_variance": 0.0014096915525670117,
+          "reference_variance": 0.0015097658134687669
+        },
+        "energy": {
+          "error": -3.038525966320746e-05,
+          "allowance": 0.0001284723712904435,
+          "ratio": -0.2365120170041392,
+          "variance_ratio": 0.8410529418974881,
+          "model_variance": 0.0017288330532219825,
+          "reference_variance": 0.002055557940647096
+        },
+        "law": {
+          "error": 0.0001702491660394989,
+          "allowance": 0.014280679503529084,
+          "ratio": 0.011921643224149554
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.05112851717560054,
+          "average_cross_covariance_trace": 0.03128721176043018
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.060735848518091995,
+          "average_cross_covariance_trace": 0.04044717546026071
+        }
+      },
+      "key": "N256_checker3d_ic2_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 9.60647618572455e-05,
+          "allowance": 0.0002489824193544458,
+          "ratio": 0.38582949794736254,
+          "variance_ratio": 0.9365947641478122,
+          "model_variance": 0.003731130085315661,
+          "reference_variance": 0.003983718709671132
+        },
+        "momentum": {
+          "error": 2.806463196989049e-05,
+          "allowance": 0.00010673367204709386,
+          "ratio": 0.26294075179487497,
+          "variance_ratio": 1.009062180735173,
+          "model_variance": 0.0017232145899794128,
+          "reference_variance": 0.0017077387527535018
+        },
+        "energy": {
+          "error": 1.0902679970637486e-05,
+          "allowance": 0.00013798367655426058,
+          "ratio": 0.0790142735930806,
+          "variance_ratio": 1.0259548083297214,
+          "model_variance": 0.002265040262909707,
+          "reference_variance": 0.0022077388248681693
+        },
+        "law": {
+          "error": 0.0008778239966472645,
+          "allowance": 0.017775864258385947,
+          "ratio": 0.04938291516448445
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.16469061936913265,
+          "average_cross_covariance_trace": 0.14334592549890562
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.13672980797414389,
+          "average_cross_covariance_trace": 0.1156405396027227
+        }
+      },
+      "key": "N256_checker3d_ic2_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 6.237648324974763e-05,
+          "allowance": 0.0002593821127356139,
+          "ratio": 0.2404810516495695,
+          "variance_ratio": 0.8661664398591993,
+          "model_variance": 0.003594689298421827,
+          "reference_variance": 0.004150113803769823
+        },
+        "momentum": {
+          "error": -1.2659877518478592e-05,
+          "allowance": 0.00014168082523765765,
+          "ratio": -0.08935491092208642,
+          "variance_ratio": 0.9666182549940031,
+          "model_variance": 0.002191220352917359,
+          "reference_variance": 0.0022668932038025225
+        },
+        "energy": {
+          "error": -1.538562981589192e-05,
+          "allowance": 0.00017310251695396063,
+          "ratio": -0.08888160661455878,
+          "variance_ratio": 1.0022555541968474,
+          "model_variance": 0.0027758873450009756,
+          "reference_variance": 0.00276964027126337
+        },
+        "law": {
+          "error": -0.0011652665337758827,
+          "allowance": 0.022583152239717144,
+          "ratio": -0.05159893186773636
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3197097390186465,
+          "average_cross_covariance_trace": 0.2986418020933776
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.2885961577073236,
+          "average_cross_covariance_trace": 0.26731613668527693
+        }
+      },
+      "key": "N256_checker3d_ic2_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -1.0087832529057683e-05,
+          "allowance": 0.00044428533666087316,
+          "ratio": -0.022705751679483882,
+          "variance_ratio": 0.5043681607121312,
+          "model_variance": 0.0035853340493282337,
+          "reference_variance": 0.007108565386573971
+        },
+        "momentum": {
+          "error": 8.494361453399685e-07,
+          "allowance": 0.000281174518695928,
+          "ratio": 0.003021028183064407,
+          "variance_ratio": 0.6173146784849581,
+          "model_variance": 0.002777170521711034,
+          "reference_variance": 0.004498792299134848
+        },
+        "energy": {
+          "error": -5.9812302727341055e-05,
+          "allowance": 0.00032981645153974345,
+          "ratio": -0.18135027057658332,
+          "variance_ratio": 0.8120628430310722,
+          "model_variance": 0.004285306965052543,
+          "reference_variance": 0.005277063224635895
+        },
+        "law": {
+          "error": -0.0005579616706319901,
+          "allowance": 0.02785902759734132,
+          "ratio": -0.020028038260934786
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.4811672498548758,
+          "average_cross_covariance_trace": 0.46011835096520853
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.42990488498362817,
+          "average_cross_covariance_trace": 0.40940327215996963
+        }
+      },
+      "key": "N256_checker3d_ic2_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -1.173608614952245e-05,
+          "allowance": 0.0004296377657567759,
+          "ratio": -0.027316234942359366,
+          "variance_ratio": 0.514456833035839,
+          "model_variance": 0.0035364813491811932,
+          "reference_variance": 0.006874204252108414
+        },
+        "momentum": {
+          "error": 5.433632557611795e-05,
+          "allowance": 0.0003506133020533107,
+          "ratio": 0.15497508297005833,
+          "variance_ratio": 0.6823352260760799,
+          "model_variance": 0.003827772907549226,
+          "reference_variance": 0.005609812832852971
+        },
+        "energy": {
+          "error": -9.56644552126531e-05,
+          "allowance": 0.00041932148987952557,
+          "ratio": -0.22814107438218412,
+          "variance_ratio": 0.8047958213386462,
+          "model_variance": 0.005399490925640602,
+          "reference_variance": 0.006709143838072409
+        },
+        "law": {
+          "error": 0.0016584667749799942,
+          "allowance": 0.035504920450058874,
+          "ratio": 0.04671089961496433
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.8346164298148077,
+          "average_cross_covariance_trace": 0.8158948492147999
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.8415810620742767,
+          "average_cross_covariance_trace": 0.8233958081464049
+        }
+      },
+      "key": "N256_checker3d_ic2_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 9.50400587175125e-05,
+          "allowance": 0.0004690739882924664,
+          "ratio": 0.2026120848514313,
+          "variance_ratio": 0.49893134755672397,
+          "model_variance": 0.0037445714733210754,
+          "reference_variance": 0.007505183812679462
+        },
+        "momentum": {
+          "error": 5.8166403532135155e-05,
+          "allowance": 0.0005224541256119865,
+          "ratio": 0.11133303515213099,
+          "variance_ratio": 1.2364681745333197,
+          "model_variance": 0.010335966383565674,
+          "reference_variance": 0.008359266009791784
+        },
+        "energy": {
+          "error": 0.0011189205665927682,
+          "allowance": 0.00047666880659189416,
+          "ratio": 2.3473752658431155,
+          "variance_ratio": 3.6455382571295645,
+          "model_variance": 0.02780342992657669,
+          "reference_variance": 0.0076267009054703065
+        },
+        "law": {
+          "error": 0.011368023460814947,
+          "allowance": 0.04662502651480903,
+          "ratio": 0.2438180588959931
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.871728503558995,
+          "average_cross_covariance_trace": 2.8565613617189136
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.823120011835313,
+          "average_cross_covariance_trace": 1.8112853964355324
+        }
+      },
+      "key": "N256_checker3d_ic2_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": false,
+      "scores": null,
+      "key": "N256_checker3d_ic2_rate20/j3",
+      "calls": 44,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.4161096052944517e-05,
+          "allowance": 0.00031011643584136195,
+          "ratio": 0.045663803708193444,
+          "variance_ratio": 0.7422195381845281,
+          "model_variance": 0.0036827916446977205,
+          "reference_variance": 0.004961862973461791
+        },
+        "momentum": {
+          "error": -1.366638545106629e-07,
+          "allowance": 0.00014211051732293135,
+          "ratio": -0.0009616730491530652,
+          "variance_ratio": 0.7075330544211552,
+          "model_variance": 0.0016087662141898258,
+          "reference_variance": 0.0022737682771669016
+        },
+        "energy": {
+          "error": 4.27074041740537e-05,
+          "allowance": 0.00016254233579688707,
+          "ratio": 0.2627463421432609,
+          "variance_ratio": 0.9165047243190159,
+          "model_variance": 0.0023835330985551182,
+          "reference_variance": 0.002600677372750193
+        },
+        "law": {
+          "error": -0.0007139948436827026,
+          "allowance": 0.018368828697780965,
+          "ratio": -0.03886991682648531
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1285013025880027,
+          "average_cross_covariance_trace": 0.10637199665072598
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1433201772734537,
+          "average_cross_covariance_trace": 0.12205824913342254
+        }
+      },
+      "key": "N256_checker3d_ic2_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.147485549075136e-05,
+          "allowance": 0.0003165930717218312,
+          "ratio": 0.09941738560345433,
+          "variance_ratio": 0.7371036896453694,
+          "model_variance": 0.0037337907405171657,
+          "reference_variance": 0.0050654891475492994
+        },
+        "momentum": {
+          "error": -1.1800129100802899e-05,
+          "allowance": 0.00016115211054317245,
+          "ratio": -0.07322354675362232,
+          "variance_ratio": 0.7604329266476317,
+          "model_variance": 0.001960725936892597,
+          "reference_variance": 0.0025784337686907592
+        },
+        "energy": {
+          "error": 4.872171327158166e-05,
+          "allowance": 0.00019115297007494115,
+          "ratio": 0.2548833703838366,
+          "variance_ratio": 1.0401982770214242,
+          "model_variance": 0.003181391841911706,
+          "reference_variance": 0.0030584475211990585
+        },
+        "law": {
+          "error": -5.003565185518477e-05,
+          "allowance": 0.022925947697385665,
+          "ratio": -0.0021824900115640818
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.24211786881883957,
+          "average_cross_covariance_trace": 0.22022264356667234
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.30593610920824044,
+          "average_cross_covariance_trace": 0.2859806839562079
+        }
+      },
+      "key": "N256_checker3d_ic2_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.6824470704272692e-05,
+          "allowance": 0.00031890108070045653,
+          "ratio": 0.052757647190527716,
+          "variance_ratio": 0.7329513727843673,
+          "model_variance": 0.0037398237581090866,
+          "reference_variance": 0.0051024172912073045
+        },
+        "momentum": {
+          "error": -1.6928507486942922e-05,
+          "allowance": 0.00022984497641846235,
+          "ratio": -0.0736518489580664,
+          "variance_ratio": 0.8775019294960805,
+          "model_variance": 0.0032270305646749094,
+          "reference_variance": 0.0036775196226953976
+        },
+        "energy": {
+          "error": -5.804773437991916e-05,
+          "allowance": 0.00033751752172402955,
+          "ratio": -0.17198435827394395,
+          "variance_ratio": 0.670700076764548,
+          "model_variance": 0.0036219684436749862,
+          "reference_variance": 0.005400280347584473
+        },
+        "law": {
+          "error": -0.0010326237707902197,
+          "allowance": 0.030915869931187515,
+          "ratio": -0.0334010905430975
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.6084879859285658,
+          "average_cross_covariance_trace": 0.5880434808888781
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.6087691962116406,
+          "average_cross_covariance_trace": 0.5890967590435279
+        }
+      },
+      "key": "N256_checker3d_ic2_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "checker3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 8.175297316797937e-05,
+          "allowance": 0.0003553226769117439,
+          "ratio": 0.23008093341671354,
+          "variance_ratio": 0.6915486193268694,
+          "model_variance": 0.003931566506141501,
+          "reference_variance": 0.005685162830587903
+        },
+        "momentum": {
+          "error": -7.144249608296846e-05,
+          "allowance": 0.0003348965117068401,
+          "ratio": -0.2133270833991469,
+          "variance_ratio": 1.109414550267058,
+          "model_variance": 0.005944625006740008,
+          "reference_variance": 0.0053583441873094415
+        },
+        "energy": {
+          "error": -3.9363482654192894e-05,
+          "allowance": 0.0005353183723639541,
+          "ratio": -0.07353284453953005,
+          "variance_ratio": 0.9831958814962992,
+          "model_variance": 0.008421165103960673,
+          "reference_variance": 0.008565093957823266
+        },
+        "law": {
+          "error": -0.0002270610957520458,
+          "allowance": 0.03952232104891548,
+          "ratio": -0.005745135653116621
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.4831500127591046,
+          "average_cross_covariance_trace": 1.464992018395214
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.1175835361696802,
+          "average_cross_covariance_trace": 1.0996297294506303
+        }
+      },
+      "key": "N256_checker3d_ic2_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.7608320486621952e-05,
+          "allowance": 0.00021652380227586227,
+          "ratio": -0.12750709250638206,
+          "variance_ratio": 0.831986699636231,
+          "model_variance": 0.00288231877837092,
+          "reference_variance": 0.0034643808364137963
+        },
+        "momentum": {
+          "error": 1.6842326714408768e-06,
+          "allowance": 7.82356994123659e-05,
+          "ratio": 0.021527674502704933,
+          "variance_ratio": 0.9065125457548752,
+          "model_variance": 0.001134746288691472,
+          "reference_variance": 0.0012517711905978544
+        },
+        "energy": {
+          "error": 1.867330269416734e-05,
+          "allowance": 0.00011085973240215568,
+          "ratio": 0.16844080613894966,
+          "variance_ratio": 0.8824388730345543,
+          "model_variance": 0.0015652309972139283,
+          "reference_variance": 0.0017737557184344908
+        },
+        "law": {
+          "error": -5.989945997869617e-05,
+          "allowance": 0.012255358235574608,
+          "ratio": -0.004887613958506836
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.014024112987315799,
+          "average_cross_covariance_trace": 0.005924127594143094
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.015807159386598615,
+          "average_cross_covariance_trace": 0.007454487919663649
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.7932619152795315e-05,
+          "allowance": 0.00023129393254762133,
+          "ratio": 0.07753173183262449,
+          "variance_ratio": 0.9574296715121733,
+          "model_variance": 0.0035431627817892456,
+          "reference_variance": 0.0037007029207619412
+        },
+        "momentum": {
+          "error": 9.579424344672913e-06,
+          "allowance": 9.730282326810175e-05,
+          "ratio": 0.09844960323790813,
+          "variance_ratio": 0.9593387036576885,
+          "model_variance": 0.0014935418293800624,
+          "reference_variance": 0.001556845172289628
+        },
+        "energy": {
+          "error": 3.5835385441060957e-06,
+          "allowance": 0.00013275555007675354,
+          "ratio": 0.02699351207564767,
+          "variance_ratio": 0.899471990877355,
+          "model_variance": 0.0019105583828408945,
+          "reference_variance": 0.0021240888012280567
+        },
+        "law": {
+          "error": -0.00032615349911666036,
+          "allowance": 0.014469898145768476,
+          "ratio": -0.022540137866280664
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.032106393502643375,
+          "average_cross_covariance_trace": 0.021549854951387306
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.03019563663652258,
+          "average_cross_covariance_trace": 0.019469377971891043
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -1.6343210951144095e-05,
+          "allowance": 0.00023475591201836815,
+          "ratio": -0.06961788868544168,
+          "variance_ratio": 1.012027399186727,
+          "model_variance": 0.003801270641338516,
+          "reference_variance": 0.0037560945922938903
+        },
+        "momentum": {
+          "error": -8.09146879985917e-06,
+          "allowance": 0.00012279133522409254,
+          "ratio": -0.06589608937057609,
+          "variance_ratio": 0.8422848984548499,
+          "model_variance": 0.0016548045971257635,
+          "reference_variance": 0.0019646613635854807
+        },
+        "energy": {
+          "error": 1.0957804968113213e-05,
+          "allowance": 0.00015713128876989523,
+          "ratio": 0.06973661995581251,
+          "variance_ratio": 0.8812405549222353,
+          "model_variance": 0.0022155274257796556,
+          "reference_variance": 0.0025141006203183236
+        },
+        "law": {
+          "error": -0.0004165093327314906,
+          "allowance": 0.018288404951497292,
+          "ratio": -0.022774502961636932
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.06348217706277992,
+          "average_cross_covariance_trace": 0.05220961340108352
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07805546613796971,
+          "average_cross_covariance_trace": 0.06677281375827863
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.327429891327383e-05,
+          "allowance": 0.0002445551635893398,
+          "ratio": -0.1360605044068849,
+          "variance_ratio": 0.9884636804266548,
+          "model_variance": 0.0038677423531017835,
+          "reference_variance": 0.003912882617429437
+        },
+        "momentum": {
+          "error": -1.2210244953298456e-05,
+          "allowance": 0.00014958445123353607,
+          "ratio": -0.08162776847865977,
+          "variance_ratio": 0.9178638037947942,
+          "model_variance": 0.002196770454364325,
+          "reference_variance": 0.002393351219736577
+        },
+        "energy": {
+          "error": -5.397901137084273e-05,
+          "allowance": 0.000176985946850905,
+          "ratio": -0.3049903810516395,
+          "variance_ratio": 1.0131037529010853,
+          "model_variance": 0.002868882031446462,
+          "reference_variance": 0.00283177514961448
+        },
+        "law": {
+          "error": -0.001146547815057214,
+          "allowance": 0.023225206235736463,
+          "ratio": -0.049366528909139624
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1542251771842874,
+          "average_cross_covariance_trace": 0.14317371054572425
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.16445639607088589,
+          "average_cross_covariance_trace": 0.15358686686721038
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.00012820250267119048,
+          "allowance": 0.0004951999365818722,
+          "ratio": 0.25889038588355023,
+          "variance_ratio": 0.513778353780563,
+          "model_variance": 0.0040707681313483755,
+          "reference_variance": 0.007923198985309955
+        },
+        "momentum": {
+          "error": -1.878216353283133e-07,
+          "allowance": 0.00030716136143600875,
+          "ratio": -0.0006114754617906015,
+          "variance_ratio": 0.5850413061947883,
+          "model_variance": 0.0028752333457134726,
+          "reference_variance": 0.00491458178297614
+        },
+        "energy": {
+          "error": -4.813914376479912e-05,
+          "allowance": 0.0004523421475482624,
+          "ratio": -0.10642197289312498,
+          "variance_ratio": 0.5311968600935776,
+          "model_variance": 0.003844523655449964,
+          "reference_variance": 0.007237474360772198
+        },
+        "law": {
+          "error": 0.00191818435184693,
+          "allowance": 0.028873694511243265,
+          "ratio": 0.06643363048327601
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.27052222794754455,
+          "average_cross_covariance_trace": 0.26005180121961613
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.23464827269469696,
+          "average_cross_covariance_trace": 0.22405487591370205
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 2.804280830661412e-05,
+          "allowance": 0.000529089103446418,
+          "ratio": 0.05300205225159031,
+          "variance_ratio": 0.46658650173825833,
+          "model_variance": 0.003949853342158331,
+          "reference_variance": 0.008465425655142689
+        },
+        "momentum": {
+          "error": 0.00028261549314183006,
+          "allowance": 0.00042046780104329745,
+          "ratio": 0.6721453876862449,
+          "variance_ratio": 0.6753715204072599,
+          "model_variance": 0.004543551649166545,
+          "reference_variance": 0.006727484816692759
+        },
+        "energy": {
+          "error": -2.5115485824850353e-05,
+          "allowance": 0.0007464374126425219,
+          "ratio": -0.033647142278060586,
+          "variance_ratio": 0.40616231216716825,
+          "model_variance": 0.0048507959265114454,
+          "reference_variance": 0.01194299860228035
+        },
+        "law": {
+          "error": 0.015972299261928058,
+          "allowance": 0.03949953033258821,
+          "ratio": 0.40436681467957775
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.53979505028928,
+          "average_cross_covariance_trace": 0.5304517322501717
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.5238575795890095,
+          "average_cross_covariance_trace": 0.5136506722928825
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -5.732645473318214e-05,
+          "allowance": 0.00048365163947950085,
+          "ratio": -0.11852839947958425,
+          "variance_ratio": 0.4815148354356071,
+          "model_variance": 0.0037261670334741348,
+          "reference_variance": 0.007738426231672014
+        },
+        "momentum": {
+          "error": 0.0007388217508914443,
+          "allowance": 0.0006406143556311357,
+          "ratio": 1.1533018959020271,
+          "variance_ratio": 0.9636426399018928,
+          "model_variance": 0.009877172941111002,
+          "reference_variance": 0.010249829690098172
+        },
+        "energy": {
+          "error": -0.00018757676974538135,
+          "allowance": 0.0009594582786625491,
+          "ratio": -0.19550278935198384,
+          "variance_ratio": 1.2572375633911759,
+          "model_variance": 0.01930027181505912,
+          "reference_variance": 0.015351332458600786
+        },
+        "law": {
+          "error": 0.039879578784678404,
+          "allowance": 0.05205539773756651,
+          "ratio": 0.7660988200633562
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.3911338630998709,
+          "average_cross_covariance_trace": 1.3829021698876616
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.1026208581633052,
+          "average_cross_covariance_trace": 1.094542053170412
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -6.79146927076889e-05,
+          "allowance": 0.0004472185080297347,
+          "ratio": -0.15186020141897477,
+          "variance_ratio": 0.5242847825523367,
+          "model_variance": 0.0037515177317719983,
+          "reference_variance": 0.007155496128475755
+        },
+        "momentum": {
+          "error": 5.57903704650059e-05,
+          "allowance": 0.0008460834098211745,
+          "ratio": 0.0659395631889267,
+          "variance_ratio": 4.33683604458679,
+          "model_variance": 0.058709200455029864,
+          "reference_variance": 0.013537334557138792
+        },
+        "energy": {
+          "error": 0.08329753970079419,
+          "allowance": 0.0010134961486488432,
+          "ratio": 82.18831399788098,
+          "variance_ratio": 158.35866184841143,
+          "model_variance": 2.5679343022167918,
+          "reference_variance": 0.016215938378381492
+        },
+        "law": {
+          "error": 0.12595607221570637,
+          "allowance": 0.061040019695777874,
+          "ratio": 2.063499861950712
+        },
+        "model_moments": {
+          "mean_variance_trace": 9.028110644106636,
+          "average_cross_covariance_trace": 9.01726787739658
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.7492533371584131,
+          "average_cross_covariance_trace": 1.7446670528928272
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate20/j3",
+      "calls": 50,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -1.0370602079959345e-05,
+          "allowance": 0.00035942842463429817,
+          "ratio": -0.028853038238450267,
+          "variance_ratio": 0.6850136109645063,
+          "model_variance": 0.003939413808672392,
+          "reference_variance": 0.005750854794148771
+        },
+        "momentum": {
+          "error": -9.986626843658264e-06,
+          "allowance": 0.00015406924760787366,
+          "ratio": -0.06481907972365474,
+          "variance_ratio": 0.7255475470475979,
+          "model_variance": 0.0017885530348377878,
+          "reference_variance": 0.0024651079617259786
+        },
+        "energy": {
+          "error": -2.3981927066407873e-05,
+          "allowance": 0.0002050275562931778,
+          "ratio": -0.11696928695826173,
+          "variance_ratio": 0.7260900742764852,
+          "model_variance": 0.0023818955772422355,
+          "reference_variance": 0.0032804409006908447
+        },
+        "law": {
+          "error": -0.0009133508429465809,
+          "allowance": 0.01852600418596276,
+          "ratio": -0.04930101676424272
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.08013991605229695,
+          "average_cross_covariance_trace": 0.06895843794130695
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.06573450734668668,
+          "average_cross_covariance_trace": 0.05458868450964493
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 4.091450981206681e-05,
+          "allowance": 0.0003771877997340246,
+          "ratio": 0.10847251645179891,
+          "variance_ratio": 0.6525662449706753,
+          "model_variance": 0.003938240417938936,
+          "reference_variance": 0.006035004795744393
+        },
+        "momentum": {
+          "error": 3.2404471157732346e-06,
+          "allowance": 0.00017504013826551373,
+          "ratio": 0.018512594584779673,
+          "variance_ratio": 0.7336889457720295,
+          "model_variance": 0.002054800232189041,
+          "reference_variance": 0.0028006422122482198
+        },
+        "energy": {
+          "error": -4.915183307092301e-05,
+          "allowance": 0.00024997777564837005,
+          "ratio": -0.19662481171951135,
+          "variance_ratio": 0.7147112006927085,
+          "model_variance": 0.002858590658882225,
+          "reference_variance": 0.003999644410373921
+        },
+        "law": {
+          "error": 0.0004980000932839901,
+          "allowance": 0.022839845818522803,
+          "ratio": 0.021804004161889694
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11871197642378152,
+          "average_cross_covariance_trace": 0.10750024635715394
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.13099503115419225,
+          "average_cross_covariance_trace": 0.12007013440208854
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 9.680246201419388e-06,
+          "allowance": 0.0003553055554602517,
+          "ratio": 0.027244848983236137,
+          "variance_ratio": 0.6481111207641151,
+          "model_variance": 0.003684439708208963,
+          "reference_variance": 0.005684888887364027
+        },
+        "momentum": {
+          "error": -2.3001560451924777e-05,
+          "allowance": 0.00022872383515234692,
+          "ratio": -0.10056477251968096,
+          "variance_ratio": 0.8376767453281879,
+          "model_variance": 0.003065546204950383,
+          "reference_variance": 0.0036595813624375508
+        },
+        "energy": {
+          "error": 8.191423820085925e-05,
+          "allowance": 0.0002510992856845809,
+          "ratio": 0.3262225058806263,
+          "variance_ratio": 1.1794502488620742,
+          "model_variance": 0.004738545839836288,
+          "reference_variance": 0.004017588570953294
+        },
+        "law": {
+          "error": -0.00012271385090645293,
+          "allowance": 0.029486667046974183,
+          "ratio": -0.004161672484413439
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.28346995076582093,
+          "average_cross_covariance_trace": 0.2724640294813735
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.2911111593893733,
+          "average_cross_covariance_trace": 0.2813328211686187
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 2.9180704536736692e-05,
+          "allowance": 0.000367680628231659,
+          "ratio": 0.07936426968448075,
+          "variance_ratio": 0.6116089972946082,
+          "model_variance": 0.0035980284857186655,
+          "reference_variance": 0.005882890051706544
+        },
+        "momentum": {
+          "error": -1.9559234256537637e-06,
+          "allowance": 0.0003154260709449544,
+          "ratio": -0.006200893349729153,
+          "variance_ratio": 1.1279467538212313,
+          "model_variance": 0.005692541004687148,
+          "reference_variance": 0.00504681713511927
+        },
+        "energy": {
+          "error": 0.0007573429568720994,
+          "allowance": 0.00024529850188834904,
+          "ratio": 3.087434089657891,
+          "variance_ratio": 2.104539919151767,
+          "model_variance": 0.008259847829314491,
+          "reference_variance": 0.003924776030213585
+        },
+        "law": {
+          "error": 0.0021010513090808924,
+          "allowance": 0.03710534375060491,
+          "ratio": 0.05662395484603589
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.7166226159631482,
+          "average_cross_covariance_trace": 0.7067936190060863
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.543836844464836,
+          "average_cross_covariance_trace": 0.5364078711074308
+        }
+      },
+      "key": "N256_fourier3d_ic0_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.250701965627089e-05,
+          "allowance": 0.00020163630630779553,
+          "ratio": -0.1612161036447935,
+          "variance_ratio": 0.887182693455656,
+          "model_variance": 0.0028622118612575955,
+          "reference_variance": 0.0032261809009247284
+        },
+        "momentum": {
+          "error": -8.137682193759687e-06,
+          "allowance": 7.652331134090785e-05,
+          "ratio": -0.10634252558029912,
+          "variance_ratio": 0.9578394342495803,
+          "model_variance": 0.0011727527238668746,
+          "reference_variance": 0.0012243729814545256
+        },
+        "energy": {
+          "error": 1.8334581674537385e-06,
+          "allowance": 0.00012772411987357476,
+          "ratio": 0.0143548310943035,
+          "variance_ratio": 0.8622326255579508,
+          "model_variance": 0.0017620464516107327,
+          "reference_variance": 0.002043585917977196
+        },
+        "law": {
+          "error": 3.6776392831838756e-05,
+          "allowance": 0.012565475489782763,
+          "ratio": 0.0029267808338603956
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01776926583897503,
+          "average_cross_covariance_trace": 0.007839442934001524
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.01700938812859338,
+          "average_cross_covariance_trace": 0.006940845636547137
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 5.141955083386724e-05,
+          "allowance": 0.0002514554860218131,
+          "ratio": 0.20448768745258844,
+          "variance_ratio": 0.9162916091451487,
+          "model_variance": 0.0036865048306448413,
+          "reference_variance": 0.00402328777634901
+        },
+        "momentum": {
+          "error": 5.647330157158098e-06,
+          "allowance": 9.578773589623331e-05,
+          "ratio": 0.05895671407533675,
+          "variance_ratio": 0.9101590084989415,
+          "model_variance": 0.0013949131316747868,
+          "reference_variance": 0.001532603774339733
+        },
+        "energy": {
+          "error": 4.666360816290476e-05,
+          "allowance": 0.00013576211509730874,
+          "ratio": 0.3437159779770534,
+          "variance_ratio": 0.9099357154878103,
+          "model_variance": 0.001976556757395329,
+          "reference_variance": 0.00217219384155694
+        },
+        "law": {
+          "error": -0.00013478697821181496,
+          "allowance": 0.014379720314780839,
+          "ratio": -0.00937340749759007
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.039263151215938964,
+          "average_cross_covariance_trace": 0.02654262564134999
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.031947533110168805,
+          "average_cross_covariance_trace": 0.019162054519095643
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -9.404582085018654e-06,
+          "allowance": 0.0002158371692555941,
+          "ratio": -0.04357257889108877,
+          "variance_ratio": 1.123592760182121,
+          "model_variance": 0.0038802092920606174,
+          "reference_variance": 0.0034533947080895057
+        },
+        "momentum": {
+          "error": 1.8899499709421252e-05,
+          "allowance": 0.00010528527055949708,
+          "ratio": 0.17950753803440223,
+          "variance_ratio": 0.971730346273838,
+          "model_variance": 0.0016369422786930371,
+          "reference_variance": 0.0016845643289519533
+        },
+        "energy": {
+          "error": -7.50167281150085e-06,
+          "allowance": 0.00015196973159499412,
+          "ratio": -0.049362940453781486,
+          "variance_ratio": 0.8770771955064823,
+          "model_variance": 0.002132626975827365,
+          "reference_variance": 0.002431515705519906
+        },
+        "law": {
+          "error": 0.0012717791615189933,
+          "allowance": 0.017045383092859155,
+          "ratio": 0.07461135690471993
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.08234499601440144,
+          "average_cross_covariance_trace": 0.06896075876399502
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07304386641668258,
+          "average_cross_covariance_trace": 0.059357024168907084
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.183211261750118e-05,
+          "allowance": 0.00024610246457092654,
+          "ratio": -0.16997843841358687,
+          "variance_ratio": 0.937235985203438,
+          "model_variance": 0.0036904973734900245,
+          "reference_variance": 0.003937639433134825
+        },
+        "momentum": {
+          "error": 2.7861573955739242e-05,
+          "allowance": 0.00013684399828576172,
+          "ratio": 0.20360099313641708,
+          "variance_ratio": 1.0164524247359448,
+          "model_variance": 0.0022255266218899833,
+          "reference_variance": 0.0021895039725721875
+        },
+        "energy": {
+          "error": -4.3804504600942556e-05,
+          "allowance": 0.00017643621421621763,
+          "ratio": -0.2482738863760779,
+          "variance_ratio": 0.9128781506733211,
+          "model_variance": 0.002577036239128043,
+          "reference_variance": 0.002822979427459482
+        },
+        "law": {
+          "error": 0.00010036017003756115,
+          "allowance": 0.021391063883574046,
+          "ratio": 0.004691686705429672
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.20103034260083075,
+          "average_cross_covariance_trace": 0.18806798531336608
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1636905120166913,
+          "average_cross_covariance_trace": 0.1503400333334007
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 9.109067350118619e-05,
+          "allowance": 0.00046626691626375563,
+          "ratio": 0.1953616487120833,
+          "variance_ratio": 0.5255713157882518,
+          "model_variance": 0.003920904267028362,
+          "reference_variance": 0.00746027066022009
+        },
+        "momentum": {
+          "error": 0.00033799224614947695,
+          "allowance": 0.00028941194731636635,
+          "ratio": 1.1678586502166954,
+          "variance_ratio": 0.5912959693228979,
+          "model_variance": 0.0027380498867529326,
+          "reference_variance": 0.004630591157061862
+        },
+        "energy": {
+          "error": 3.805445534066628e-05,
+          "allowance": 0.00034375635024285595,
+          "ratio": 0.11070182503910599,
+          "variance_ratio": 0.6782969084741364,
+          "model_variance": 0.0037307019142093062,
+          "reference_variance": 0.005500101603885695
+        },
+        "law": {
+          "error": 0.024178026783088502,
+          "allowance": 0.02860836310279522,
+          "ratio": 0.8451384197065841
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3165079321797123,
+          "average_cross_covariance_trace": 0.30425903560894957
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3005282339910168,
+          "average_cross_covariance_trace": 0.28828331465492213
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 4.331140150745633e-05,
+          "allowance": 0.0005067989791245925,
+          "ratio": 0.08546071182358984,
+          "variance_ratio": 0.453788588738942,
+          "model_variance": 0.003679673496180566,
+          "reference_variance": 0.00810878366599348
+        },
+        "momentum": {
+          "error": 0.00048718857610367496,
+          "allowance": 0.0004347942173094385,
+          "ratio": 1.1205038077977654,
+          "variance_ratio": 0.5401533982777513,
+          "model_variance": 0.003757689184499333,
+          "reference_variance": 0.006956707476951016
+        },
+        "energy": {
+          "error": -1.796745985606394e-05,
+          "allowance": 0.00046461405419300574,
+          "ratio": -0.03867179585704065,
+          "variance_ratio": 0.7999380668595205,
+          "model_variance": 0.00594659949355068,
+          "reference_variance": 0.007433824867088092
+        },
+        "law": {
+          "error": 0.02735062848776454,
+          "allowance": 0.03972947315669419,
+          "ratio": 0.6884216254238478
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5246566257995283,
+          "average_cross_covariance_trace": 0.5140213209092693
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.7334894408335626,
+          "average_cross_covariance_trace": 0.7220005545416809
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 2.353334687112886e-05,
+          "allowance": 0.0004874229445820874,
+          "ratio": 0.04828116347970891,
+          "variance_ratio": 0.48049372244878397,
+          "model_variance": 0.003747258640787112,
+          "reference_variance": 0.0077987671133133984
+        },
+        "momentum": {
+          "error": 0.001724024286368622,
+          "allowance": 0.0006402566956158374,
+          "ratio": 2.69270793757237,
+          "variance_ratio": 0.8561751532819204,
+          "model_variance": 0.008770749992138647,
+          "reference_variance": 0.010244107129853398
+        },
+        "energy": {
+          "error": -0.0002673899082033773,
+          "allowance": 0.000638465795621182,
+          "ratio": -0.4188006781839047,
+          "variance_ratio": 1.6214819763141286,
+          "model_variance": 0.016564172481484906,
+          "reference_variance": 0.010215452729938911
+        },
+        "law": {
+          "error": 0.07220594501923161,
+          "allowance": 0.052400364546736494,
+          "ratio": 1.3779664634743196
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.5251425112122685,
+          "average_cross_covariance_trace": 1.5184742730510972
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.4307407178628044,
+          "average_cross_covariance_trace": 1.421844817176353
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.0351634904570685e-05,
+          "allowance": 0.0004893281921537348,
+          "ratio": -0.06202715353673093,
+          "variance_ratio": 0.45543340786818426,
+          "model_variance": 0.00356570249789685,
+          "reference_variance": 0.007829251074459757
+        },
+        "momentum": {
+          "error": -0.012989757607575519,
+          "allowance": 0.0009966893801306009,
+          "ratio": -13.032904600501924,
+          "variance_ratio": 208.95575464079877,
+          "model_variance": 3.3322237050825545,
+          "reference_variance": 0.015947030082089614
+        },
+        "energy": {
+          "error": 1.5564060553480878,
+          "allowance": 0.0015675397728075852,
+          "ratio": 992.897330164991,
+          "variance_ratio": 17770484.69622132,
+          "model_variance": 445695.06469432707,
+          "reference_variance": 0.025080636364921364
+        },
+        "law": {
+          "error": 0.16516799566673102,
+          "allowance": 0.06951715151272092,
+          "ratio": 2.375931580518039
+        },
+        "model_moments": {
+          "mean_variance_trace": 524.670970618783,
+          "average_cross_covariance_trace": 517.0397395991522
+        },
+        "reference_moments": {
+          "mean_variance_trace": 2.585202384697822,
+          "average_cross_covariance_trace": 2.578435449082657
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate20/j3",
+      "calls": 50,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.2100038281013566e-05,
+          "allowance": 0.00036527923603655725,
+          "ratio": 0.08787808096981725,
+          "variance_ratio": 0.6222089461838731,
+          "model_variance": 0.003636480136274505,
+          "reference_variance": 0.005844467776584916
+        },
+        "momentum": {
+          "error": -2.5324475174396294e-05,
+          "allowance": 0.00014637520250481036,
+          "ratio": -0.1730106926654059,
+          "variance_ratio": 0.7380673221936872,
+          "model_variance": 0.0017285560599725452,
+          "reference_variance": 0.0023420032400769657
+        },
+        "energy": {
+          "error": -7.670077386272418e-06,
+          "allowance": 0.0001955806775995389,
+          "ratio": -0.03921694862913442,
+          "variance_ratio": 0.6775254782431959,
+          "model_variance": 0.002120174274012094,
+          "reference_variance": 0.0031292908415926223
+        },
+        "law": {
+          "error": -0.0008422641159060718,
+          "allowance": 0.018909895707501484,
+          "ratio": -0.044540918095701015
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.10021400746636747,
+          "average_cross_covariance_trace": 0.08664833868413463
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.09541992668833327,
+          "average_cross_covariance_trace": 0.08171426505608276
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.483002488762118e-05,
+          "allowance": 0.00035508894373474686,
+          "ratio": -0.12625012881592118,
+          "variance_ratio": 0.6367090915835322,
+          "model_variance": 0.0036174137407473063,
+          "reference_variance": 0.00568142309975595
+        },
+        "momentum": {
+          "error": 2.9848357454978258e-05,
+          "allowance": 0.00016930765591835186,
+          "ratio": 0.17629656079682862,
+          "variance_ratio": 0.735014763511029,
+          "model_variance": 0.001991098026806945,
+          "reference_variance": 0.0027089224946936297
+        },
+        "energy": {
+          "error": -5.157079828009186e-05,
+          "allowance": 0.00021038997077883222,
+          "ratio": -0.2451200410798313,
+          "variance_ratio": 0.6906142750455575,
+          "model_variance": 0.002324773074340468,
+          "reference_variance": 0.0033662395324613155
+        },
+        "law": {
+          "error": 0.0023668648649584068,
+          "allowance": 0.022200805112954157,
+          "ratio": 0.10661166804159469
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1631355331765718,
+          "average_cross_covariance_trace": 0.14984290795354718
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.16611879660246623,
+          "average_cross_covariance_trace": 0.15310892886853456
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 4.881205165711453e-05,
+          "allowance": 0.00032833007787632057,
+          "ratio": 0.14866762123298877,
+          "variance_ratio": 0.7042535143055327,
+          "model_variance": 0.003699641779145728,
+          "reference_variance": 0.005253281246021129
+        },
+        "momentum": {
+          "error": 0.00012967403309474996,
+          "allowance": 0.00023770297441510238,
+          "ratio": 0.5455297032518376,
+          "variance_ratio": 0.8023843262328751,
+          "model_variance": 0.0030516662555137965,
+          "reference_variance": 0.003803247590641638
+        },
+        "energy": {
+          "error": -1.7687478366320583e-05,
+          "allowance": 0.0002792339964733818,
+          "ratio": -0.06334285434333442,
+          "variance_ratio": 0.7998382568044076,
+          "model_variance": 0.003573472527676765,
+          "reference_variance": 0.004467743943574109
+        },
+        "law": {
+          "error": 0.009193790209638064,
+          "allowance": 0.030377959100266652,
+          "ratio": 0.3026467373694424
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3781772348449289,
+          "average_cross_covariance_trace": 0.36600344968414766
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3970948680674782,
+          "average_cross_covariance_trace": 0.3854422994979457
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 8.44093585611986e-06,
+          "allowance": 0.00035789430484611427,
+          "ratio": 0.023584996301489778,
+          "variance_ratio": 0.6176429247982947,
+          "model_variance": 0.0035368141634209045,
+          "reference_variance": 0.005726308877537828
+        },
+        "momentum": {
+          "error": 0.00010891047947551023,
+          "allowance": 0.000412276604928447,
+          "ratio": 0.26416846887155354,
+          "variance_ratio": 0.7437724424705763,
+          "model_variance": 0.004906239638737726,
+          "reference_variance": 0.006596425678855152
+        },
+        "energy": {
+          "error": -0.00026778546010456603,
+          "allowance": 0.0014160863773177096,
+          "ratio": -0.18910249006970453,
+          "variance_ratio": 0.448811675378632,
+          "model_variance": 0.010168897591757101,
+          "reference_variance": 0.022657382037083354
+        },
+        "law": {
+          "error": 0.009776824015252261,
+          "allowance": 0.04369026141599409,
+          "ratio": 0.22377581864669666
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.7465073961141646,
+          "average_cross_covariance_trace": 0.7353620804301978
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.902797761948971,
+          "average_cross_covariance_trace": 0.890722884610886
+        }
+      },
+      "key": "N256_fourier3d_ic1_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.9071420415871693e-05,
+          "allowance": 0.0002127395769482742,
+          "ratio": 0.08964679111169215,
+          "variance_ratio": 0.834797710698256,
+          "model_variance": 0.002841512188981356,
+          "reference_variance": 0.003403833231172387
+        },
+        "momentum": {
+          "error": 3.882373799898709e-06,
+          "allowance": 7.726721509548369e-05,
+          "ratio": 0.05024606872528056,
+          "variance_ratio": 0.9592838687578569,
+          "model_variance": 0.0011859390883990572,
+          "reference_variance": 0.001236275441527739
+        },
+        "energy": {
+          "error": 9.481024320866833e-06,
+          "allowance": 0.00011571055436343641,
+          "ratio": 0.08193742025544005,
+          "variance_ratio": 0.7934816474332986,
+          "model_variance": 0.0014690272208275166,
+          "reference_variance": 0.0018513688698149826
+        },
+        "law": {
+          "error": 0.0008001803030856791,
+          "allowance": 0.012603679183282833,
+          "ratio": 0.06348783489721127
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0190578397067072,
+          "average_cross_covariance_trace": 0.008791469073648098
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.021446542473426946,
+          "average_cross_covariance_trace": 0.01076628969321587
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.4466277852616056e-05,
+          "allowance": 0.00025354861727545734,
+          "ratio": 0.13593557804802225,
+          "variance_ratio": 0.9270811042961434,
+          "model_variance": 0.0037609621135438597,
+          "reference_variance": 0.0040567778764073175
+        },
+        "momentum": {
+          "error": 8.393181990071676e-06,
+          "allowance": 9.9556020554027e-05,
+          "ratio": 0.08430612175299705,
+          "variance_ratio": 0.864142776805448,
+          "model_variance": 0.0013764898567881143,
+          "reference_variance": 0.001592896328864432
+        },
+        "energy": {
+          "error": -3.1701812286729023e-06,
+          "allowance": 0.0001395882896829219,
+          "ratio": -0.022710939691818303,
+          "variance_ratio": 0.8383589948121333,
+          "model_variance": 0.0018724015716179083,
+          "reference_variance": 0.0022334126349267502
+        },
+        "law": {
+          "error": -9.828862846009145e-05,
+          "allowance": 0.014822582861644769,
+          "ratio": -0.006631005498672246
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.03570349113524898,
+          "average_cross_covariance_trace": 0.02279812536009691
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.04366886572712303,
+          "average_cross_covariance_trace": 0.030574572449972828
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.7595278755948204e-05,
+          "allowance": 0.00024642617125762397,
+          "ratio": -0.11198193201280952,
+          "variance_ratio": 0.9704969990991034,
+          "model_variance": 0.0038264937552800926,
+          "reference_variance": 0.0039428187401219835
+        },
+        "momentum": {
+          "error": 1.0118411795910461e-05,
+          "allowance": 0.0001108151988625565,
+          "ratio": 0.09130888090956074,
+          "variance_ratio": 0.9189509713150044,
+          "model_variance": 0.0016293397540993865,
+          "reference_variance": 0.001773043181800904
+        },
+        "energy": {
+          "error": 3.134822492451089e-05,
+          "allowance": 0.0001547136072746927,
+          "ratio": 0.2026209942145062,
+          "variance_ratio": 0.8287323881568486,
+          "model_variance": 0.00205145883579387,
+          "reference_variance": 0.002475417716395083
+        },
+        "law": {
+          "error": 0.0011611227360123766,
+          "allowance": 0.017270602355520265,
+          "ratio": 0.06723116612323847
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.09186313488360162,
+          "average_cross_covariance_trace": 0.07815558850162617
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08313611971943974,
+          "average_cross_covariance_trace": 0.06930464837417417
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.303884929801384e-05,
+          "allowance": 0.0002658316346749717,
+          "ratio": 0.04904927629834667,
+          "variance_ratio": 0.8786483826229323,
+          "model_variance": 0.0037371605737147855,
+          "reference_variance": 0.004253306154799547
+        },
+        "momentum": {
+          "error": -1.912415875653098e-05,
+          "allowance": 0.00013957154975300593,
+          "ratio": -0.1370204657781204,
+          "variance_ratio": 0.9263367988197443,
+          "model_variance": 0.002068644201672163,
+          "reference_variance": 0.002233144796048095
+        },
+        "energy": {
+          "error": 1.4041155135603538e-05,
+          "allowance": 0.00016731512718740408,
+          "ratio": 0.08392041635229139,
+          "variance_ratio": 0.9420165542986654,
+          "model_variance": 0.0025218179135219412,
+          "reference_variance": 0.002677042034998465
+        },
+        "law": {
+          "error": -0.001368248416921708,
+          "allowance": 0.02138747498705848,
+          "ratio": -0.06397428484426668
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.18121593413834955,
+          "average_cross_covariance_trace": 0.1683057868064643
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.17859250840280663,
+          "average_cross_covariance_trace": 0.16559610884952003
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.1297757608637346e-05,
+          "allowance": 0.0005002592674631461,
+          "ratio": -0.08255270875452544,
+          "variance_ratio": 0.48931288344126284,
+          "model_variance": 0.003916532874089695,
+          "reference_variance": 0.008004148279410338
+        },
+        "momentum": {
+          "error": -4.2361692770002154e-05,
+          "allowance": 0.00026928834171225107,
+          "ratio": -0.1573097910613148,
+          "variance_ratio": 0.6569701214750128,
+          "model_variance": 0.002830630313064037,
+          "reference_variance": 0.004308613467396017
+        },
+        "energy": {
+          "error": -5.67780065864894e-05,
+          "allowance": 0.0003182365721356943,
+          "ratio": -0.17841446130924127,
+          "variance_ratio": 0.6406644354906438,
+          "model_variance": 0.003262125661436674,
+          "reference_variance": 0.005091785154171109
+        },
+        "law": {
+          "error": -0.002708807401932578,
+          "allowance": 0.027061398406019378,
+          "ratio": -0.10009857440811509
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.33572215558582974,
+          "average_cross_covariance_trace": 0.32315188682477164
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.24655256613607787,
+          "average_cross_covariance_trace": 0.23395363016345735
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -8.814893280427926e-06,
+          "allowance": 0.0004922517689690082,
+          "ratio": -0.017907286141175666,
+          "variance_ratio": 0.5026491924106777,
+          "model_variance": 0.003958879266159992,
+          "reference_variance": 0.007876028303504132
+        },
+        "momentum": {
+          "error": 5.58533944127334e-05,
+          "allowance": 0.00036485847586695947,
+          "ratio": 0.1530823541374973,
+          "variance_ratio": 0.8024609739350039,
+          "model_variance": 0.004684555006282263,
+          "reference_variance": 0.0058377356138713515
+        },
+        "energy": {
+          "error": -3.5301627226040562e-06,
+          "allowance": 0.00039642721451981747,
+          "ratio": -0.008904945456078376,
+          "variance_ratio": 1.0009953811964094,
+          "model_variance": 0.006349148971438327,
+          "reference_variance": 0.0063428354323170795
+        },
+        "law": {
+          "error": 0.003280441452211791,
+          "allowance": 0.034924121813039374,
+          "ratio": 0.09393053516916194
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.7049742646408589,
+          "average_cross_covariance_trace": 0.693006516809604
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.5300289637128134,
+          "average_cross_covariance_trace": 0.5184580244860085
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 8.792205336982694e-06,
+          "allowance": 0.0005155426941232694,
+          "ratio": 0.01705427200735469,
+          "variance_ratio": 0.4533103103291839,
+          "model_variance": 0.0037392130985754047,
+          "reference_variance": 0.00824868310597231
+        },
+        "momentum": {
+          "error": 0.00042816684795984894,
+          "allowance": 0.0005480674043302764,
+          "ratio": 0.7812302730958016,
+          "variance_ratio": 1.7188692388425697,
+          "model_variance": 0.01507289923384968,
+          "reference_variance": 0.008769078469284422
+        },
+        "energy": {
+          "error": -0.0004780721838557664,
+          "allowance": 0.0007863551131316798,
+          "ratio": -0.6079596557232666,
+          "variance_ratio": 21.140205345570145,
+          "model_variance": 0.265979337058284,
+          "reference_variance": 0.012581681810106876
+        },
+        "law": {
+          "error": 0.014744427219222145,
+          "allowance": 0.049044426392862835,
+          "ratio": 0.30063410470160623
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.7790945134634892,
+          "average_cross_covariance_trace": 2.7691747199712067
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.2191612613924505,
+          "average_cross_covariance_trace": 1.210458582540591
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": false,
+      "scores": null,
+      "key": "N256_fourier3d_ic2_rate20/j3",
+      "calls": 42,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 7.56318330518149e-05,
+          "allowance": 0.00034662451291112684,
+          "ratio": 0.21819528116064488,
+          "variance_ratio": 0.6799763889064327,
+          "model_variance": 0.0037711437535321475,
+          "reference_variance": 0.0055459922065780294
+        },
+        "momentum": {
+          "error": 1.080215129383603e-06,
+          "allowance": 0.0001508557550393102,
+          "ratio": 0.007160582830281277,
+          "variance_ratio": 0.674835836318189,
+          "model_variance": 0.001628845913845836,
+          "reference_variance": 0.0024136920806289634
+        },
+        "energy": {
+          "error": 1.110891258648639e-05,
+          "allowance": 0.00021380859563503778,
+          "ratio": 0.051957277739426495,
+          "variance_ratio": 0.6228987505138949,
+          "model_variance": 0.00213089771312313,
+          "reference_variance": 0.0034209375301606044
+        },
+        "law": {
+          "error": 0.0007030998436120817,
+          "allowance": 0.01859563126144617,
+          "ratio": 0.03780994760149928
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.0873529485552543,
+          "average_cross_covariance_trace": 0.07351657845241374
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.08838936534096095,
+          "average_cross_covariance_trace": 0.07403331003696738
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -5.9160598822488635e-05,
+          "allowance": 0.0003517362698890699,
+          "ratio": -0.1681959009832754,
+          "variance_ratio": 0.6880475252151789,
+          "model_variance": 0.0038721803204094848,
+          "reference_variance": 0.005627780318225119
+        },
+        "momentum": {
+          "error": -1.0878925900867553e-05,
+          "allowance": 0.0001702176366477497,
+          "ratio": -0.06391186081017283,
+          "variance_ratio": 0.7760567217436529,
+          "model_variance": 0.0021135766572768786,
+          "reference_variance": 0.002723482186363995
+        },
+        "energy": {
+          "error": -3.8968906968552084e-05,
+          "allowance": 0.00022636565509908158,
+          "ratio": -0.17215026259833968,
+          "variance_ratio": 0.7369047370670982,
+          "model_variance": 0.0026689587768289626,
+          "reference_variance": 0.0036218504815853053
+        },
+        "law": {
+          "error": -0.0012227066338005854,
+          "allowance": 0.022494189726957093,
+          "ratio": -0.054356553787545
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.19634123458816552,
+          "average_cross_covariance_trace": 0.18277370598203613
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.16496982196675442,
+          "average_cross_covariance_trace": 0.1509712161092234
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 8.978449742868348e-05,
+          "allowance": 0.0003694255146528239,
+          "ratio": 0.24303816024472627,
+          "variance_ratio": 0.6214651090135136,
+          "model_variance": 0.003673361083777449,
+          "reference_variance": 0.005910808234445182
+        },
+        "momentum": {
+          "error": -1.6301256814673963e-05,
+          "allowance": 0.0002446736234390749,
+          "ratio": -0.06662449587146883,
+          "variance_ratio": 0.874428764237409,
+          "model_variance": 0.0034231944669651103,
+          "reference_variance": 0.003914777975025198
+        },
+        "energy": {
+          "error": -2.868506121263079e-05,
+          "allowance": 0.00029722756603972134,
+          "ratio": -0.09650875117282134,
+          "variance_ratio": 0.6249853157952853,
+          "model_variance": 0.002972205827590388,
+          "reference_variance": 0.004755641056635541
+        },
+        "law": {
+          "error": -0.0015878114958346456,
+          "allowance": 0.0301428008036822,
+          "ratio": -0.052676309218109583
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.45566575415987115,
+          "average_cross_covariance_trace": 0.4431602902693163
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.36921328762697914,
+          "average_cross_covariance_trace": 0.3558240339645211
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "fourier3d",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 4.2936327319005217e-05,
+          "allowance": 0.00032881133945982226,
+          "ratio": 0.13058043372087427,
+          "variance_ratio": 0.7793822996907565,
+          "model_variance": 0.004100315806601508,
+          "reference_variance": 0.005260981431357156
+        },
+        "momentum": {
+          "error": 0.00013677334755458242,
+          "allowance": 0.0003720263623995236,
+          "ratio": 0.36764423540421004,
+          "variance_ratio": 0.8157424807074118,
+          "model_variance": 0.004855643324037472,
+          "reference_variance": 0.005952421798392378
+        },
+        "energy": {
+          "error": 0.00034838710311441753,
+          "allowance": 0.0005528571682454351,
+          "ratio": 0.6301575219148733,
+          "variance_ratio": 0.45004381024447626,
+          "model_variance": 0.003980959144290353,
+          "reference_variance": 0.008845714691926961
+        },
+        "law": {
+          "error": 0.007348821793794924,
+          "allowance": 0.04150253347007126,
+          "ratio": 0.17706923359496554
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.7681564005211686,
+          "average_cross_covariance_trace": 0.7581640783799014
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.8146727303189106,
+          "average_cross_covariance_trace": 0.8020560755395435
+        }
+      },
+      "key": "N256_fourier3d_ic2_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.176869347891794e-05,
+          "allowance": 0.00019444006520097644,
+          "ratio": 0.06052607247767391,
+          "variance_ratio": 0.9311991510216209,
+          "model_variance": 0.002896998778235806,
+          "reference_variance": 0.003111041043215623
+        },
+        "momentum": {
+          "error": -8.799400468049071e-07,
+          "allowance": 7.942297165993944e-05,
+          "ratio": -0.011079162972804561,
+          "variance_ratio": 0.9314345856640533,
+          "model_variance": 0.0011836368432045366,
+          "reference_variance": 0.001270767546559031
+        },
+        "energy": {
+          "error": -8.148983251660542e-07,
+          "allowance": 0.0001429983638580621,
+          "ratio": -0.0056986548879322104,
+          "variance_ratio": 0.8526098286500116,
+          "model_variance": 0.0019507489681000693,
+          "reference_variance": 0.0022879738217289934
+        },
+        "law": {
+          "error": 0.0007086317359061012,
+          "allowance": 0.012909312523567957,
+          "ratio": 0.054893065344291864
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.014456680866267396,
+          "average_cross_covariance_trace": 0.005731295319197532
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.017521067057245363,
+          "average_cross_covariance_trace": 0.008493862632992483
+        }
+      },
+      "key": "N256_slabsT_ic0_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.7360070600121974e-05,
+          "allowance": 0.00024908816890946417,
+          "ratio": -0.19013376190234027,
+          "variance_ratio": 0.8908521678866416,
+          "model_variance": 0.003550411764286562,
+          "reference_variance": 0.003985410702551427
+        },
+        "momentum": {
+          "error": -3.8999729597322835e-06,
+          "allowance": 9.922079109154458e-05,
+          "ratio": -0.039306005493687624,
+          "variance_ratio": 0.8285198100121884,
+          "model_variance": 0.001315302255750809,
+          "reference_variance": 0.0015875326574647133
+        },
+        "energy": {
+          "error": 3.193353697809683e-06,
+          "allowance": 0.00015625227142687133,
+          "ratio": 0.020437166568194342,
+          "variance_ratio": 0.826032231894093,
+          "model_variance": 0.0020651106000841623,
+          "reference_variance": 0.0025000363428299413
+        },
+        "law": {
+          "error": 0.0007560259730050867,
+          "allowance": 0.015496101340378194,
+          "ratio": 0.04878814073286354
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.027697614487565,
+          "average_cross_covariance_trace": 0.01640874558319442
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.03929759105689632,
+          "average_cross_covariance_trace": 0.02786335469294306
+        }
+      },
+      "key": "N256_slabsT_ic0_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 7.308651926753312e-05,
+          "allowance": 0.00024368738735539738,
+          "ratio": 0.2999191712821092,
+          "variance_ratio": 0.988634964396261,
+          "model_variance": 0.0038546859443507383,
+          "reference_variance": 0.003898998197686358
+        },
+        "momentum": {
+          "error": -6.299543313814838e-06,
+          "allowance": 0.00011638166325490744,
+          "ratio": -0.05412831487050609,
+          "variance_ratio": 0.8794666450564133,
+          "model_variance": 0.001637660654862059,
+          "reference_variance": 0.001862106612078519
+        },
+        "energy": {
+          "error": -1.3863289616888319e-05,
+          "allowance": 0.00015057846255476633,
+          "ratio": -0.09206688248557561,
+          "variance_ratio": 0.8865865786605287,
+          "model_variance": 0.002136013502982285,
+          "reference_variance": 0.0024092554008762613
+        },
+        "law": {
+          "error": -0.0010173686352519251,
+          "allowance": 0.018702223153956553,
+          "ratio": -0.05439827270142991
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.07838372918832463,
+          "average_cross_covariance_trace": 0.06644251679910793
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.09121932560038684,
+          "average_cross_covariance_trace": 0.07924744319989216
+        }
+      },
+      "key": "N256_slabsT_ic0_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.042387832736804e-05,
+          "allowance": 0.00024952552514462457,
+          "ratio": -0.16200297866896957,
+          "variance_ratio": 0.9007270699411052,
+          "model_variance": 0.003596070322224532,
+          "reference_variance": 0.003992408402313993
+        },
+        "momentum": {
+          "error": 4.03520567287127e-05,
+          "allowance": 0.00015062039260849567,
+          "ratio": 0.2679056668880085,
+          "variance_ratio": 0.8778447899234215,
+          "model_variance": 0.0021155412305214104,
+          "reference_variance": 0.0024099262817359308
+        },
+        "energy": {
+          "error": -2.5585702018485627e-05,
+          "allowance": 0.0001959447646474773,
+          "ratio": -0.13057609405648915,
+          "variance_ratio": 0.7876556440687489,
+          "model_variance": 0.0024693919968049303,
+          "reference_variance": 0.0031351162343596366
+        },
+        "law": {
+          "error": 0.0013766710606104293,
+          "allowance": 0.02298605424895299,
+          "ratio": 0.059891577984644166
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1659665894969787,
+          "average_cross_covariance_trace": 0.15452253979746008
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.17000413280251758,
+          "average_cross_covariance_trace": 0.15804867678206444
+        }
+      },
+      "key": "N256_slabsT_ic0_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -7.924905651984314e-05,
+          "allowance": 0.0004873444511922579,
+          "ratio": -0.1626140532142415,
+          "variance_ratio": 0.48247559391102646,
+          "model_variance": 0.003762108856451646,
+          "reference_variance": 0.007797511219076126
+        },
+        "momentum": {
+          "error": 6.378645803016215e-05,
+          "allowance": 0.00028536188093599503,
+          "ratio": 0.22352830665728993,
+          "variance_ratio": 0.6303381114164158,
+          "model_variance": 0.0028779915055908993,
+          "reference_variance": 0.0045657900949759205
+        },
+        "energy": {
+          "error": 4.687300943774201e-05,
+          "allowance": 0.00036572185218146884,
+          "ratio": 0.12816573348885896,
+          "variance_ratio": 0.700540558671883,
+          "model_variance": 0.004099247850331552,
+          "reference_variance": 0.0058515496349035015
+        },
+        "law": {
+          "error": 0.004267225483803538,
+          "allowance": 0.02813255922588341,
+          "ratio": 0.1516828045945237
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.2940343334965151,
+          "average_cross_covariance_trace": 0.28211753247664145
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.23985772423872398,
+          "average_cross_covariance_trace": 0.2288476301443365
+        }
+      },
+      "key": "N256_slabsT_ic0_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.00013023290638225,
+          "allowance": 0.0004777074858368848,
+          "ratio": 0.27262061040156815,
+          "variance_ratio": 0.4619899279065136,
+          "model_variance": 0.0035311367510749486,
+          "reference_variance": 0.007643319773390157
+        },
+        "momentum": {
+          "error": 4.775142480955297e-05,
+          "allowance": 0.0003810972432053882,
+          "ratio": 0.12529984317891762,
+          "variance_ratio": 0.8744825620180828,
+          "model_variance": 0.00533220629786042,
+          "reference_variance": 0.006097555891286211
+        },
+        "energy": {
+          "error": 0.0008025279374623807,
+          "allowance": 0.00047364912349179516,
+          "ratio": 1.6943511507971418,
+          "variance_ratio": 1.5733139095552362,
+          "model_variance": 0.011923180067812594,
+          "reference_variance": 0.007578385975868723
+        },
+        "law": {
+          "error": 0.005035350097924551,
+          "allowance": 0.036226417775722206,
+          "ratio": 0.13899663303996573
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.6947368707131671,
+          "average_cross_covariance_trace": 0.6821460882121035
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.4871494160092568,
+          "average_cross_covariance_trace": 0.4765849045779776
+        }
+      },
+      "key": "N256_slabsT_ic0_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -4.400468783441304e-05,
+          "allowance": 0.0004818437046421398,
+          "ratio": -0.09132564649172879,
+          "variance_ratio": 0.4929681471906122,
+          "model_variance": 0.00380053757300634,
+          "reference_variance": 0.007709499274274237
+        },
+        "momentum": {
+          "error": 6.160077830781816e-05,
+          "allowance": 0.000619551269135236,
+          "ratio": 0.09942805604094712,
+          "variance_ratio": 1.6868690899189143,
+          "model_variance": 0.01672163016838822,
+          "reference_variance": 0.009912820306163776
+        },
+        "energy": {
+          "error": 0.005748368033778452,
+          "allowance": 0.0010066225120203111,
+          "ratio": 5.710549848762437,
+          "variance_ratio": 10.067956700495271,
+          "model_variance": 0.16215410983622838,
+          "reference_variance": 0.016105960192324978
+        },
+        "law": {
+          "error": 0.04030110865035186,
+          "allowance": 0.05169509425539939,
+          "ratio": 0.779592517062536
+        },
+        "model_moments": {
+          "mean_variance_trace": 2.597667947145811,
+          "average_cross_covariance_trace": 2.5847157969718793
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.1490093098524123,
+          "average_cross_covariance_trace": 1.1402546661868638
+        }
+      },
+      "key": "N256_slabsT_ic0_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": false,
+      "scores": null,
+      "key": "N256_slabsT_ic0_rate20/j3",
+      "calls": 47,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.293062792304117e-05,
+          "allowance": 0.00033732276720288584,
+          "ratio": 0.09762349632106139,
+          "variance_ratio": 0.6591543670385963,
+          "model_variance": 0.003557564401653216,
+          "reference_variance": 0.005397164275246173
+        },
+        "momentum": {
+          "error": -1.6951436921795e-05,
+          "allowance": 0.0001494718891232031,
+          "ratio": -0.11340886250405705,
+          "variance_ratio": 0.6755862417723277,
+          "model_variance": 0.0016156984291736778,
+          "reference_variance": 0.0023915502259712496
+        },
+        "energy": {
+          "error": 2.2936231144072292e-05,
+          "allowance": 0.00019974005262903628,
+          "ratio": 0.11483040502983248,
+          "variance_ratio": 0.7881015843144088,
+          "model_variance": 0.0025186472308477903,
+          "reference_variance": 0.0031958408420645805
+        },
+        "law": {
+          "error": -0.0005994102142597435,
+          "allowance": 0.01853528934634873,
+          "ratio": -0.032338864695296565
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.06906887177055031,
+          "average_cross_covariance_trace": 0.05655721759753282
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07142863874605215,
+          "average_cross_covariance_trace": 0.059217900435419094
+        }
+      },
+      "key": "N256_slabsT_ic0_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -7.428166216219998e-06,
+          "allowance": 0.0003430071939462608,
+          "ratio": -0.021656007067256365,
+          "variance_ratio": 0.6883765922843841,
+          "model_variance": 0.0037778899727640932,
+          "reference_variance": 0.005488115103140173
+        },
+        "momentum": {
+          "error": -2.3242128981120928e-05,
+          "allowance": 0.00017678273462472206,
+          "ratio": -0.13147284450859859,
+          "variance_ratio": 0.7819242521874918,
+          "model_variance": 0.0022116913211375298,
+          "reference_variance": 0.002828523753995553
+        },
+        "energy": {
+          "error": -2.588309924129689e-05,
+          "allowance": 0.0002497439516210327,
+          "ratio": -0.10363854288880842,
+          "variance_ratio": 0.7036905220632392,
+          "model_variance": 0.002811879227173454,
+          "reference_variance": 0.003995903225936523
+        },
+        "law": {
+          "error": -0.0017361774198968727,
+          "allowance": 0.022087509194825963,
+          "ratio": -0.07860449109868736
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1783111346960584,
+          "average_cross_covariance_trace": 0.166158241215429
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.13220321618031206,
+          "average_cross_covariance_trace": 0.11992371119046762
+        }
+      },
+      "key": "N256_slabsT_ic0_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -7.018457833884938e-05,
+          "allowance": 0.00034219695222865683,
+          "ratio": -0.2050999515973242,
+          "variance_ratio": 0.6960260160761346,
+          "model_variance": 0.0038108477019697176,
+          "reference_variance": 0.005475151235658509
+        },
+        "momentum": {
+          "error": -6.23057769490015e-05,
+          "allowance": 0.0002416206150890564,
+          "ratio": -0.2578661465870239,
+          "variance_ratio": 1.125128341936056,
+          "model_variance": 0.004349667232523521,
+          "reference_variance": 0.0038659298414249026
+        },
+        "energy": {
+          "error": 0.00016685096482929278,
+          "allowance": 0.00030292187611859374,
+          "ratio": 0.5508052669130133,
+          "variance_ratio": 1.1781111838865694,
+          "model_variance": 0.005710010401587475,
+          "reference_variance": 0.0048467500178975
+        },
+        "law": {
+          "error": -0.001468013440915017,
+          "allowance": 0.03012076400232813,
+          "ratio": -0.04873758981683033
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5249740805482846,
+          "average_cross_covariance_trace": 0.5128351779657185
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3282971537265483,
+          "average_cross_covariance_trace": 0.3170795876579881
+        }
+      },
+      "key": "N256_slabsT_ic0_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 0,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.305134957049003e-05,
+          "allowance": 0.0003582286344303351,
+          "ratio": 0.09226328214395588,
+          "variance_ratio": 0.6282374748673071,
+          "model_variance": 0.003600842443514838,
+          "reference_variance": 0.005731658150885361
+        },
+        "momentum": {
+          "error": -3.167017744959762e-05,
+          "allowance": 0.0003688326765287706,
+          "ratio": -0.0858659751832677,
+          "variance_ratio": 1.2842822052553506,
+          "model_variance": 0.0075789638909216465,
+          "reference_variance": 0.0059013228244603295
+        },
+        "energy": {
+          "error": 0.0006623854280624214,
+          "allowance": 0.0005334840195483848,
+          "ratio": 1.2416218739282139,
+          "variance_ratio": 1.076519127377333,
+          "model_variance": 0.009188892019103667,
+          "reference_variance": 0.008535744312774157
+        },
+        "law": {
+          "error": 0.0016608493006529113,
+          "allowance": 0.040969692121340835,
+          "ratio": 0.04053848624817432
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.0890221937627123,
+          "average_cross_covariance_trace": 1.07739629380159
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.6732138607366587,
+          "average_cross_covariance_trace": 0.6630163897583901
+        }
+      },
+      "key": "N256_slabsT_ic0_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -6.726598977599318e-05,
+          "allowance": 0.0002112425113647101,
+          "ratio": -0.3184301745961469,
+          "variance_ratio": 0.8439726548214895,
+          "model_variance": 0.0028525264500421288,
+          "reference_variance": 0.0033798801818353615
+        },
+        "momentum": {
+          "error": 6.518612911438021e-06,
+          "allowance": 8.035849467356858e-05,
+          "ratio": 0.08111915159583141,
+          "variance_ratio": 0.8285174133041648,
+          "model_variance": 0.0010652545943033848,
+          "reference_variance": 0.0012857359147770973
+        },
+        "energy": {
+          "error": 1.6253278353141408e-05,
+          "allowance": 0.0001418398459746766,
+          "ratio": 0.1145889453097911,
+          "variance_ratio": 0.8945758158191847,
+          "model_variance": 0.002030183934855421,
+          "reference_variance": 0.0022694375355948255
+        },
+        "law": {
+          "error": 0.00031392743938854495,
+          "allowance": 0.01292340983032633,
+          "ratio": 0.0242913784759713
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01183353362200179,
+          "average_cross_covariance_trace": 0.003951317113485705
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.013468987749524325,
+          "average_cross_covariance_trace": 0.005299872309861433
+        }
+      },
+      "key": "N256_slabsT_ic1_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 6.190164224665949e-05,
+          "allowance": 0.00025602217035505646,
+          "ratio": 0.24178235096129802,
+          "variance_ratio": 0.8526007949267118,
+          "model_variance": 0.003492555295417331,
+          "reference_variance": 0.004096354725680903
+        },
+        "momentum": {
+          "error": 6.6163748485273594e-06,
+          "allowance": 9.506260781585e-05,
+          "ratio": 0.06960018245390694,
+          "variance_ratio": 0.8956481677410155,
+          "model_variance": 0.0013622824081751808,
+          "reference_variance": 0.0015210017250536
+        },
+        "energy": {
+          "error": -1.8631706286961586e-05,
+          "allowance": 0.00016245781136886355,
+          "ratio": -0.11468642923335919,
+          "variance_ratio": 0.8186697595733914,
+          "model_variance": 0.0021279887579866703,
+          "reference_variance": 0.002599324981901817
+        },
+        "law": {
+          "error": 0.0006125654785293366,
+          "allowance": 0.015211823354259878,
+          "ratio": 0.04026903706831406
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.02307332361740974,
+          "average_cross_covariance_trace": 0.012887192329336905
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.027542460596757714,
+          "average_cross_covariance_trace": 0.01725642771611915
+        }
+      },
+      "key": "N256_slabsT_ic1_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 1.7035860266197527e-05,
+          "allowance": 0.0002639344610822482,
+          "ratio": 0.06454579745419736,
+          "variance_ratio": 0.8748066207445271,
+          "model_variance": 0.003694265823958231,
+          "reference_variance": 0.004222951377315971
+        },
+        "momentum": {
+          "error": -1.3640608875732458e-05,
+          "allowance": 0.000114734219780785,
+          "ratio": -0.11888875787707151,
+          "variance_ratio": 0.9053037119628015,
+          "model_variance": 0.0016619090409072087,
+          "reference_variance": 0.00183574751649256
+        },
+        "energy": {
+          "error": -4.862399392699274e-06,
+          "allowance": 0.00015150911576260868,
+          "ratio": -0.032093114452056475,
+          "variance_ratio": 0.9203216017301675,
+          "model_variance": 0.0022309937935258463,
+          "reference_variance": 0.002424145852201739
+        },
+        "law": {
+          "error": 2.024138129663733e-05,
+          "allowance": 0.018277209794082403,
+          "ratio": 0.001107465610160631
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.061795713179784044,
+          "average_cross_covariance_trace": 0.05091995194392054
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07354961788416053,
+          "average_cross_covariance_trace": 0.06296162400496699
+        }
+      },
+      "key": "N256_slabsT_ic1_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 7.050093889691877e-05,
+          "allowance": 0.0002556575931532502,
+          "ratio": 0.27576313313197004,
+          "variance_ratio": 0.8553571196992937,
+          "model_variance": 0.003498856680141088,
+          "reference_variance": 0.004090521490452003
+        },
+        "momentum": {
+          "error": -1.2405086241572383e-06,
+          "allowance": 0.00014171026073461006,
+          "ratio": -0.008753837708903936,
+          "variance_ratio": 0.8348128322841308,
+          "model_variance": 0.0018928247060413196,
+          "reference_variance": 0.002267364171753761
+        },
+        "energy": {
+          "error": 2.7030098673213267e-05,
+          "allowance": 0.00017824550207609278,
+          "ratio": 0.15164533387032764,
+          "variance_ratio": 0.9142847703045869,
+          "model_variance": 0.00260747436677546,
+          "reference_variance": 0.0028519280332174844
+        },
+        "law": {
+          "error": 0.0003270631687088965,
+          "allowance": 0.02258285488463451,
+          "ratio": 0.014482808767080727
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.11777717121507553,
+          "average_cross_covariance_trace": 0.10733591982911293
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.14892259599827568,
+          "average_cross_covariance_trace": 0.1382651988000913
+        }
+      },
+      "key": "N256_slabsT_ic1_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.0002122715965987403,
+          "allowance": 0.0005038770236620892,
+          "ratio": 0.421276594546796,
+          "variance_ratio": 0.4733083737346861,
+          "model_variance": 0.0038158274341084384,
+          "reference_variance": 0.008062032378593428
+        },
+        "momentum": {
+          "error": 9.293547479264212e-05,
+          "allowance": 0.00035859075992654996,
+          "ratio": 0.2591686266865272,
+          "variance_ratio": 0.4615226935623482,
+          "model_variance": 0.002647964374525931,
+          "reference_variance": 0.005737452158824799
+        },
+        "energy": {
+          "error": 0.00016429967207265823,
+          "allowance": 0.0005245405330551775,
+          "ratio": 0.3132258838334143,
+          "variance_ratio": 0.39389532902202506,
+          "model_variance": 0.0033058250536505207,
+          "reference_variance": 0.00839264852888284
+        },
+        "law": {
+          "error": 0.004974858118239611,
+          "allowance": 0.030630353683850482,
+          "ratio": 0.16241595410837684
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.23511367283289406,
+          "average_cross_covariance_trace": 0.2249213474615095
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.26806947853034313,
+          "average_cross_covariance_trace": 0.2567381563401016
+        }
+      },
+      "key": "N256_slabsT_ic1_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.0216159349343003e-05,
+          "allowance": 0.00045023387959177525,
+          "ratio": 0.06711214042075163,
+          "variance_ratio": 0.5188006929541286,
+          "model_variance": 0.003737306379578219,
+          "reference_variance": 0.007203742073468404
+        },
+        "momentum": {
+          "error": 0.0001819738235452904,
+          "allowance": 0.0004376607988577913,
+          "ratio": 0.4157873495186371,
+          "variance_ratio": 0.5475156498753171,
+          "model_variance": 0.0038340181873851844,
+          "reference_variance": 0.007002572781724661
+        },
+        "energy": {
+          "error": 0.0005434228037825853,
+          "allowance": 0.0007983573093494874,
+          "ratio": 0.6806761802248341,
+          "variance_ratio": 0.3220579102177382,
+          "model_variance": 0.0041138765864984364,
+          "reference_variance": 0.012773716949591798
+        },
+        "law": {
+          "error": 0.011964560577991556,
+          "allowance": 0.038886496412943825,
+          "ratio": 0.3076790578132159
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.4347801879592852,
+          "average_cross_covariance_trace": 0.42597034344127116
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.5100109214283339,
+          "average_cross_covariance_trace": 0.49890787053046626
+        }
+      },
+      "key": "N256_slabsT_ic1_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -1.472047212013191e-07,
+          "allowance": 0.0004894798620199874,
+          "ratio": -0.00030073703255908035,
+          "variance_ratio": 0.514430178040819,
+          "model_variance": 0.004028851401061403,
+          "reference_variance": 0.007831677792319799
+        },
+        "momentum": {
+          "error": 0.0009583343596392056,
+          "allowance": 0.0006935923449993601,
+          "ratio": 1.381696851974469,
+          "variance_ratio": 0.8105152159465999,
+          "model_variance": 0.00899467438857704,
+          "reference_variance": 0.011097477519989761
+        },
+        "energy": {
+          "error": -0.00033241067200545535,
+          "allowance": 0.0009930130958204044,
+          "ratio": -0.3347495349301767,
+          "variance_ratio": 1.1046361645069254,
+          "model_variance": 0.01755069083955519,
+          "reference_variance": 0.01588820953312647
+        },
+        "law": {
+          "error": 0.04976751034472815,
+          "allowance": 0.05381060048490003,
+          "ratio": 0.9248644299870539
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.2275366057151684,
+          "average_cross_covariance_trace": 1.220340231209934
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.202215161187636,
+          "average_cross_covariance_trace": 1.1942191511023728
+        }
+      },
+      "key": "N256_slabsT_ic1_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 5.268934625100868e-06,
+          "allowance": 0.00044890221437695406,
+          "ratio": 0.011737377220145357,
+          "variance_ratio": 0.5272606423663715,
+          "model_variance": 0.0037870155185932707,
+          "reference_variance": 0.007182435430031265
+        },
+        "momentum": {
+          "error": -0.12466779667154697,
+          "allowance": 0.000989214698286122,
+          "ratio": -126.02703628195368,
+          "variance_ratio": 10950.651962764525,
+          "model_variance": 173.32073403811904,
+          "reference_variance": 0.015827435172577953
+        },
+        "energy": {
+          "error": 320.2260063118455,
+          "allowance": 0.0020095910263976044,
+          "ratio": 159348.8436728756,
+          "variance_ratio": 5064599399.886507,
+          "model_variance": 162844376.10096988,
+          "reference_variance": 0.03215345642236167
+        },
+        "law": {
+          "error": 0.11681251876126486,
+          "allowance": 0.06899122911269193,
+          "ratio": 1.6931502781384065
+        },
+        "model_moments": {
+          "mean_variance_trace": 25518.274142218797,
+          "average_cross_covariance_trace": 25469.090387624292
+        },
+        "reference_moments": {
+          "mean_variance_trace": 2.025258960556003,
+          "average_cross_covariance_trace": 2.0190301911444086
+        }
+      },
+      "key": "N256_slabsT_ic1_rate20/j3",
+      "calls": 50,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -3.465022806254731e-05,
+          "allowance": 0.0003371720802805444,
+          "ratio": -0.10276719244878327,
+          "variance_ratio": 0.721633605520225,
+          "model_variance": 0.0038930352635776645,
+          "reference_variance": 0.005394753284488711
+        },
+        "momentum": {
+          "error": 1.4248548216959516e-05,
+          "allowance": 0.00015531910770055638,
+          "ratio": 0.09173725260146132,
+          "variance_ratio": 0.7190643765173974,
+          "model_variance": 0.0017869509974390253,
+          "reference_variance": 0.002485105723208902
+        },
+        "energy": {
+          "error": 8.330944664354326e-06,
+          "allowance": 0.0002130270224638585,
+          "ratio": 0.039107454857130755,
+          "variance_ratio": 0.7937100298468308,
+          "model_variance": 0.0027053069497275303,
+          "reference_variance": 0.003408432359421736
+        },
+        "law": {
+          "error": 0.002461128739831675,
+          "allowance": 0.018908743414472195,
+          "ratio": 0.13015823875149735
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.07837201459006528,
+          "average_cross_covariance_trace": 0.06696539782553775
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07057966307681851,
+          "average_cross_covariance_trace": 0.059507959771442805
+        }
+      },
+      "key": "N256_slabsT_ic1_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -6.483964833026406e-06,
+          "allowance": 0.00034719293968416985,
+          "ratio": -0.018675393684343518,
+          "variance_ratio": 0.6658248839263072,
+          "model_variance": 0.0036987151802439326,
+          "reference_variance": 0.005555087034946718
+        },
+        "momentum": {
+          "error": -1.0460942685617702e-05,
+          "allowance": 0.0001757612912021727,
+          "ratio": -0.059517898475067575,
+          "variance_ratio": 0.790809911376529,
+          "model_variance": 0.002223900337904232,
+          "reference_variance": 0.002812180659234763
+        },
+        "energy": {
+          "error": 3.49389519187747e-05,
+          "allowance": 0.0002180389123878323,
+          "ratio": 0.16024181893105274,
+          "variance_ratio": 1.028028155647726,
+          "model_variance": 0.0035864022553839894,
+          "reference_variance": 0.0034886225982053167
+        },
+        "law": {
+          "error": -0.0006567940501856218,
+          "allowance": 0.02210171586150786,
+          "ratio": -0.029716880549056742
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1483166996228829,
+          "average_cross_covariance_trace": 0.13668824464334026
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.13094535874129626,
+          "average_cross_covariance_trace": 0.12011640058965817
+        }
+      },
+      "key": "N256_slabsT_ic1_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 7.246244970124724e-05,
+          "allowance": 0.00035824767563369256,
+          "ratio": 0.2022691412388672,
+          "variance_ratio": 0.642864693294608,
+          "model_variance": 0.0036848765139161598,
+          "reference_variance": 0.005731962810139081
+        },
+        "momentum": {
+          "error": -4.88443134839758e-05,
+          "allowance": 0.00025397692498409284,
+          "ratio": -0.19231791820077762,
+          "variance_ratio": 0.8095963478132125,
+          "model_variance": 0.003289900654335229,
+          "reference_variance": 0.0040636307997454855
+        },
+        "energy": {
+          "error": -2.079590488567753e-05,
+          "allowance": 0.0003064315642733546,
+          "ratio": -0.06786476104376239,
+          "variance_ratio": 0.8588409056360633,
+          "model_variance": 0.0042108153948160545,
+          "reference_variance": 0.004902905028373674
+        },
+        "law": {
+          "error": -0.0031309225475749103,
+          "allowance": 0.030535929339765233,
+          "ratio": -0.10253241395531018
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3414255857562466,
+          "average_cross_covariance_trace": 0.33106004846529025
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3255399685216094,
+          "average_cross_covariance_trace": 0.3153673738995948
+        }
+      },
+      "key": "N256_slabsT_ic1_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 1,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 2.8177613047634112e-05,
+          "allowance": 0.0003663299530916404,
+          "ratio": 0.07691867074976873,
+          "variance_ratio": 0.621039013725408,
+          "model_variance": 0.0036400830842577177,
+          "reference_variance": 0.005861279249466247
+        },
+        "momentum": {
+          "error": -0.00011771885008733275,
+          "allowance": 0.0003703888602270438,
+          "ratio": -0.3178250285798891,
+          "variance_ratio": 0.9776931149228983,
+          "model_variance": 0.005794026215809928,
+          "reference_variance": 0.005926221763632701
+        },
+        "energy": {
+          "error": -0.00010078581412349872,
+          "allowance": 0.000415299129959016,
+          "ratio": -0.24268245910711353,
+          "variance_ratio": 0.8742179442584983,
+          "model_variance": 0.005808991226321822,
+          "reference_variance": 0.006644786079344256
+        },
+        "law": {
+          "error": -0.005569144208246002,
+          "allowance": 0.04146218876113587,
+          "ratio": -0.13431862558751792
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.7325479922291702,
+          "average_cross_covariance_trace": 0.7236218612022426
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.6484750876293102,
+          "average_cross_covariance_trace": 0.6390759931457801
+        }
+      },
+      "key": "N256_slabsT_ic1_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.2557875695620855e-06,
+          "allowance": 0.00022828028711303149,
+          "ratio": 0.01426223705400372,
+          "variance_ratio": 0.795582401521834,
+          "model_variance": 0.00290585246466367,
+          "reference_variance": 0.0036524845938085038
+        },
+        "momentum": {
+          "error": 1.1193144719615438e-05,
+          "allowance": 7.762842073219936e-05,
+          "ratio": 0.14418874703414716,
+          "variance_ratio": 0.9436953182638659,
+          "model_variance": 0.0011721212353471065,
+          "reference_variance": 0.0012420547317151898
+        },
+        "energy": {
+          "error": 3.138887240777546e-05,
+          "allowance": 0.000153116683306428,
+          "ratio": 0.2049996886685288,
+          "variance_ratio": 0.8000163919000677,
+          "model_variance": 0.0019599337042962217,
+          "reference_variance": 0.002449866932902848
+        },
+        "law": {
+          "error": 0.00139586765047936,
+          "allowance": 0.013255717283483393,
+          "ratio": 0.10530306437801062
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.01347561825767641,
+          "average_cross_covariance_trace": 0.0055960919380926505
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.01634756486791898,
+          "average_cross_covariance_trace": 0.007942885736060898
+        }
+      },
+      "key": "N256_slabsT_ic2_rate1/j0",
+      "calls": 1,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.5395701293476277e-05,
+          "allowance": 0.00023457399437610226,
+          "ratio": -0.10826307221745259,
+          "variance_ratio": 1.0145508053663437,
+          "model_variance": 0.003807795758596396,
+          "reference_variance": 0.003753183910017636
+        },
+        "momentum": {
+          "error": 8.99397353186588e-06,
+          "allowance": 9.64808554443009e-05,
+          "ratio": 0.0932202921548324,
+          "variance_ratio": 0.9139803086062565,
+          "model_variance": 0.001410905632537244,
+          "reference_variance": 0.0015436936871088144
+        },
+        "energy": {
+          "error": 4.097922936519154e-05,
+          "allowance": 0.00016292530850240403,
+          "ratio": 0.2515215698645547,
+          "variance_ratio": 0.851268215220653,
+          "model_variance": 0.002219090185329852,
+          "reference_variance": 0.0026068049360384645
+        },
+        "law": {
+          "error": 0.001985244645838019,
+          "allowance": 0.015011456573069404,
+          "ratio": 0.13224863531228234
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.027929016226964795,
+          "average_cross_covariance_trace": 0.01760501657712522
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.03082013843695243,
+          "average_cross_covariance_trace": 0.020472931025246985
+        }
+      },
+      "key": "N256_slabsT_ic2_rate1/j1",
+      "calls": 2,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.00012553978621692748,
+          "allowance": 0.00026025798503675633,
+          "ratio": 0.48236670317415026,
+          "variance_ratio": 0.892267543580914,
+          "model_variance": 0.0037155160480970375,
+          "reference_variance": 0.004164127760588101
+        },
+        "momentum": {
+          "error": 3.8954993337885295e-06,
+          "allowance": 0.00011237853407718229,
+          "ratio": 0.03466408745920352,
+          "variance_ratio": 0.8983535420687533,
+          "model_variance": 0.0016152904662516928,
+          "reference_variance": 0.0017980565452349166
+        },
+        "energy": {
+          "error": -2.6732660751025523e-05,
+          "allowance": 0.0001510795095899846,
+          "ratio": -0.17694431775411118,
+          "variance_ratio": 0.8987015774634793,
+          "model_variance": 0.0021724062974548485,
+          "reference_variance": 0.0024172721534397538
+        },
+        "law": {
+          "error": 0.0016322757590143122,
+          "allowance": 0.018039778174729123,
+          "ratio": 0.090482030499736
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.06569634089096857,
+          "average_cross_covariance_trace": 0.054891740807546385
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.07485102592191324,
+          "average_cross_covariance_trace": 0.06410971950452832
+        }
+      },
+      "key": "N256_slabsT_ic2_rate1/j2",
+      "calls": 5,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 1.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 9.700280765711778e-07,
+          "allowance": 0.0002545210289785295,
+          "ratio": 0.0038111902991442253,
+          "variance_ratio": 0.869448227640797,
+          "model_variance": 0.0035406857206831104,
+          "reference_variance": 0.004072336463656472
+        },
+        "momentum": {
+          "error": -7.311061345111084e-06,
+          "allowance": 0.00014480045241704463,
+          "ratio": -0.0504905973916038,
+          "variance_ratio": 0.8573454236332091,
+          "model_variance": 0.0019863040835163435,
+          "reference_variance": 0.002316807238672714
+        },
+        "energy": {
+          "error": -2.4195008615884978e-05,
+          "allowance": 0.0001671916471917892,
+          "ratio": -0.14471421881579022,
+          "variance_ratio": 0.8236903665410964,
+          "model_variance": 0.0022034263865282322,
+          "reference_variance": 0.002675066355068627
+        },
+        "law": {
+          "error": -0.0007094092226455073,
+          "allowance": 0.02271646462201193,
+          "ratio": -0.031228856886388028
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.1365378414299089,
+          "average_cross_covariance_trace": 0.12654439716412602
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.16442317514650603,
+          "average_cross_covariance_trace": 0.15419729211969713
+        }
+      },
+      "key": "N256_slabsT_ic2_rate1/j3",
+      "calls": 10,
+      "support": {
+        "rate_min": 1.0,
+        "rate_max": 1.0,
+        "lag_max": 1.0,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.9614599550969354e-05,
+          "allowance": 0.0005100787362248829,
+          "ratio": 0.07766369530351118,
+          "variance_ratio": 0.4845313881208206,
+          "model_variance": 0.003954386529823302,
+          "reference_variance": 0.008161259779598126
+        },
+        "momentum": {
+          "error": 1.711658406202817e-05,
+          "allowance": 0.00030908595602409047,
+          "ratio": 0.055378071143077384,
+          "variance_ratio": 0.5879915174208635,
+          "model_variance": 0.002907838724737332,
+          "reference_variance": 0.0049453752963854476
+        },
+        "energy": {
+          "error": -1.5634995484557396e-05,
+          "allowance": 0.0003814464323284013,
+          "ratio": -0.040988705515265254,
+          "variance_ratio": 0.6232058068758233,
+          "model_variance": 0.003803514106226007,
+          "reference_variance": 0.006103142917254421
+        },
+        "law": {
+          "error": 0.001952863825340545,
+          "allowance": 0.02910850317911555,
+          "ratio": 0.06708911871296991
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.27318240256437426,
+          "average_cross_covariance_trace": 0.2622965693727314
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.2503335365631326,
+          "average_cross_covariance_trace": 0.2396934920875927
+        }
+      },
+      "key": "N256_slabsT_ic2_rate20/j0",
+      "calls": 5,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 3.723279202655816e-05,
+          "allowance": 0.0004640594839841224,
+          "ratio": 0.08023280056018005,
+          "variance_ratio": 0.5290299873836083,
+          "model_variance": 0.0039280221273178244,
+          "reference_variance": 0.007424951743745958
+        },
+        "momentum": {
+          "error": 3.739888007820528e-06,
+          "allowance": 0.000387387522118743,
+          "ratio": 0.00965412615090418,
+          "variance_ratio": 0.6823184002234671,
+          "model_variance": 0.004229146149737499,
+          "reference_variance": 0.006198200353899888
+        },
+        "energy": {
+          "error": -5.5113612767867615e-05,
+          "allowance": 0.000373897659590255,
+          "ratio": -0.14740293594847645,
+          "variance_ratio": 0.7089112287950322,
+          "model_variance": 0.00424096398885943,
+          "reference_variance": 0.00598236255344408
+        },
+        "law": {
+          "error": 0.001041674686363625,
+          "allowance": 0.03632637896746318,
+          "ratio": 0.02867543410524436
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5064532317019158,
+          "average_cross_covariance_trace": 0.4970808810120371
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.4829980143459093,
+          "average_cross_covariance_trace": 0.47355649028478086
+        }
+      },
+      "key": "N256_slabsT_ic2_rate20/j1",
+      "calls": 10,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 7.62462256117038e-05,
+          "allowance": 0.00046341911414058594,
+          "ratio": 0.1645297383840176,
+          "variance_ratio": 0.5188335289374778,
+          "model_variance": 0.0038469979898662406,
+          "reference_variance": 0.007414705826249375
+        },
+        "momentum": {
+          "error": 0.0004670349141751892,
+          "allowance": 0.0005006998219799409,
+          "ratio": 0.9327642904452632,
+          "variance_ratio": 1.227506249626827,
+          "model_variance": 0.009833794570678674,
+          "reference_variance": 0.008011197151679054
+        },
+        "energy": {
+          "error": 8.804576990307836e-05,
+          "allowance": 0.0005581491073449587,
+          "ratio": 0.15774596562897036,
+          "variance_ratio": 1.667979447112266,
+          "model_variance": 0.014895699831607184,
+          "reference_variance": 0.00893038571751934
+        },
+        "law": {
+          "error": 0.028884525938781547,
+          "allowance": 0.04638804384975547,
+          "ratio": 0.6226717822448943
+        },
+        "model_moments": {
+          "mean_variance_trace": 1.4211986093230204,
+          "average_cross_covariance_trace": 1.4153005759954198
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.8390761316848141,
+          "average_cross_covariance_trace": 0.8320734186096534
+        }
+      },
+      "key": "N256_slabsT_ic2_rate20/j2",
+      "calls": 25,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 20.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -7.766855758202659e-05,
+          "allowance": 0.0004444005509326783,
+          "ratio": -0.1747715150645538,
+          "variance_ratio": 0.5480523448370812,
+          "model_variance": 0.0038968762237687215,
+          "reference_variance": 0.007110408814922853
+        },
+        "momentum": {
+          "error": -0.03291918160092778,
+          "allowance": 0.0007449862156286076,
+          "ratio": -44.187638523151854,
+          "variance_ratio": 2295.3622808110936,
+          "model_variance": 27.360212145249697,
+          "reference_variance": 0.011919779450057722
+        },
+        "energy": {
+          "error": 93.30692195434462,
+          "allowance": 0.0006616147378953616,
+          "ratio": 141029.08627936532,
+          "variance_ratio": 2715242394.472299,
+          "model_variance": 28743110.162258625,
+          "reference_variance": 0.010585835806325786
+        },
+        "law": {
+          "error": 0.10041279540733028,
+          "allowance": 0.059716757402456314,
+          "ratio": 1.6814843902291323
+        },
+        "model_moments": {
+          "mean_variance_trace": 3582.6727082586867,
+          "average_cross_covariance_trace": 3533.786877938861
+        },
+        "reference_moments": {
+          "mean_variance_trace": 1.565326510542659,
+          "average_cross_covariance_trace": 1.5611614003294738
+        }
+      },
+      "key": "N256_slabsT_ic2_rate20/j3",
+      "calls": 50,
+      "support": {
+        "rate_min": 20.0,
+        "rate_max": 20.0,
+        "lag_max": 0.20000000298023224,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 1.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.8684839761146266e-05,
+          "allowance": 0.0003434996753957025,
+          "ratio": -0.08350761824767983,
+          "variance_ratio": 0.7470816097589527,
+          "model_variance": 0.004105956647140786,
+          "reference_variance": 0.00549599480633124
+        },
+        "momentum": {
+          "error": -1.2884402387720865e-05,
+          "allowance": 0.00014982974112726506,
+          "ratio": -0.08599362376777306,
+          "variance_ratio": 0.6871836259355584,
+          "model_variance": 0.0016473687164931209,
+          "reference_variance": 0.002397275858036241
+        },
+        "energy": {
+          "error": -5.50741836422598e-06,
+          "allowance": 0.0002330481855517893,
+          "ratio": -0.023632101452264215,
+          "variance_ratio": 0.6120728237906508,
+          "model_variance": 0.002282279376159539,
+          "reference_variance": 0.0037287709688286286
+        },
+        "law": {
+          "error": 0.0007208840532105798,
+          "allowance": 0.01905147938200275,
+          "ratio": 0.03783874410779738
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.07500939828143617,
+          "average_cross_covariance_trace": 0.06410568486610836
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.06699318416627083,
+          "average_cross_covariance_trace": 0.05578186783653176
+        }
+      },
+      "key": "N256_slabsT_ic2_rate5/j0",
+      "calls": 2,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 2.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -2.6860455949166372e-05,
+          "allowance": 0.00033082194056347175,
+          "ratio": -0.08119309107315059,
+          "variance_ratio": 0.7500319633480842,
+          "model_variance": 0.003970032473591103,
+          "reference_variance": 0.005293151049015548
+        },
+        "momentum": {
+          "error": -2.550557832936873e-05,
+          "allowance": 0.000171321598678262,
+          "ratio": -0.14887543967685954,
+          "variance_ratio": 0.8191139059522236,
+          "model_variance": 0.0022453104618772876,
+          "reference_variance": 0.002741145578852192
+        },
+        "energy": {
+          "error": -5.25652519209701e-05,
+          "allowance": 0.00025009011408278615,
+          "ratio": -0.21018524508157757,
+          "variance_ratio": 0.638170245642193,
+          "model_variance": 0.0025536011125903316,
+          "reference_variance": 0.004001441825324578
+        },
+        "law": {
+          "error": -0.0019842939277794347,
+          "allowance": 0.023270129018348445,
+          "ratio": -0.08527214981123754
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.15478049560960697,
+          "average_cross_covariance_trace": 0.14385364725809416
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.1396399769729264,
+          "average_cross_covariance_trace": 0.12861020867171916
+        }
+      },
+      "key": "N256_slabsT_ic2_rate5/j1",
+      "calls": 4,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 5.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": 0.00012675796557773156,
+          "allowance": 0.00037029828715218324,
+          "ratio": 0.3423131296463093,
+          "variance_ratio": 0.6285055754422281,
+          "model_variance": 0.0037237526088296693,
+          "reference_variance": 0.005924772594434932
+        },
+        "momentum": {
+          "error": -3.538389376358199e-05,
+          "allowance": 0.0002581294115887621,
+          "ratio": -0.13707811731254285,
+          "variance_ratio": 0.7808438473584772,
+          "model_variance": 0.0032249402057815822,
+          "reference_variance": 0.004130070585420194
+        },
+        "energy": {
+          "error": -3.0311888619772548e-05,
+          "allowance": 0.00029141321730216484,
+          "ratio": -0.10401686272295024,
+          "variance_ratio": 0.6500045038058602,
+          "model_variance": 0.0030307184594394075,
+          "reference_variance": 0.004662611476834637
+        },
+        "law": {
+          "error": -0.002992347022435504,
+          "allowance": 0.0315051165118179,
+          "ratio": -0.0949797161141443
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.3308598507189737,
+          "average_cross_covariance_trace": 0.3208355844957242
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.3453366806368458,
+          "average_cross_covariance_trace": 0.33546427917511634
+        }
+      },
+      "key": "N256_slabsT_ic2_rate5/j2",
+      "calls": 8,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    },
+    {
+      "role": "composition",
+      "model": "A",
+      "fit": 0,
+      "mode": "plain",
+      "N": 256,
+      "family": "slabsT",
+      "ic": 2,
+      "rate": 5.0,
+      "time": 10.0,
+      "finite": true,
+      "scores": {
+        "density": {
+          "error": -7.874111953939798e-06,
+          "allowance": 0.00035496658710368583,
+          "ratio": -0.02218268490617053,
+          "variance_ratio": 0.6794873763207665,
+          "model_variance": 0.003859125039241925,
+          "reference_variance": 0.005679465393658973
+        },
+        "momentum": {
+          "error": -5.7742601344840965e-05,
+          "allowance": 0.0003072621317639978,
+          "ratio": -0.18792618866939306,
+          "variance_ratio": 0.9559840901382104,
+          "model_variance": 0.004699803351493318,
+          "reference_variance": 0.004916194108223965
+        },
+        "energy": {
+          "error": 0.00010556754112072695,
+          "allowance": 0.0002595556084097475,
+          "ratio": 0.4067241766322103,
+          "variance_ratio": 1.1774648105518488,
+          "model_variance": 0.004889881524541651,
+          "reference_variance": 0.00415288973455596
+        },
+        "law": {
+          "error": -0.0019589026786847596,
+          "allowance": 0.037101649638245686,
+          "ratio": -0.05279826362937388
+        },
+        "model_moments": {
+          "mean_variance_trace": 0.5788541282415378,
+          "average_cross_covariance_trace": 0.5697871305663591
+        },
+        "reference_moments": {
+          "mean_variance_trace": 0.5329645136199562,
+          "average_cross_covariance_trace": 0.525066823958057
+        }
+      },
+      "key": "N256_slabsT_ic2_rate5/j3",
+      "calls": 15,
+      "support": {
+        "rate_min": 5.0,
+        "rate_max": 5.0,
+        "lag_max": 0.800000011920929,
+        "outside": 0
+      }
+    }
+  ]
+}

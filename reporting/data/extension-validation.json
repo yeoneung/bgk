@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_seal_sha256": "923258a5e13696830212dcebf497d54abc2e36d12d0e8931d423df3645be6bb6",
+  "protocol_sha256": "4912e68a0bb312d5e3a5a1aa64a418f66f98bf44b24feddb2862665f8b237a52",
+  "report_sha256": "97964e84442de7713494af0355e9b6172ea11c960933c2a4aedf08e6d1c46c18",
+  "new_training_updates": 0,
+  "additional_existing_D20_fits": 3,
+  "independent_endpoint_fields": 18,
+  "independent_composition_fields": 9,
+  "immutable_report_inputs": 19
+}

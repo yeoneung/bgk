@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-12-04T12:15:53.535033+00:00",
+  "status": "confirmation after exploratory development",
+  "purpose": "Confirm corrected exact-symmetry composition and fixed-weight D20 on new fields; preserve original campaign.",
+  "previous_data_used_for_development": [
+    "sealed original test/long",
+    "exploration confirm/confirm_long/confirm_long40"
+  ],
+  "training_updates": 0,
+  "model_selection": "All three final A and all three final D20 fits, no checkpoint or seed selection.",
+  "D20_weights": {
+    "energy": 20,
+    "momentum": 20
+  },
+  "draws": 64,
+  "families": [
+    "fourier3d",
+    "checker3d",
+    "slabsT"
+  ],
+  "endpoint": {
+    "N": [
+      256,
+      1024,
+      2048
+    ],
+    "rates": [
+      10,
+      20
+    ],
+    "collision_lags": [
+      0.5,
+      2,
+      4
+    ],
+    "inputs_per_family": 6,
+    "field_role": "operator-extension-20261204-fixed-D20-endpoint",
+    "primary": "Paired reduction of mean normalized squared energy-field bias, D20 minus A, over fixed conditions and fits.",
+    "secondary": "Law, density, energy and joint pass counts using unchanged original thresholds; per-count breakdown."
+  },
+  "composition": {
+    "N": 256,
+    "rates": [
+      1,
+      5,
+      20
+    ],
+    "times": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "inputs_per_family": 3,
+    "field_role": "operator-extension-20261204-corrected-anchor-long",
+    "primary": "Rate 20, time 10: finite outputs and distributional pass counts for corrected anchoring against plain composition.",
+    "secondary": "Density/energy/joint criteria; rates 1 and 5; all earlier observation times.",
+    "step": "min(1,4/rate,next observation-current time)",
+    "anchor": "initial mean and thermal scale, fixed for each complete rollout",
+    "transform": "a=s/s0; v_c=m0+(v-m)/a; h_c=a*h; rate_c=rate/a; v_out=m+a*(v_c_out-m0); x_out=x_c_out+(m-a*m0)*h mod 1",
+    "support": "Do not clip transformed rates/lags. Record range and out-of-training-support calls. No universal-anchor claim."
+  },
+  "statistics": {
+    "bootstrap_replicates": 1000,
+    "cluster": "continuous field, stratified by family; keep all counts/rates/lags and fixed fits together",
+    "interval": "percentile 2.5 and 97.5; diagnostic, no simultaneous coverage claim",
+    "no_adaptation": "No tuning, retraining, added variants or threshold changes after confirmation evaluation."
+  }
+}

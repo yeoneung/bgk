@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "first_call_position_max_error": 5.960464477539063e-08,
+  "first_call_velocity_max_error": 1.1920928955078125e-07,
+  "symmetry": {
+    "passed": true,
+    "position_error": 4.440892098500626e-16,
+    "velocity_error": 7.993605777301127e-15,
+    "events": 9,
+    "old_formula_error": 0.009708356566312082
+  }
+}

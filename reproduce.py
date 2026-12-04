@@ -48,12 +48,15 @@ def main():
     if args.command in ['tables', 'figures', 'report']:
         run('analyze_results.py')
         run('analyze_utility.py')
+        run('analyze_extension.py')
     if args.command in ['tables', 'report']:
         run('render_tables.py')
         run('render_utility_tables.py')
+        run('render_extension_tables.py')
     if args.command in ['figures', 'report']:
         run('make_figures.py')
         run('make_utility_figure.py')
+        run('make_extension_figure.py')
     if args.command != 'verify':
         verify()
 

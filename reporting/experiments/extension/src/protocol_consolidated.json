@@ -1,0 +1,308 @@
+{
+  "title": "One consolidated finite-particle stochastic transition operator study",
+  "date": "2026-11-19",
+  "epsilon": 0.06,
+  "training_N": [
+    64,
+    256,
+    512
+  ],
+  "heldout_N": [
+    128,
+    1024
+  ],
+  "training_rates": [
+    1,
+    5,
+    20
+  ],
+  "heldout_rate": 10,
+  "training_families": [
+    "fourier3d",
+    "bumps",
+    "anisotropic",
+    "sinusoidalT",
+    "checkerT"
+  ],
+  "heldout_families": [
+    "checker3d",
+    "shell",
+    "slabsT"
+  ],
+  "test_families": [
+    "fourier3d",
+    "bumps",
+    "sinusoidalT",
+    "checker3d",
+    "shell",
+    "slabsT"
+  ],
+  "collision_times": [
+    0.2,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "endpoint_collision_times": [
+    0.5,
+    2,
+    4
+  ],
+  "priors": {
+    "random_amplitude": [
+      0.35,
+      1.5
+    ],
+    "random_contrast_bound": "exp(3)=20.0855; for binary held-out raw fields exp(3*tanh(1))=9.82355",
+    "analytic_train_amplitude": [
+      0.75,
+      0.95
+    ],
+    "analytic_validation_test_amplitude": 0.9,
+    "analytic_train_contrast_bound": 39,
+    "analytic_test_contrast_bound": 19
+  },
+  "counts": {
+    "train_fields": 40,
+    "train_files": 360,
+    "validation_fields": 5,
+    "validation_files": 45,
+    "train_paths": 32,
+    "test_fields": 36,
+    "test_files": 540,
+    "endpoint_initial_query_records_per_fit": 1620,
+    "endpoint_six_input_averaged_cells_per_fit": 270,
+    "endpoint_A_cell_fit_comparisons": 810,
+    "large_files": 12,
+    "long_files": 27,
+    "test_paths": 64
+  },
+  "arms": {
+    "A": "Transport residual coordinates and stochastic physical moment readout",
+    "B": "Absolute periodic position coordinates in target AND decoder; same network/state size",
+    "C": "Fix physical decoded velocity mean/scale to input values; retain same four-dimensional latent flow, supervision, parameters and shared latent conditioning. This is a physical-readout intervention, NOT removal of all shared stochastic state."
+  },
+  "training": {
+    "width": 192,
+    "parameters_per_arm": 329101,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "updates": 60000,
+    "groups": 4,
+    "paths_per_group": 16,
+    "lr_initial": 0.0007,
+    "lr_final": 0.0001,
+    "optimizer": "AdamW",
+    "weight_decay": 1e-05,
+    "gradient_clip": 5,
+    "objective_weights": [
+      0.2,
+      1,
+      5,
+      0.25
+    ],
+    "batch_stream": "shared across arms within fit seed; same initialization and Gaussian streams; only targets/decoding differ",
+    "validation_updates": [
+      10000,
+      30000,
+      60000
+    ],
+    "selection": "final checkpoint only; no early stopping or test-driven selection",
+    "total_fit_cap_seconds": 18000,
+    "order": [
+      "A0",
+      "B0",
+      "C0",
+      "A1",
+      "B1",
+      "C1",
+      "A2",
+      "B2",
+      "C2"
+    ]
+  },
+  "primary": {
+    "criterion": "A law ratio <1 in every one of 270 endpoint cells per fit; density and energy separate",
+    "law_allowance": ".1 times unbiased reference self distance",
+    "field_allowance": "reference coefficient variance /16",
+    "negative_unbiased_estimates": "retained",
+    "hard_stratum": "descriptive post-stratification: GC point law ratio >1 on same final reference estimates; not independent confirmatory subset",
+    "success_does_not_control_reporting": true
+  },
+  "secondary": {
+    "contrasts": "B-A and C-A on same inputs, reference, batch and latent streams; positive favors A",
+    "covariance": "mean velocity variance trace and average cross-particle covariance trace",
+    "energy": "absolute bias, allowance and reference variance versus N; no assumed universal 1/N scaling"
+  },
+  "uncertainty": {
+    "replicates": 500,
+    "conditional_MC": "resample model/ref continuation indices with diagonal exclusion",
+    "field_resampling": "6 independent continuous fields/class endpoint; 3 long/large; preserve N/rate/lag/fit coupling when input-cluster resampling",
+    "diagnostic": "5th/95th percentile intervals (90% central); upper diagnostic is 95th percentile; separately from point criterion"
+  },
+  "large": {
+    "N": 2048,
+    "families": [
+      "fourier3d",
+      "slabsT"
+    ],
+    "inputs_per_class": 3,
+    "rates": [
+      10,
+      20
+    ],
+    "collision_times": [
+      0.5,
+      2,
+      4
+    ],
+    "fields": "same continuous test fields indices 0..2 at new independently sampled N; not independent extra fields"
+  },
+  "composition": {
+    "N": 256,
+    "families": [
+      "fourier3d",
+      "checker3d",
+      "slabsT"
+    ],
+    "inputs_per_class": 3,
+    "rates": [
+      1,
+      5,
+      20
+    ],
+    "times": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "field_role": "composition disjoint from endpoint",
+    "step": "min(1,4/rate,next_observation-current_time)",
+    "direct_and_controls": true,
+    "partition": {
+      "rate": 5,
+      "arms": [
+        "A"
+      ],
+      "fits": [
+        0,
+        1,
+        2
+      ],
+      "comparison": "13 calls using uniform .8 steps plus remainder vs 15 calls split at observations 1,2,5,10",
+      "coupling": "Gaussian stream keyed by fit, input, rate, call index; same index across partitions"
+    }
+  },
+  "integrator": {
+    "primary_steps": 12,
+    "diagnostic_steps": [
+      6,
+      12,
+      24
+    ],
+    "N": [
+      128,
+      1024
+    ],
+    "families": [
+      "fourier3d",
+      "slabsT"
+    ],
+    "input": 0,
+    "rate": 10,
+    "collision_times": [
+      0.5,
+      4
+    ],
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "fit_seed": 0,
+    "change_primary_forbidden": true
+  },
+  "expanded_fields": {
+    "cutoff": 2,
+    "N": [
+      128,
+      256,
+      1024
+    ],
+    "families": [
+      "fourier3d",
+      "checker3d",
+      "slabsT"
+    ],
+    "inputs": [
+      0,
+      1,
+      2
+    ],
+    "rate": 20,
+    "collision_times": [
+      0.5,
+      4
+    ],
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "GC",
+      "free"
+    ]
+  },
+  "timings": {
+    "arm": "A_seed0",
+    "endpoint_N": [
+      256,
+      1024
+    ],
+    "endpoint_rates": [
+      1,
+      20
+    ],
+    "endpoint_collision_time": 4,
+    "long_N": 256,
+    "long_rates": [
+      1,
+      20
+    ],
+    "long_time": 10,
+    "input": "fourier3d ic0",
+    "gpu_draws": [
+      1,
+      4,
+      16,
+      64
+    ],
+    "cpu_model_draws": [
+      16,
+      64
+    ],
+    "reference_GC_draws": [
+      16,
+      64
+    ],
+    "warmups": 1,
+    "gpu_repeats": 3,
+    "cpu_repeats": 1,
+    "cost_model": "report raw timings, fit t0+cR only as descriptive; B^2+V/R with separate finite-sample precision caveat"
+  },
+  "sealing": {
+    "protocol": "before training generation and fitting",
+    "training": "405 data file hashes before first fit",
+    "test": "all 9 final checkpoints and all numerical evaluation sources before final endpoint/large/composition data exist"
+  },
+  "development": {
+    "probe": "Frozen Nov17 global models only on analytic high-contrast disjoint inputs; no tuning; no pooling",
+    "previous_results": "qualitative provenance only; preserve old folders and all original numerical archives",
+    "optional_arm_D": "excluded"
+  },
+  "author_review_completed": false
+}
