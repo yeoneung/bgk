@@ -7,4 +7,4 @@
 | $256,1,10$ | 0.978 | 0.169 | 0.557 | 1.55 | 1.20 |
 | $256,20,10$ | 19.3 | 0.740 | 5.34 | 0.993 | 249 |
 
-Table: \label{tab:cost} Cost and accuracy for A from its first training run. Reference uses sixteen paths on one CPU core; GPU uses 64 draws. Distribution, Density and Energy report continuation-bootstrap 95th percentiles of the three normalized error measures. Cost is compared at matched accuracy when all three are below one. The archive reports all draw counts, controls and timing repeats.
+Table: \label{tab:cost} Cost and accuracy for A from its first training run. Reference uses sixteen continuations on one CPU core; GPU uses 64 generated clouds. Distribution, Density and Energy report continuation-bootstrap 95th percentiles of the three normalized error measures. Cost is compared at matched accuracy when all three are below one.

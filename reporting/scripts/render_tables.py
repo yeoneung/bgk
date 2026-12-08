@@ -35,10 +35,16 @@ def table(tag, headers, rows, caption):
     captions = ROOT / 'data/table-captions.json'
     if captions.exists():
         caption = json.loads(captions.read_text(encoding='utf-8')).get(tag, caption)
-    aliases = {'D20': 'D', 'A: first fit': 'A: first model', 'A: three fits': 'A: three models'}
+    aliases = {'D20': 'D', 'A: first fit': 'A: first model', 'A: three fits': 'A: three models', '192 / 329,101 in every arm': '192 / 329,101 in every model', 'Final prescribed checkpoint; 3 training runs per arm': 'Final checkpoint; 3 training runs per model', 'Withheld collision rate': 'Excluded collision rate', 'Unseen particle counts': 'Excluded particle counts', 'Global collision (full workload)': 'Global collision (all conditions)', '60,000 / 4 conditions $\\times$ 16 paths': '60,000 / 4 conditions $\\times$ 16 continuations'}
     rows = [[aliases.get(cell, cell) if isinstance(cell, str) else cell for cell in row] for row in rows]
     if tag == 'composition':
         headers = ['Plain' if h == 'Composed' else h for h in headers]
+    if tag == 'design':
+        headers = ['Continuations' if h == 'Paths' else h for h in headers]
+    if tag == 'partition':
+        headers = [{'15-call partition': 'Observation-aligned (15 calls)', '13-call partition': 'Uniform (13 calls)'}.get(h, h) for h in headers]
+    if tag == 'observable-risk':
+        headers = [h.replace('W_M', '\\Delta_M').replace('W_E', '\\Delta_E') for h in headers]
     text = '| ' + ' | '.join(headers) + ' |\n| ' + ' | '.join(['---'] + ['---:'] * (len(headers) - 1)) + ' |\n'
     text += '\n'.join(('| ' + ' | '.join(map(str, r)) + ' |' for r in rows)) + '\n\nTable: \\label{tab:' + tag + '} ' + caption + '\n'
     (ROOT / 'data' / ('table-' + tag + '.md')).write_text(text, encoding='utf-8')

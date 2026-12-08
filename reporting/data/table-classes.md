@@ -7,4 +7,4 @@
 | Spherical shell | 134/135 | 124/135 | 120/135 | 89/135 | 29/45 |
 | Temperature slabs | 128/135 | 110/135 | 118/135 | 95/135 | 19/45 |
 
-Table: \label{tab:classes} Distributional and field-bias criteria by class. Distribution counts normalized energy distances below one; 95th pct. counts continuation-bootstrap 95th percentiles below one. Each A row covers five counts, three rates, three lags and three training runs (135 comparisons); GC has 45 conditions per class.
+Table: \label{tab:classes} Distributional and field-bias criteria by class, with columns as in Table \ref{tab:transfer}. Each A row covers five counts, three rates, three lags and three training runs (135 comparisons); GC has 45 conditions per class.

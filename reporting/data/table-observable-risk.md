@@ -1,4 +1,4 @@
-| $N,\lambda,t$ | Predictor | $R$ | $W_M$ MSE ratio | $W_E$ MSE ratio |
+| $N,\lambda,t$ | Predictor | $R$ | $\Delta_M$ MSE ratio | $\Delta_E$ MSE ratio |
 | --- | ---: | ---: | ---: | ---: |
 | $1024,10,0.4$ | A: first model | 64 | 0.474 (0.842) | 0.377 (0.784) |
 | $1024,10,0.4$ | A: three models | 64 | 0.722 (1.09) | 0.393 (0.601) |
@@ -11,4 +11,4 @@
 | $256,5,10$ | GC: exact moments | -- | 18.7 (20.7) | 2.00 (3.68) |
 | $256,5,10$ | Fixed moments | -- | 19.3 (21.5) | 2.04 (3.75) |
 
-Table: \label{tab:observable-risk} Primary bulk-velocity and secondary energy-fluctuation predictions on nine independent initial fields. Entries are mean inputwise MSE ratios for R generated clouds against sixteen reference paths, with field-and-continuation resampling 95th percentiles in parentheses. Three-trained model rows average separately deployed models. GC uses exact conditional moments at zero sampling cost; fixed moments give zero drift. A dash denotes a direct prediction without sampling.
+Table: \label{tab:observable-risk} Primary bulk-velocity and secondary energy-fluctuation predictions on nine independent initial fields. Entries are MSE ratios averaged over inputs for $R$ generated clouds against sixteen reference continuations, with field-and-continuation resampling 95th percentiles in parentheses. Rows for three models report their mean MSE ratios. GC uses exact conditional moments at zero sampling cost; fixed moments give zero for both observables. A dash denotes a direct prediction without sampling.

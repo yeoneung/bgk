@@ -13,4 +13,4 @@
 | C / (1,1,1) | 54/54 | 52/54 | 46/54 |
 | C / all 62 | 54/54 | 51/54 | 49/54 |
 
-Table: \label{tab:expanded} Field-bias criteria in the expanded spatial test. Each model/subset has 54 comparisons per metric. The nine loss modes reproduce the primary nineteen-coefficient scores. The archive includes both controls and individual-input results.
+Table: \label{tab:expanded} Field-bias criteria in the expanded spatial audit. Each model/subset has 54 comparisons per metric. The nine loss modes reproduce the nineteen-coefficient scores.
