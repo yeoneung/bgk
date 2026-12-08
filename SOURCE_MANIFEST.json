@@ -3,8 +3,8 @@
   "campaign": "operator_consolidated_20261119",
   "confirmation": "utility_20261204",
   "journal": "Computer Methods in Applied Mechanics and Engineering",
-  "manuscript_sha256": "7c327f0708b482e94bb6591926efd9ca3fa7a845de704af40d3173c5ea88f30e",
-  "manuscript_PDF_sha256": "01172428bf9b68094c83c1d6e16fecbd50e01d55a204e8537af9c06da896d3f3",
+  "manuscript_sha256": "e7a56d2d0204b0a6d758d3358e29afea32bb1d8648437e31338d2d6dd34db09f",
+  "manuscript_PDF_sha256": "e1d8300b864782213ee1a63110d14d041754d139c75069814a8a16395d60e6f5",
   "scope": "Final CMAME experiment/confirmation sources and CPU reporting inputs; raw continuations and fitted checkpoints supplied separately.",
   "files": {
     ".gitattributes": "e6d4599ced4259311112500d2b078e48f87098c09435a60ebf4f6f1a232fa897",
@@ -99,7 +99,7 @@
     "experiments/consolidated/vendor/boltzmann_approx/utils/device.py": "bbeaf2eb455396b92729a42dee22e1981d261c6c5667841f8f597bf708154b86",
     "experiments/consolidated/vendor/boltzmann_approx/utils/random.py": "ae5af1fbae8a7fde198517cedb17b06abad9c19ac8d34c86f43ee1ccc3c3b64c",
     "experiments/consolidated/wait_then_final.py": "da5a6b9741ed53c6b02d6419f66e5f5bb493897b9af78d2c797f149d3de39500",
-    "README.md": "99561a5401f59666ef11325b55508265a892b0eb062670bb89495bd8071e70d0",
+    "README.md": "5908e4a49ace2c05d1da32a5365a5f3c5aafce96443dfa4ed52571ae499c25dd",
     "reporting/assets/fig01_operator.pdf": "4a259cb98d5f89cd185fcd8d20f51c5de22b65cbe5484a8015bf30d53e2a70e3",
     "reporting/assets/fig01_operator.png": "53a9f4f9e3742cebbc079985361c867d0535076d35066ed82de891c23f0e27fd",
     "reporting/assets/fig02_fields.pdf": "917a8390c7ddc6c461747d2ff47319a4d249d2a3b59c381f1ed4b97816f69bd8",
@@ -1456,5 +1456,7 @@
   "confirmation_training_updates": 0,
   "existing_confirmation_fits": 6,
   "editorial_revision": "Synchronized with the 8 December 2026 CMAME manuscript: current table captions, terminology, figure labels and report renderers; numerical results and frozen experiment sources unchanged.",
-  "revision_date": "2026-12-08"
+  "revision_date": "2026-12-08",
+  "author_review_completed": true,
+  "author_review_confirmation_date": "2026-12-08"
 }

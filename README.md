@@ -29,7 +29,7 @@ python reproduce.py report
 
 `report` reaggregates 20,403 main-campaign records into 3,831 conditions, recalculates 972 new observable/budget estimates and 126 physical-precision checks, regenerates fifteen tables and eight figures, and verifies the expected file hashes. It does not simulate trajectories, use a GPU or fit a model. `tables` and `figures` run those stages separately. Outputs are under `reporting/data/` and `reporting/assets/`.
 
-The copied reports retain signed finite-sample estimates, original thresholds and separate continuation/input resampling. Overlapping subsets, particle counts and training seeds are not additional independent initial fields. Frozen author-review fields record historical provenance; software verification does not grant scientific author approval.
+The copied reports retain signed finite-sample estimates, original thresholds and separate continuation/input resampling. Overlapping subsets, particle counts and training seeds are not additional independent initial fields. Frozen author-review fields record historical provenance; software verification does not grant scientific author approval. The authors confirmed scientific review of the additional field, composition and query-value results on 8 December 2026.
 
 ## Independent physical prediction and query value
 
