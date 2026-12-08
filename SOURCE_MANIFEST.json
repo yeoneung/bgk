@@ -3,8 +3,8 @@
   "campaign": "operator_consolidated_20261119",
   "confirmation": "utility_20261204",
   "journal": "Computer Methods in Applied Mechanics and Engineering",
-  "manuscript_sha256": "e7a56d2d0204b0a6d758d3358e29afea32bb1d8648437e31338d2d6dd34db09f",
-  "manuscript_PDF_sha256": "e1d8300b864782213ee1a63110d14d041754d139c75069814a8a16395d60e6f5",
+  "manuscript_sha256": "534a25532a1fbf6afed6de3c226b4b27bcf409fd6b633a192436d38ca12b4565",
+  "manuscript_PDF_sha256": "d706e760901533a80828a281fe0ddf90d797eab04d5ea03d5504a3243aa72df9",
   "scope": "Final CMAME experiment/confirmation sources and CPU reporting inputs; raw continuations and fitted checkpoints supplied separately.",
   "files": {
     ".gitattributes": "e6d4599ced4259311112500d2b078e48f87098c09435a60ebf4f6f1a232fa897",
