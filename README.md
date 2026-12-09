@@ -4,7 +4,7 @@ Experiment and numerical-reporting code for the paper by Minseok Kim, Sungjun So
 
 One trained model takes an input particle cloud, particle count, collision rate and time interval and generates a future cloud. The same weights are reused when a generated cloud becomes the next input. The consolidated study tests transfer across particle counts, initial-field classes and collision rates, collective fluctuations, and repeated short-time transitions.
 
-This repository matches the **8 December 2026 CMAME manuscript: fifteen tables and eight figures**. The main training campaign (`operator_consolidated_20261119`) is preserved. Independent physical-observable and query-cost confirmation (`utility_20261204`) reuses its final weights, with new initial fields and uncontended timings. The later fixed-weight confirmation reuses three completed model D fits, adding energy/momentum mean matching, and the original A fits for corrected symmetry-based composition. Confirmation performs no training; the original A/B/C study remains separate.
+This repository matches the **current CMAME manuscript: fifteen tables and eight figures**. The main training campaign (`operator_consolidated_20261119`) is preserved. Independent physical-observable and query-cost confirmation (`utility_20261204`) reuses its final weights, with new initial fields and uncontended timings. The later fixed-weight confirmation reuses three completed model D fits, adding energy/momentum mean matching, and the original A fits for corrected symmetry-based composition. Confirmation performs no training; the original A/B/C study remains separate.
 
 ## Repository layout
 
